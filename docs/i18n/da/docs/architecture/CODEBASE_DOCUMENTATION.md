@@ -317,7 +317,7 @@ Filer på øverste niveau i `src/lib/`:
 
 Singleton SQLite database (`getDbInstance()` i `core.ts`, WAL journalisering).** Skriv aldrig rå SQL i ruter eller handlere** — gennemgå disse moduler.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Kilde: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Organiseret i 6 undermapper efter formål.
 
 ## 9. Anmod om pipeline (oversigt)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Kilde: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

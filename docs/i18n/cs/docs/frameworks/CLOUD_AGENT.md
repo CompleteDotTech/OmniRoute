@@ -17,7 +17,7 @@ pracovní jednotku, jejíž dokončení může trvat minuty až hodiny, může j
 artefakt vytvořit Pull Request a podporuje následné zprávy a (u některých poskytovatelů)
 schvalovací brány plánu.
 
-![Životní cyklus úlohy Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Životní cyklus úlohy Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Zdroj: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -191,7 +191,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine ہر درخواست کے لیے **16 عوامل پر مشتمل اسکورنگ فنکشن** (جس کی تعریف `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` میں ہے) استعمال کرتے ہوئے بہترین provider/model کو متحرک طور پر منتخب کرتا ہے۔ پہلے سے طے شدہ weights کا مجموعہ `1.0` ہے؛ حسبِ ضرورت weights کو `normalizeScoringWeights()` کے ذریعے دوبارہ معمول پر لایا جاتا ہے۔ سولہ میں سے دو — `cacheAffinity` اور `resetWindowAffinity` — کا پہلے سے طے شدہ weight `0` ہے؛ `reliability` کا `DEFAULT_WEIGHTS` میں `0`، عمومی packs میں `0.03`، اور `reliability-first` میں `0.04` ہے؛ جبکہ `quality` کا packs میں `0.02` (`quality-first` میں `0.03`) ہے: یہ سب ہر candidate کے لیے پھر بھی calculate کیے جاتے ہیں، اور `cacheAffinity` اسکور سے باہر prompt-cache deduplication کو کنٹرول کرتا ہے، اس لیے صفر والے default عوامل بطورِ default ووٹ نہیں دیتے، جبکہ packs ایسا کرتے ہیں۔
 
-![Auto-Combo کے 16 عوامل پر مشتمل اسکورنگ](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo کے 16 عوامل پر مشتمل اسکورنگ](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ماخذ: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (`npm run docs:render-diagrams` کے ذریعے دوبارہ تیار کریں)۔ فائل کا نام تاریخی ہے؛ ماخذ اور رینڈر کیا گیا diagram `DEFAULT_WEIGHTS` میں اعلان کردہ تمام 16 عوامل دکھاتے ہیں۔
 

@@ -87,11 +87,11 @@ v3.8.0 ပလက်ဖောင်းအတွက် စံသတ်မှတ်
 [`docs/diagrams/`](../diagrams/README.md) တွင် ထားရှိပါသည်။ အကြမ်းဖျင်းသိရှိနိုင်ရန် ပုံကြမ်းနှစ်ခုကို အောက်တွင် ပြန်လည်ဖော်ပြထားပြီး၊
 ကျန်ပုံကြမ်းများကို ၎င်းတို့နှင့် သက်ဆိုင်ရာ နယ်ပယ်အလိုက် လမ်းညွှန်များမှ လင့်ခ်ချိတ်ထားပါသည်။
 
-![တောင်းဆိုမှု လုပ်ငန်းစဉ်စီးဆင်းပုံ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![တောင်းဆိုမှု လုပ်ငန်းစဉ်စီးဆင်းပုံ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ရင်းမြစ်: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![အလွှာ ၃ လွှာပါ ခံနိုင်ရည် မော်ဒယ်](../diagrams/exported/resilience-3layers.svg)
+![အလွှာ ၃ လွှာပါ ခံနိုင်ရည် မော်ဒယ်](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ရင်းမြစ်: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ထို့အပြင်
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) နှင့် `CLAUDE.md` ရှိ ခံနိုင်ရည်ဆိုင်ရာ ကိုးကားချက်မှလည်း လင့်ခ်ချိတ်ထားပါသည်။

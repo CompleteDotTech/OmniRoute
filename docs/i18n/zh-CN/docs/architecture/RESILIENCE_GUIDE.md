@@ -6,7 +6,7 @@
 
 OmniRoute具有三种不同但相关的弹性机制。每个都有不同的范围和目的。调试路由行为时将它们分开。
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > 来源： [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -612,7 +612,7 @@ reached”）的 429 会先由配额文本回退逻辑（`buildSubscriptionQuota
 
 OmniRoute 有三种相关但不同的临时故障机制。在调试路由行为时，请保持它们的
 作用域清晰区分。参见
-[3 层弹性架构图](../diagrams/exported/resilience-3layers.svg)
+[3 层弹性架构图](../../../../diagrams/exported/resilience-3layers.svg)
 （源文件：[diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)）
 以快速了解整体结构。
 

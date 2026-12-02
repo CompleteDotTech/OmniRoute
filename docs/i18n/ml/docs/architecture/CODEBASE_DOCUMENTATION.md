@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 സിംഗിൾടൺ SQLite ഡാറ്റാബേസ് (`getDbInstance()` ൽ `core.ts`, WAL ജേർണലിംഗ്).** റൂട്ടുകളിലോ ഹാൻഡ്ലറുകളിലോ ഒരിക്കലും റോ SQL എന്ന് എഴുതരുത്** — ഈ മൊഡ്യൂളുകളിലൂടെ കടന്നുപോകുന്നു.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > ഉറവിടം: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. അഭ്യർത്ഥന പൈപ്പ്ലൈൻ (സംഗ്രഹം)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ഉറവിടം: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

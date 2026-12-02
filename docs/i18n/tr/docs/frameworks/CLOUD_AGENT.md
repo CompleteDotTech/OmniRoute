@@ -17,7 +17,7 @@ dakikalar veya saatler sürebilen, çıktı olarak bir Pull Request üretebilen 
 mesajlarının yanı sıra (bazı sağlayıcılarda) plan onay adımlarını destekleyen, kalıcı
 ve çok adımlı bir iş birimidir.
 
-![Cloud Agent görev yaşam döngüsü](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent görev yaşam döngüsü](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Kaynak: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

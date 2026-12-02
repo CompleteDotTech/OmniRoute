@@ -87,11 +87,11 @@ OmniRoute είναι μια τοπική πύλη δρομολόγησης AI κ
 [`docs/diagrams/`](../diagrams/README.md). Δύο αναπαράγονται παρακάτω για προσανατολισμό·
 τα υπόλοιπα συνδέονται από τους αντίστοιχους οδηγούς ανά τομέα.
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Πηγή: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Πηγή: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — συνδέεται επίσης από το
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) και την αναφορά ανθεκτικότητας του `CLAUDE.md`.

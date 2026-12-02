@@ -53,7 +53,7 @@ Quản lý các kết nối nhà cung cấp AI: nhà cung cấp OAuth (Claude Co
 
 Các kết nối OpenRouter có thể lưu một `preset` riêng cho từng kết nối trong Advanced Settings. Khi được thiết lập, OmniRoute sẽ gửi giá trị này dưới dạng trường cấp cao nhất của yêu cầu OpenRouter, ví dụ `"preset": "email-copywriter"`, trừ khi yêu cầu từ máy khách đã cung cấp `preset` riêng.
 
-![Bảng điều khiển Nhà cung cấp](../screenshots/01-providers.png)
+![Bảng điều khiển Nhà cung cấp](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -76,7 +76,7 @@ Các cải tiến gần đây của combo:
   các chiến lược fusion, chaos, pipeline và nested-execute hiện chưa mở rộng
   các trình giữ chỗ.
 
-![Bảng điều khiển Combos](../screenshots/02-combos.png)
+![Bảng điều khiển Combos](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -84,7 +84,7 @@ Các cải tiến gần đây của combo:
 
 Phân tích mức sử dụng toàn diện với mức tiêu thụ token, ước tính chi phí, bản đồ nhiệt hoạt động, biểu đồ phân bổ hằng tuần và thông tin chi tiết theo từng nhà cung cấp.
 
-![Bảng điều khiển Phân tích](../screenshots/03-analytics.png)
+![Bảng điều khiển Phân tích](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -92,7 +92,7 @@ Phân tích mức sử dụng toàn diện với mức tiêu thụ token, ước
 
 Giám sát theo thời gian thực: thời gian hoạt động, bộ nhớ, phiên bản, các phân vị độ trễ (p50/p95/p99), số liệu thống kê bộ nhớ đệm, trạng thái bộ ngắt mạch của nhà cung cấp, các phiên đang hoạt động được giám sát hạn ngạch và tình trạng đích của tổ hợp.
 
-![Bảng điều khiển Tình trạng](../screenshots/04-health.png)
+![Bảng điều khiển Tình trạng](../../../../screenshots/04-health.png)
 
 ---
 
@@ -100,7 +100,7 @@ Giám sát theo thời gian thực: thời gian hoạt động, bộ nhớ, phi�
 
 Bốn chế độ để gỡ lỗi bản dịch API: **Sân Chơi** (trình chuyển đổi định dạng), **Trình Kiểm Tra Trò Chuyện** (yêu cầu trực tiếp), **Bàn Kiểm Thử** (kiểm thử hàng loạt) và **Trình Giám Sát Trực Tiếp** (luồng theo thời gian thực).
 
-![Sân Chơi Dịch Thuật](../screenshots/05-translator.png)
+![Sân Chơi Dịch Thuật](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -128,7 +128,7 @@ Bảng cài đặt toàn diện với **7 tab**:
 - **Khả năng phục hồi** — Duy trì giới hạn tốc độ, tinh chỉnh bộ ngắt mạch, tự động vô hiệu hóa tài khoản bị cấm, giám sát thời hạn nhà cung cấp, ngưỡng chuyển giao **Context Relay** và cấu hình mô hình tóm tắt, phân loại 429 theo từng nhà cung cấp và tùy chọn `useUpstream429BreakerHints`, thời gian chờ của mô hình
 - **Nâng cao** — Ghi đè cấu hình, lịch sử kiểm tra cấu hình, chế độ hạ cấp dự phòng, hạ cấp chế độ nền cho Responses API
 
-![Bảng Điều Khiển Cài Đặt](../screenshots/06-settings.png)
+![Bảng Điều Khiển Cài Đặt](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -136,7 +136,7 @@ Bảng cài đặt toàn diện với **7 tab**:
 
 Cấu hình bằng một cú nhấp chuột cho các công cụ lập trình AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor và Factory Droid. Bao gồm các tính năng tự động áp dụng/đặt lại cấu hình, hồ sơ kết nối và ánh xạ mô hình.
 
-![Bảng Điều Khiển Công Cụ CLI](../screenshots/07-cli-tools.png)
+![Bảng Điều Khiển Công Cụ CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -238,7 +238,7 @@ Tạo hình ảnh, video và nhạc từ bảng điều khiển. Hỗ trợ Open
 
 Ghi nhật ký yêu cầu theo thời gian thực với khả năng lọc theo nhà cung cấp, mô hình, tài khoản và khóa API. Hiển thị mã trạng thái, mức sử dụng token, độ trễ và chi tiết phản hồi.
 
-![Nhật ký sử dụng](../screenshots/08-usage.png)
+![Nhật ký sử dụng](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -246,7 +246,7 @@ Ghi nhật ký yêu cầu theo thời gian thực với khả năng lọc theo n
 
 Điểm cuối API hợp nhất của bạn với thông tin chi tiết về các tính năng: Hoàn thành trò chuyện, Responses API, Embeddings, tạo hình ảnh, xếp hạng lại, chuyển lời nói thành văn bản, chuyển văn bản thành giọng nói, kiểm duyệt và các khóa API đã đăng ký. Có hỗ trợ Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel và proxy đám mây để truy cập từ xa.
 
-![Bảng điều khiển điểm cuối](../screenshots/09-endpoint.png)
+![Bảng điều khiển điểm cuối](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ម៉ាស៊ីនបន្សំស្វ័យប្រវត្តិជ្រើសរើស provider/model ល្អបំផុតសម្រាប់សំណើនីមួយៗដោយប្រើ a** មុខងារដាក់ពិន្ទុ ១៦ កត្តា** (កំណត់ក្នុង `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`) ។ លំនាំដើមទម្ងន់សរុបទៅ `1.0`; ទម្ងន់ផ្ទាល់ខ្លួនត្រូវបានធ្វើឱ្យធម្មតាឡើងវិញដោយ `normalizeScoringWeights()`។ ពីរនៃដប់ប្រាំមួយ — `cacheAffinity` និង `resetWindowAffinity` — ផ្ទុកទម្ងន់លំនាំដើមនៃ `0`; `reliability` ផ្ទុក `0` នៅក្នុង `DEFAULT_WEIGHTS` ប៉ុន្តែ `0.03` នៅក្នុងកញ្ចប់ទូទៅ និង `0.04` នៅក្នុង `reliability-first` ហើយ `quality` ផ្ទុក `0.02` នៅក្នុងកញ្ចប់ (`0.03` in `quality-first`): ពួកគេនៅតែត្រូវបានគណនាសម្រាប់បេក្ខជនគ្រប់រូប ហើយ `cacheAffinity` gates prompt-cache deduplication នៅខាងក្រៅពិន្ទុ ដូច្នេះកត្តាសូន្យ - default គ្រាន់តែមិនធ្វើការបោះឆ្នោតតាមលំនាំដើម។
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ប្រភព៖ [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (បង្កើតឡើងវិញតាមរយៈ `npm run docs:render-diagrams`) ។ ឈ្មោះឯកសារគឺប្រវត្តិសាស្ត្រ; ប្រភព និងដ្យាក្រាមបង្ហាញបង្ហាញកត្តាទាំង 16 ដែលបានប្រកាសនៅក្នុង `DEFAULT_WEIGHTS`។
 

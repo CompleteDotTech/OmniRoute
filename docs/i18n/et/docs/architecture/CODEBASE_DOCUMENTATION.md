@@ -317,7 +317,7 @@ Nende moodulite kaudu importige alati andmed, sünkroonimine, OAuth, oskused, m�
 
 Singleton SQLite andmebaas (`getDbInstance()` in `core.ts`, WAL journaling).** Ärge kunagi kirjutage marsruutidesse ega käitlejatesse toores SQL** — läbivad need moodulid.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Allikas: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -601,7 +601,7 @@ Jaotatud otstarbe järgi kuude alamkausta.
 
 ## 9. Taotlustoru (kokkuvõte)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Allikas: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

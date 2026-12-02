@@ -53,7 +53,7 @@
 
 Àwọn ìsopọ̀ OpenRouter lè tọ́jú `preset` kan fún ìsopọ̀ kọ̀ọ̀kan nínú Àwọn Ètò Onítẹ̀síwájú. Nígbà tí a bá ṣètò rẹ̀, OmniRoute máa ń fi í ránṣẹ́ gẹ́gẹ́ bí pápá ìbéèrè ìpele-òkè OpenRouter, fún àpẹẹrẹ `"preset": "email-copywriter"`, àyàfi tí ìbéèrè oníbàárà bá ti pèsè `preset` tirẹ̀ tẹ́lẹ̀.
 
-![Pátákó Àwọn Olùpèsè](../screenshots/01-providers.png)
+![Pátákó Àwọn Olùpèsè](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Awọn ilọsiwaju akojọpọ aipẹ:
 - **Pipaṣẹ ipele akojọpọ** — `defaultTier -> fallbackTier` ni bayi ni ipa lori akoko asiko-ṣiṣe execution/fallback aṣẹ fun awọn igbesẹ akojọpọ ipele oke
 - **Awọn awoṣe kiakia eto** — combo `system_message` ṣe atilẹyin ẹgbẹ olupin `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` ati awọn aaye `{{FINGERPRINT}}`, ti fẹ lati ibi-afẹde ti o ni ipa-ọna gangan ṣaaju fifiranṣẹ. Akosile ati ti kii-recursive; aimọ placeholders duro gegebi; awọn iye ofo gbooro si ofo; Awọn eto eto alabara ko tun kọ rara. `{{FINGERPRINT}}` ṣe ipinnu nikan fun awọn olupese ọfẹ ti o da lori itẹka pẹlu pinni tabi afọwọyi-yiyi ikawe — o gbooro si ofo ni ibomiiran (fun apẹẹrẹ awọn asopọ itẹka ẹyọkan, awọn olupese ti kii ṣe fp). Imugboroosi ni wiwa lupu disipashi boṣewa, iyipo-robin, ati awọn akoko kaṣe ọrọ-ọrọ pinned; idarudapọ, rudurudu, opo gigun ti epo ati awọn ilana ṣiṣe itẹ-ẹiyẹ ko faagun awọn oniduro sibẹsibẹ.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Awọn ilọsiwaju akojọpọ aipẹ:
 
 Ìtúpalẹ̀ lílò tó péye pẹ̀lú ìná àwọn token, àwọn ìṣírò iye-owó, àwọn àwòrán-ooru ìṣiṣẹ́, àwọn àwòrán ìpínpín ọ̀sọ̀ọ̀sẹ̀, àti ìtúpalẹ̀ fún olùpèsè kọ̀ọ̀kan.
 
-![Pátákó Ìtúpalẹ̀](../screenshots/03-analytics.png)
+![Pátákó Ìtúpalẹ̀](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Awọn ilọsiwaju akojọpọ aipẹ:
 
 Àbójútó ní àsìkò gidi: àkókò ìṣiṣẹ́, ìrántí, ẹ̀yà, àwọn ìpín ọgọ́rùn-ún ìdádúró (p50/p95/p99), àwọn ìṣirò àfipamọ́, àwọn ipò olùdáwọ́-dídá yíká olùpèsè, àwọn sáẹ́ṣọ̀nù ìtọ́jú iye-ààlà tó ń ṣiṣẹ́, àti ìlera ibi-àfojúsùn àkópọ̀.
 
-![Pátákó Ìlera](../screenshots/04-health.png)
+![Pátákó Ìlera](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Awọn ilọsiwaju akojọpọ aipẹ:
 
 Àwọn ìpo mẹ́rin fún ṣíṣe àyẹ̀wò àṣìṣe àwọn ìtumọ̀ API: **Pápá Ìdánwò** (olùyípadà ìṣètò), **Olùdánwò Ìjíròrò** (àwọn ìbéèrè ní tààrà), **Pẹpẹ Ìdánwò** (àwọn ìdánwò lẹ́ẹ̀kan ṣoṣo), àti **Olùṣàkíyèsí Ní Tààrà** (ìṣàn ní àkókò gidi).
 
-![Pápá Ìdánwò Atúmọ̀ Èdè](../screenshots/05-translator.png)
+![Pápá Ìdánwò Atúmọ̀ Èdè](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Pánẹ́lì ètò tó péye pẹ̀lú **àwọn taabu 7**:
 - **Ìfaradà** — Ìtọ́jú ààlà oṣuwọn, àtúnṣe circuit breaker, pípa àwọn àkọọ́lẹ̀ tí a fòfin dè láìfọwọ́ṣe, àbójútó ọjọ́ ìparí olùpèsè, iye ààlà ìfàrọ́wọ́lé **Context Relay** àti ìṣètò módẹ́lì àkótán, ìsọ̀rí 429 fún olùpèsè kọ̀ọ̀kan àti ìyípadà tan/pà `useUpstream429BreakerHints`, àwọn àkókò ìsinmi módẹ́lì
 - **Ìlọsíwájú** — Àwọn ìṣàtúnṣe ìṣètò, àkọsílẹ̀ àyẹ̀wò ìṣètò, ìpo ìdínkù fallback, ìdínkù ìpo abẹ́lẹ̀ fún Responses API
 
-![Ojú Ìdarí Àwọn Ètò](../screenshots/06-settings.png)
+![Ojú Ìdarí Àwọn Ètò](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Pánẹ́lì ètò tó péye pẹ̀lú **àwọn taabu 7**:
 
 Ìṣètò títẹ̀-lẹ́ẹ̀kan fún àwọn irinṣẹ́ coding AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, àti Factory Droid. Ó ní fífi ìṣètò sílò àti títún un ṣe láìfọwọ́ṣe, àwọn profaili àsopọ̀, àti ìbámu módẹ́lì.
 
-![Ojú Ìdarí Àwọn Irinṣẹ́ CLI](../screenshots/07-cli-tools.png)
+![Ojú Ìdarí Àwọn Irinṣẹ́ CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Wo [Ìtọ́sọ́nà Ìfúnpọ̀](../compression/COMPRESSION_GUIDE.md), [Ìfú
 
 Àkọsílẹ̀ ìbéèrè ní àkókò gidi pẹ̀lú àsẹ̀ nípasẹ̀ olùpèsè, model, account, àti API key. Ó ń fi status code, lílo token, latency, àti àwọn kúlẹ̀kúlẹ̀ response hàn.
 
-![Àwọn Àkọsílẹ̀ Lílo](../screenshots/08-usage.png)
+![Àwọn Àkọsílẹ̀ Lílo](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Wo [Ìtọ́sọ́nà Ìfúnpọ̀](../compression/COMPRESSION_GUIDE.md), [Ìfú
 
 API endpoint ìṣọ̀kan rẹ pẹ̀lú ìpín àwọn agbára rẹ̀: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations, àti àwọn API key tí a forúkọsílẹ̀. Àtìlẹ́yìn Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, àti cloud proxy wà fún ìráyè sí láti ọ̀nà jíjìn.
 
-![Dashboard Endpoint](../screenshots/09-endpoint.png)
+![Dashboard Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

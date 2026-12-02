@@ -317,7 +317,7 @@ Bestanden op het hoogste niveau in `src/lib/`:
 
 Singleton SQLite database (`getDbInstance()` in `core.ts`, WAL journaling).** Schrijf nooit raw SQL in routes of handlers** — doorloop deze modules.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Bron: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Georganiseerd in 6 submappen op basis van doel.
 
 ## 9. Aanvraagpijplijn (samenvatting)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Bron: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

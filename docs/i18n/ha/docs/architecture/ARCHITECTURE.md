@@ -87,11 +87,11 @@ Tabbatattun tushen Mermaid masu sarrafa siga na dandalin v3.8.0 suna cikin
 [`docs/diagrams/`](../diagrams/README.md). An sake nuna guda biyu a ƙasa don fahimtar tsarin;
 sauran suna da hanyoyin haɗi daga jagororinsu na takamaiman fanni.
 
-![Bututun sarrafa buƙata (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Bututun sarrafa buƙata (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Tushen: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Samfurin juriya mai matakai 3](../diagrams/exported/resilience-3layers.svg)
+![Samfurin juriya mai matakai 3](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Tushen: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — an kuma haɗa shi daga
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) da bayanin juriya na `CLAUDE.md`.

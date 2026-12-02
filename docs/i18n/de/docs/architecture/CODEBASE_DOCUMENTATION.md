@@ -316,7 +316,7 @@ Dateien der obersten Ebene in `src/lib/`:
 
 Singleton SQLite Datenbank (`getDbInstance()` in `core.ts`, WAL Journaling).** Schreiben Sie niemals rohes SQL in Routen oder Handler** — gehen diese Module durch.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Quelle: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -601,7 +601,7 @@ Nach Zweck in 6 Unterordner gegliedert.
 
 ## 9. Anforderungspipeline (Zusammenfassung)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Quelle: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

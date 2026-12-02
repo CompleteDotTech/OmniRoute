@@ -6,7 +6,7 @@
 
 OmniRoute တွင် ကွဲပြားသော်လည်း ဆက်စပ်ခံနိုင်ရည်ရှိမှု ယန္တရားသုံးခုရှိသည်။ တစ်ခုစီတွင် မတူညီသော နယ်ပယ်နှင့် ရည်ရွယ်ချက်ရှိသည်။ လမ်းကြောင်းရှာဖွေခြင်းအပြုအမူကို အမှားရှာပြင်သည့်အခါ ၎င်းတို့ကို သီးခြားထားပါ။
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > အရင်းအမြစ်: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -772,7 +772,7 @@ IP family တစ်ခုလုံးကို ဆက်လက် cool down ပ�
 OmniRoute တွင် ဆက်စပ်သော်လည်း ကွဲပြားသော temporary-failure ယန္တရား သုံးခု ရှိသည်။ routing
 အပြုအမူကို debug လုပ်သည့်အခါ ၎င်းတို့၏ scope ကို သပ်သပ်စီ ခွဲထားပါ။
 တစ်ချက်ကြည့်လျှင် မြင်နိုင်သော မြေပုံတစ်ခုအတွက်
-[3-အလွှာ resilience diagram](../diagrams/exported/resilience-3layers.svg)
+[3-အလွှာ resilience diagram](../../../../diagrams/exported/resilience-3layers.svg)
 (source: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 ကို ကြည့်ပါ။
 

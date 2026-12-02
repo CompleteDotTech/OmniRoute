@@ -53,7 +53,7 @@ v3.7.x → v3.8.0 版本周期新增了零配置自动路由、新提供者、OA
 
 OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。设置后，OmniRoute 会将其作为 OpenRouter 的顶层请求字段发送，例如 `"preset": "email-copywriter"`，除非客户端请求已提供自己的 `preset`。
 
-![提供者仪表板](../screenshots/01-providers.png)
+![提供者仪表板](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。
 - **复合层排序**— `defaultTier -> fallbackTier`现在影响顶级组合步骤的运行时execution/fallback顺序
 - **系统提示模板**—组合`system_message`支持服务器端`{{MODEL_ID}}`、 `{{PROVIDER_ID}}`、 `{{ACCOUNT}}`和`{{FINGERPRINT}}`占位符，在调度之前从实际路由的目标扩展。列入许可名单且非递归；未知的占位符保持原义；空值扩展为空；客户端系统提示永远不会被重写。 `{{FINGERPRINT}}`仅解析具有固定或自动旋转指纹—的基于指纹的免费提供者，它会扩展到其他地方的空（例如单指纹连接、非 fp 提供者）。扩展涵盖标准调度循环、循环和固定上下文缓存会话；融合、混沌、管道和嵌套执行策略尚未扩展占位符。
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。
 
 全面的使用情况分析，包括令牌消耗、成本估算、活动热力图、每周分布图表以及按提供者细分的数据。
 
-![分析仪表板](../screenshots/03-analytics.png)
+![分析仪表板](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。
 
 实时监控：运行时间、内存、版本、延迟百分位数（p50/p95/p99）、缓存统计信息、提供者断路器状态、正在进行配额监控的会话，以及组合目标健康状态。
 
-![健康状态仪表板](../screenshots/04-health.png)
+![健康状态仪表板](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。
 
 提供四种 API 翻译调试模式：**调试平台**（格式转换器）、**聊天测试器**（实时请求）、**测试台**（批量测试）和**实时监控器**（实时数据流）。
 
-![翻译器调试平台](../screenshots/05-translator.png)
+![翻译器调试平台](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。
 - **弹性** — 速率限制持久化、断路器调优、自动禁用被封禁的账户、提供者过期监控、**上下文中继**移交阈值和摘要模型配置、按提供者配置的 429 分类与 `useUpstream429BreakerHints` 开关、模型冷却
 - **高级** — 配置覆盖、配置审计跟踪、回退降级模式、Responses API 的后台模式降级
 
-![设置仪表板](../screenshots/06-settings.png)
+![设置仪表板](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ OpenRouter 连接可以在高级设置中存储每个连接专属的 `preset`。
 
 为 AI 编码工具提供一键配置：Claude Code、Codex CLI、OpenClaw、Kilo Code、Antigravity、Cline、Continue、Cursor 和 Factory Droid。支持自动应用/重置配置、连接配置文件和模型映射。
 
-![CLI 工具仪表板](../screenshots/07-cli-tools.png)
+![CLI 工具仪表板](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ OAuth提供者的一键“修复环境”操作可恢复丢失的环境变量并
 
 实时记录请求日志，并支持按提供者、模型、账户和 API 密钥进行筛选。显示状态码、令牌使用量、延迟和响应详情。
 
-![使用日志](../screenshots/08-usage.png)
+![使用日志](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ OAuth提供者的一键“修复环境”操作可恢复丢失的环境变量并
 
 统一的 API 端点，并提供功能分类：聊天补全、Responses API、嵌入、图像生成、重排序、音频转录、文本转语音、内容审核以及已注册的 API 密钥。支持通过 Cloudflare Quick Tunnel、Tailscale Funnel、ngrok Tunnel 和云代理进行远程访问。
 
-![端点控制面板](../screenshots/09-endpoint.png)
+![端点控制面板](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -53,7 +53,7 @@ Pamahalaan ang mga koneksyon sa AI provider: mga OAuth provider (Claude Code, Co
 
 Maaaring mag-imbak ang mga koneksyon sa OpenRouter ng `preset` para sa bawat koneksyon sa Advanced Settings. Kapag nakatakda, ipinapadala ito ng OmniRoute bilang top-level request field ng OpenRouter, halimbawa `"preset": "email-copywriter"`, maliban kung nagbigay na ang request ng client ng sarili nitong `preset`.
 
-![Dashboard ng Mga Provider](../screenshots/01-providers.png)
+![Dashboard ng Mga Provider](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Mga kamakailang pagpapabuti ng combo:
 - **Composite tier na pag-order** Naiimpluwensyahan na ngayon ng — `defaultTier -> fallbackTier` ang runtime execution/fallback order para sa top-level na mga hakbang ng combo
 - **Mga template ng prompt ng system** Sinusuportahan ng — combo `system_message` ang server-side `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` at `{{FINGERPRINT}}` na mga placeholder, na pinalawak mula sa aktwal na naka-ruta na target bago ito ipadala. Allowlisted at non-recursive; mananatiling literal ang mga hindi kilalang placeholder; ang mga walang laman na halaga ay lumawak sa walang laman; Ang mga prompt ng system ng kliyente ay hindi kailanman muling isinulat. `{{FINGERPRINT}}` ay nagre-resolve lang para sa mga libreng provider na nakabatay sa fingerprint na may naka-pin o naka-auto-rotate na fingerprint — na lumalawak ito upang walang laman sa ibang lugar (hal. mga koneksyon sa single-fingerprint, mga provider na hindi fp). Sinasaklaw ng pagpapalawak ang karaniwang dispatch loop, round-robin, at naka-pin na mga session ng context-cache; fusion, kaguluhan, pipeline at nested-execute na mga diskarte ay hindi pa nagpapalawak ng mga placeholder.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Mga kamakailang pagpapabuti ng combo:
 
 Komprehensibong analytics sa paggamit na may pagkonsumo ng token, mga pagtatantiya ng gastos, mga activity heatmap, mga lingguhang distribution chart, at mga breakdown ayon sa provider.
 
-![Dashboard ng Analytics](../screenshots/03-analytics.png)
+![Dashboard ng Analytics](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Komprehensibong analytics sa paggamit na may pagkonsumo ng token, mga pagtatanti
 
 Real-time na pagsubaybay: uptime, memory, version, mga latency percentile (p50/p95/p99), mga istatistika ng cache, mga estado ng circuit breaker ng provider, mga aktibong session na sinusubaybayan ang quota, at kalusugan ng combo target.
 
-![Dashboard ng Kalusugan](../screenshots/04-health.png)
+![Dashboard ng Kalusugan](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Real-time na pagsubaybay: uptime, memory, version, mga latency percentile (p50/p
 
 Apat na mode para sa pag-debug ng mga pagsasalin ng API: **Playground** (tagapag-convert ng format), **Chat Tester** (mga live na request), **Test Bench** (mga batch test), at **Live Monitor** (real-time na stream).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Komprehensibong panel ng mga setting na may **7 tab**:
 - **Resilience** — Pagpapanatili ng rate limit, pag-tune ng circuit breaker, awtomatikong pag-disable sa mga naka-ban na account, pagsubaybay sa expiration ng provider, threshold ng handoff at configuration ng summary model ng **Context Relay**, klasipikasyon ng 429 para sa bawat provider at toggle na `useUpstream429BreakerHints`, mga cooldown ng model
 - **Advanced** — Mga override ng configuration, audit trail ng configuration, fallback degradation mode, degradation ng background mode para sa Responses API
 
-![Dashboard ng Mga Setting](../screenshots/06-settings.png)
+![Dashboard ng Mga Setting](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Komprehensibong panel ng mga setting na may **7 tab**:
 
 Isang-click na configuration para sa mga AI coding tool: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, at Factory Droid. Kasama sa mga feature ang awtomatikong pag-apply/pag-reset ng config, mga profile ng koneksyon, at pagmamapa ng model.
 
-![Dashboard ng Mga CLI Tool](../screenshots/07-cli-tools.png)
+![Dashboard ng Mga CLI Tool](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Bumuo ng mga larawan, video, at musika mula sa dashboard. Sinusuportahan ang Ope
 
 Real-time na pag-log ng request na may pag-filter ayon sa provider, model, account, at API key. Ipinapakita ang mga status code, paggamit ng token, latency, at mga detalye ng response.
 
-![Mga Log ng Paggamit](../screenshots/08-usage.png)
+![Mga Log ng Paggamit](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Real-time na pag-log ng request na may pag-filter ayon sa provider, model, accou
 
 Ang iyong pinag-isang API endpoint na may paghahati-hati ayon sa kakayahan: Chat Completions, Responses API, Embeddings, Pagbuo ng Larawan, Reranking, Transkripsyon ng Audio, Text-to-Speech, Moderations, at mga nakarehistrong API key. Available ang suporta para sa Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, at cloud proxy para sa remote na access.
 
-![Dashboard ng Endpoint](../screenshots/09-endpoint.png)
+![Dashboard ng Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

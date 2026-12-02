@@ -317,7 +317,7 @@ File tingkat atas di `src/lib/`:
 
 Basis data SQLite tunggal (`getDbInstance()` di `core.ts`, penjurnalan WAL ).** Jangan pernah menulis SQL mentah di rute atau penangan** — pelajari modul-modul ini.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Sumber: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Diorganisasikan ke dalam 6 subfolder berdasarkan tujuan.
 
 ## 9. Saluran Permintaan (Ringkasan)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sumber: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

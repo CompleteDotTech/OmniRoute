@@ -212,7 +212,7 @@ Pogledajte [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) i [#71
 
 Mehanizam Auto-Combo dinamički odabire najboljeg pružaoca usluge/model za svaki zahtjev pomoću **funkcije bodovanja sa 16 faktora** (definirane u `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Zbir zadanih težina iznosi `1.0`; prilagođene težine ponovno se normaliziraju pomoću `normalizeScoringWeights()`. Dva od šesnaest faktora — `cacheAffinity` i `resetWindowAffinity` — imaju zadanu težinu `0`; `reliability` ima vrijednost `0` u `DEFAULT_WEIGHTS`, ali `0.03` u generičkim paketima i `0.04` u paketu `reliability-first`, dok `quality` ima vrijednost `0.02` u paketima (`0.03` u paketu `quality-first`): i dalje se izračunavaju za svakog kandidata, a `cacheAffinity` uvjetuje deduplikaciju predmemorije prompta izvan rezultata, tako da faktori čija je zadana vrijednost nula jednostavno ne učestvuju u bodovanju prema zadanim postavkama, dok u paketima učestvuju.
 
-![Bodovanje Auto-Combo kombinacija sa 16 faktora](../diagrams/exported/auto-combo-scoring.svg)
+![Bodovanje Auto-Combo kombinacija sa 16 faktora](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Izvor: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (ponovno generirajte pomoću `npm run docs:render-diagrams`). Naziv datoteke je historijski; izvorni i generirani dijagram prikazuju svih 16 faktora deklariranih u `DEFAULT_WEIGHTS`.
 

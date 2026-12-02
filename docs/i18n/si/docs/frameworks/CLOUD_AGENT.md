@@ -15,7 +15,7 @@ Cloud Agent task එකක් සාමාන්ය chat completion එකක්
 එහි artifact එක ලෙස Pull Request එකක් නිපදවිය හැකි, සහ පසු විපරම් පණිවිඩ මෙන්ම (සමහර providers තුළ) සැලසුම් අනුමත කිරීමේ ද්වාර සඳහා සහාය දක්වන, කල්පවත්නා බහු-පියවර
 වැඩ ඒකකයකි.
 
-![Cloud Agent task එකක ජීවන චක්රය](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent task එකක ජීවන චක්රය](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > මූලාශ්රය: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

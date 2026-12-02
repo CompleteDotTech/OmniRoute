@@ -87,11 +87,11 @@ Kanoniskie, versiju kontrolētie Mermaid avoti v3.8.0 platformai atrodas mapē
 [`docs/diagrams/`](../diagrams/README.md). Tālāk orientācijai ir atkārtoti divi diagrammu piemēri;
 pārējās ir pieejamas saitēs to domēnspecifiskajās rokasgrāmatās.
 
-![Pieprasījumu cauruļvads (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pieprasījumu cauruļvads (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Avots: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3 slāņu noturības modelis](../diagrams/exported/resilience-3layers.svg)
+![3 slāņu noturības modelis](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Avots: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — pieejams arī saitēs
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) un `CLAUDE.md` noturības atsaucē.

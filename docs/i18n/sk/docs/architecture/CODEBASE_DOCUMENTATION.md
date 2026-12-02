@@ -317,7 +317,7 @@ Súbory najvyššej úrovne v `src/lib/`:
 
 Singleton SQLite databáza (`getDbInstance()` v `core.ts`, WAL žurnálovanie).** Nikdy nepíšte surové SQL v trasách alebo obslužných programoch** — prejdite cez tieto moduly.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Zdroj: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Usporiadané podľa účelu do 6 podpriečinkov.
 
 ## 9. Priebeh žiadostí (súhrn)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Zdroj: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

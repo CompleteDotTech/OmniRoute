@@ -6,7 +6,7 @@
 
 OmniRoute имеет три различных, но связанных между собой механизма устойчивости. Каждый из них имеет разные масштабы и цели. Держите их отдельно при отладке поведения маршрутизации.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Источник: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -711,7 +711,7 @@ upstream с группировкой по IP (бесплатный уровен�
 
 В OmniRoute есть три связанных, но различных механизма обработки временных сбоев. При
 отладке поведения маршрутизации разделяйте их области действия. См.
-[диаграмму 3-уровневой отказоустойчивости](../diagrams/exported/resilience-3layers.svg)
+[диаграмму 3-уровневой отказоустойчивости](../../../../diagrams/exported/resilience-3layers.svg)
 (источник: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 для наглядной карты.
 

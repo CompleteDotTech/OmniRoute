@@ -192,7 +192,7 @@ Skatiet [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) un [#7111
 
 Auto-Combo Engine dinamiski atlasa labāko provider/model katram pieprasījumam, izmantojot a** 16 faktoru vērtēšanas funkcija** (definēts `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Noklusējuma svaru summa ir `1.0`; pielāgotie svari tiek renormalizēti ar `normalizeScoringWeights()`. Diviem no sešpadsmit — `cacheAffinity` un `resetWindowAffinity` — noklusējuma svars ir `0`; `reliability` pārnēsā `0` `DEFAULT_WEIGHTS` bet `0.03` vispārīgos pakotnēs un `0.04` `reliability-first`, un `quality` nes `0.02` pakotnēs (`0.03` in `quality-first`): tie joprojām tiek aprēķināti katram kandidātam, un `cacheAffinity` nodrošina noklusējuma pakotnes kešatmiņas dedublikāciju ārpus rezultāta, bet vienkārši nedod balsošanas faktorus.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Avots: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (atjaunot, izmantojot `npm run docs:render-diagrams`). Faila nosaukums ir vēsturisks; avots un atveidotā diagramma parāda visus 16 faktorus, kas deklarēti `DEFAULT_WEIGHTS`.
 

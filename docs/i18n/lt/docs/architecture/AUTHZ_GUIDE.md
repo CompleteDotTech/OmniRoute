@@ -9,7 +9,7 @@
 
 OmniRoute turi maršrutą atpažįstančią autorizacijos sistemą, kuri kontroliuoja kiekvieną API užklausą. Klasifikacija yra **deterministinė** ir **uždaroma gedimo atveju** — viskas, kas negali būti klasifikuota, tampa `MANAGEMENT` ir reikalauja sesijos arba valdymo lygio prieigos rakto. Šiame puslapyje paaiškinamas modelis inžinieriams, prižiūrintiems maršrutus arba kuriantiems naujus galinius taškus.
 
-![Autorizacijos sistema (3 maršrutų klasės + politikos vertinimas)](../diagrams/exported/authz-pipeline.svg)
+![Autorizacijos sistema (3 maršrutų klasės + politikos vertinimas)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Šaltinis: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

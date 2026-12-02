@@ -315,7 +315,7 @@ Ushbu modullar orqali har doim ma'lumotlar, sinxronlash, OAuth, mahorat, xotira 
 
 Singleton SQLite ma'lumotlar bazasi (`getDbInstance()` in `core.ts`, WAL jurnali).** Hech qachon marshrutlarda yoki ishlov beruvchilarda raw SQL yozmang** — ushbu modullardan o'ting.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Manba: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Maqsadiga ko‘ra 6 ta quyi jildga ajratilgan.
 
 ## 9. So‘rov quvuri (xulosa)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Manba: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

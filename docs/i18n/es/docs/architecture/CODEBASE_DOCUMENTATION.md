@@ -317,7 +317,7 @@ Archivos de nivel superior en `src/lib/`:
 
 Base de datos Singleton SQLite (`getDbInstance()` en `core.ts`, registro en diario WAL ).** Nunca escriba SQL sin formato en rutas o controladores** — revisa estos módulos.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Fuente: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -602,7 +602,7 @@ Organizado en 6 subcarpetas según su propósito.
 
 ## 9. Solicitud de canalización (resumen)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Fuente: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

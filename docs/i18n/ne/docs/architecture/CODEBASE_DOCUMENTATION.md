@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 सिंगलटन SQLite डाटाबेस (`getDbInstance()` in `core.ts`, WAL जर्नलिंग)।** रुट वा ह्यान्डलरहरूमा कच्चा SQL कहिल्यै नलेख्नुहोस्** — यी मोड्युलहरू मार्फत जानुहोस्।
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > स्रोत: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. अनुरोध पाइपलाइन (सारांश)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > स्रोत: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

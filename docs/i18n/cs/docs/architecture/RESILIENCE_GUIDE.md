@@ -6,7 +6,7 @@
 
 OmniRoute má tři odlišné, ale související mechanismy odolnosti. Každá má jiný rozsah a účel. Při ladění směrovacího chování je uchovávejte odděleně.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Zdroj: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -759,7 +759,7 @@ vyčerpaná kvóta. Reálná omezení:
 
 OmniRoute má tři příbuzné, ale odlišné mechanismy pro dočasná selhání. Při ladění
 chování směrování udržujte jejich rozsah oddělený. Pro rychlý přehled viz
-[diagram 3vrstvé odolnosti](../diagrams/exported/resilience-3layers.svg)
+[diagram 3vrstvé odolnosti](../../../../diagrams/exported/resilience-3layers.svg)
 (zdroj: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)).
 
 ### Circuit breaker poskytovatele

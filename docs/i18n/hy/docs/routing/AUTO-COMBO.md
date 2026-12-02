@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine-ը դինամիկ կերպով ընտրում է լավագույն provider/model յուրաքանչյուր հարցման համար՝ օգտագործելով a** 16-գործոնային գնահատման ֆունկցիա** (սահմանված է `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ում): Լռելյայն կշիռների գումարը `1.0`; մաքսային կշիռները վերանորմալացվում են `normalizeScoringWeights()` ով: Տասնվեց — `cacheAffinity` և `resetWindowAffinity` — ից երկուսը կրում են `0` լռելյայն կշիռ; `reliability` կրում է `0` `DEFAULT_WEIGHTS` ում, բայց `0.03` ընդհանուր փաթեթներում և `0.04` ՝ `reliability-first` ում, իսկ `quality` կրում է `0.02` փաթեթներով (`0.03` in `quality-first`): դրանք դեռ հաշվարկվում են յուրաքանչյուր թեկնածուի համար, և `cacheAffinity` դարպասները հուշում են քեշի կրկնօրինակումը միավորից դուրս, այնպես որ զրոյական լռելյայն գործոնները պարզապես չեն քվեարկում լռելյայնորեն:
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Աղբյուր՝ [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (վերականգնել `npm run docs:render-diagrams` միջոցով): Ֆայլի անունը պատմական է. Աղբյուրը և ներկայացված դիագրամը ցույց են տալիս `DEFAULT_WEIGHTS` ում հայտարարված բոլոր 16 գործոնները:
 

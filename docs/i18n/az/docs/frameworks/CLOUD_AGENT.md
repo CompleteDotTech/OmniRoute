@@ -16,7 +16,7 @@ Cloud Agent tapşırığı adi çat tamamlaması **deyil**. Bu, dəqiqələrdən
 bilən, artefakt kimi Pull Request yarada bilən və əlavə mesajları, həmçinin (bəzi provayderlərdə)
 plan təsdiqi mərhələlərini dəstəkləyən davamlı, çoxmərhələli iş vahididir.
 
-![Cloud Agent tapşırığının həyat dövrü](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent tapşırığının həyat dövrü](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Mənbə: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

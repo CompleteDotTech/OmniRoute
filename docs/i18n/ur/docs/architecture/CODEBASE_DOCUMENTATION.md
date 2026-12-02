@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 سنگلٹن SQLite ڈیٹا بیس (`getDbInstance()` in `core.ts`, WAL جرنلنگ)۔** راستوں یا ہینڈلرز میں کبھی بھی خام SQL نہ لکھیں۔** — ان ماڈیولز سے گزریں۔
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > ماخذ: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. پائپ لائن کی درخواست کریں (خلاصہ)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ماخذ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -87,11 +87,11 @@ v3.8.0 platformasi uchun kanonik, versiyalar nazoratidagi Mermaid manbalari
 [`docs/diagrams/`](../diagrams/README.md) ichida joylashgan. Yoʻnalishni tushunish uchun ulardan ikkitasi quyida keltirilgan;
 qolganlariga tegishli soha qoʻllanmalaridan havolalar berilgan.
 
-![Soʻrov konveyeri (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Soʻrov konveyeri (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Manba: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3 qatlamli bardoshlilik modeli](../diagrams/exported/resilience-3layers.svg)
+![3 qatlamli bardoshlilik modeli](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Manba: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — shuningdek,
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) va `CLAUDE.md` faylidagi bardoshlilik maʼlumotnomasida havola qilingan.

@@ -317,7 +317,7 @@ Nangungunang antas ng mga file sa `src/lib/`:
 
 Singleton SQLite database (`getDbInstance()` sa `core.ts`, WAL journaling).** Huwag kailanman magsulat ng hilaw na SQL sa mga ruta o humahawak** — dumaan sa mga modyul na ito.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Pinagmulan: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -601,7 +601,7 @@ Isinaayos sa 6 na subfolder ayon sa layunin.
 
 ## 9. Request Pipeline (Buod)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Pinagmulan: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -87,11 +87,11 @@ Sumber Mermaid kanonis yang dikontrol versi untuk platform v3.8.0 berada di
 [`docs/diagrams/`](../diagrams/README.md). Dua di antaranya ditampilkan kembali di bawah ini sebagai orientasi;
 sisanya ditautkan dari panduan khusus domain masing-masing.
 
-![Pipeline permintaan (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline permintaan (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sumber: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Model ketahanan 3 lapis](../diagrams/exported/resilience-3layers.svg)
+![Model ketahanan 3 lapis](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sumber: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — juga ditautkan dari
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) dan referensi ketahanan `CLAUDE.md`.

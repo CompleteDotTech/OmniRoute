@@ -16,7 +16,7 @@ Devin, Jules) כמשימות ארוכות טווח. כל סוכן נעטף מא�
 שעשויה להימשך מדקות ועד שעות, יכולה להפיק בקשת משיכה (Pull Request)
 כתוצר שלה, ותומכת בהודעות המשך ובשערי אישור תוכנית (אצל חלק מהספקים).
 
-![מחזור החיים של משימת סוכן ענן](../diagrams/exported/cloud-agent-flow.svg)
+![מחזור החיים של משימת סוכן ענן](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > מקור: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

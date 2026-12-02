@@ -6,7 +6,7 @@
 
 OmniRoute აქვს სამი განსხვავებული, მაგრამ დაკავშირებული გამძლეობის მექანიზმი. თითოეულს აქვს განსხვავებული სფერო და მიზანი. შეინახეთ ისინი ცალკე მარშრუტიზაციის ქცევის გამართვისას.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > წყარო: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -870,7 +870,7 @@ connectionId)` `exhaustedConnections`-ის ძიებამდე) — ჩ�
 
 OmniRoute-ს აქვს დროებითი გაუმართაობის სამი ერთმანეთთან დაკავშირებული, თუმცა განსხვავებული მექანიზმი. მარშრუტიზაციის ქცევის გამართვისას მათი
 მოქმედების არეები ერთმანეთისგან გამიჯნეთ. სწრაფი მიმოხილვისთვის იხილეთ
-[მდგრადობის 3-ფენიანი დიაგრამა](../diagrams/exported/resilience-3layers.svg)
+[მდგრადობის 3-ფენიანი დიაგრამა](../../../../diagrams/exported/resilience-3layers.svg)
 (წყარო: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)).
 
 ### პროვაიდერის Circuit Breaker

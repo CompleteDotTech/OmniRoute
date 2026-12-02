@@ -6,7 +6,7 @@
 
 OmniRoute ni awọn ọna isọdọtun mẹta pato ṣugbọn ti o ni ibatan. Ọkọọkan ni aaye ati idi ti o yatọ. Jeki wọn lọtọ nigbati o n ṣatunṣe ihuwasi afisona.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Orisun: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -760,7 +760,7 @@ reached”) máa ń di `quota_exhausted` nípasẹ̀ quota-text fallback
 
 OmniRoute ní ọ̀nà mẹ́ta fún àṣìṣe-ìgbàdíẹ̀ tó jọ ara wọn ṣùgbọ́n tó yàtọ̀. Pa àyíká wọn
 lọ́tọ̀ nígbà tí o bá ń ṣe ìwádìí àṣìṣe ìwà ìtọ́sọ́nà. Wo
-[àwòrán ìfaradà ipele mẹ́ta](../diagrams/exported/resilience-3layers.svg)
+[àwòrán ìfaradà ipele mẹ́ta](../../../../diagrams/exported/resilience-3layers.svg)
 (orísun: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 fún máàpù rírí lẹ́sẹ̀kẹsẹ̀.
 

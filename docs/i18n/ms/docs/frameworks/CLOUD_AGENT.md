@@ -16,7 +16,7 @@ Tugasan Cloud Agent **bukan** pelengkapan sembang biasa. Ia ialah unit kerja ber
 yang tahan lama, yang mungkin mengambil masa beberapa minit hingga beberapa jam, boleh menghasilkan Pull Request sebagai
 artifaknya, serta menyokong mesej susulan dan (bagi sesetengah penyedia) peringkat kelulusan pelan.
 
-![Kitar hayat tugasan Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Kitar hayat tugasan Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Sumber: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

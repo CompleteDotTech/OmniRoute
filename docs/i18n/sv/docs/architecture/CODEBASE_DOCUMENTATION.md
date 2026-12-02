@@ -317,7 +317,7 @@ Toppnivåfiler i `src/lib/`:
 
 Singleton SQLite databas (`getDbInstance()` i `core.ts`, WAL journalföring).** Skriv aldrig rå SQL i rutter eller hanterare** — gå igenom dessa moduler.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Källa: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Organiserat i 6 undermappar efter syfte.
 
 ## 9. Begär rörledning (sammanfattning)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Källa: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

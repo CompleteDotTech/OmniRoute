@@ -87,11 +87,11 @@ Kanoniniai, versijomis valdomi v3.8.0 platformos Mermaid šaltiniai yra
 [`docs/diagrams/`](../diagrams/README.md). Toliau orientacijai pateikiamos dvi diagramos;
 likusios susietos su konkrečioms sritims skirtais vadovais.
 
-![Užklausos apdorojimo seka (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Užklausos apdorojimo seka (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Šaltinis: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3 sluoksnių atsparumo modelis](../diagrams/exported/resilience-3layers.svg)
+![3 sluoksnių atsparumo modelis](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Šaltinis: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — taip pat susietas su
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ir `CLAUDE.md` atsparumo dokumentacija.

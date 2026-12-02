@@ -87,11 +87,11 @@ v3.8.0 ਪਲੇਟਫਾਰਮ ਲਈ ਮਿਆਰੀ, ਵਰਜਨ-ਨਿਯ�
 [`docs/diagrams/`](../diagrams/README.md) ਵਿੱਚ ਮੌਜੂਦ ਹਨ। ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼ ਲਈ ਹੇਠਾਂ ਦੋ ਮੁੜ ਦਿੱਤੇ ਗਏ ਹਨ;
 ਬਾਕੀ ਉਨ੍ਹਾਂ ਦੀ ਡੋਮੇਨ-ਵਿਸ਼ੇਸ਼ ਗਾਈਡਾਂ ਤੋਂ ਲਿੰਕ ਕੀਤੇ ਗਏ ਹਨ।
 
-![ਬੇਨਤੀ ਪਾਈਪਲਾਈਨ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![ਬੇਨਤੀ ਪਾਈਪਲਾਈਨ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ਸਰੋਤ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-ਪਰਤੀ ਲਚਕੀਲਾਪਣ ਮਾਡਲ](../diagrams/exported/resilience-3layers.svg)
+![3-ਪਰਤੀ ਲਚਕੀਲਾਪਣ ਮਾਡਲ](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ਸਰੋਤ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ਇਸਨੂੰ
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ਅਤੇ `CLAUDE.md` ਦੇ ਲਚਕੀਲਾਪਣ ਹਵਾਲੇ ਤੋਂ ਵੀ ਲਿੰਕ ਕੀਤਾ ਗਿਆ ਹੈ।

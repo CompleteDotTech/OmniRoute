@@ -94,11 +94,11 @@ Kanoniczne, wersjonowane źródła Mermaid platformy v3.8.0 znajdują się w
 [`docs/diagrams/`](../diagrams/README.md). Dwa z nich są odtworzone poniżej dla orientacji;
 pozostałe są linkowane z przewodników domenowych.
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Źródło: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Źródło: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — także linkowane z
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) oraz referencji resilience w `CLAUDE.md`.

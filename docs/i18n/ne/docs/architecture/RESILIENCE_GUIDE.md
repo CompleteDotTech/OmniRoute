@@ -6,7 +6,7 @@
 
 OmniRoute तीन अलग तर सम्बन्धित लचिलोपन संयन्त्रहरू छन्। प्रत्येकको फरक दायरा र उद्देश्य छ। राउटिङ व्यवहार डिबग गर्दा तिनीहरूलाई अलग राख्नुहोस्।
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -667,7 +667,7 @@ quota-text नभएको 429 (साधारण rate limiting) `status_429` r
 
 OmniRoute मा तीनवटा सम्बन्धित तर भिन्न अस्थायी-असफलता संयन्त्रहरू छन्। राउटिङ व्यवहार डिबग गर्दा तिनीहरूको
 स्कोप अलग राख्नुहोस्। एकै नजरमा नक्सा हेर्न
-[3-तह रिजिलियन्स डायाग्राम](../diagrams/exported/resilience-3layers.svg)
+[3-तह रिजिलियन्स डायाग्राम](../../../../diagrams/exported/resilience-3layers.svg)
 (स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 हेर्नुहोस्।
 

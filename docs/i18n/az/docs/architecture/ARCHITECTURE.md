@@ -87,11 +87,11 @@ v3.8.0 platforması üçün kanonik, versiya nəzarətində olan Mermaid mənbə
 [`docs/diagrams/`](../diagrams/README.md) qovluğunda yerləşir. İstiqamətləndirmə üçün onlardan ikisi aşağıda təkrar təqdim olunur;
 qalanlarına müvafiq sahə üzrə təlimatlardan keçid verilir.
 
-![Sorğu emalı xətti (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Sorğu emalı xətti (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Mənbə: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-səviyyəli dayanıqlılıq modeli](../diagrams/exported/resilience-3layers.svg)
+![3-səviyyəli dayanıqlılıq modeli](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Mənbə: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — həmçinin
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) və `CLAUDE.md` dayanıqlılıq istinadında keçid verilib.

@@ -9,7 +9,7 @@
 
 OmniRoute har en ruttmedveten auktoriseringspipeline som spärrar varje API-förfrågan. Klassificeringen är **deterministisk** och **fail-closed** — allt som inte kan klassificeras hamnar som `MANAGEMENT` och kräver en session eller en token av management-kvalitet. Denna sida förklarar modellen för ingenjörer som underhåller rutter eller designar nya slutpunkter.
 
-![AuthZ-pipeline (3 ruttklasser + policyutvärdering)](../diagrams/exported/authz-pipeline.svg)
+![AuthZ-pipeline (3 ruttklasser + policyutvärdering)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Källa: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

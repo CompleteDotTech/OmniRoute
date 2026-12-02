@@ -15,7 +15,7 @@ Cloud Agent कार्य नियमित च्याट पूर्ण�
 कलाकृतिका रूपमा उत्पादन गर्न सक्ने, र फलो-अप सन्देशहरू तथा (केही प्रदायकहरूमा) योजना अनुमोदन चरणहरूलाई समर्थन गर्ने
 टिकाउ, बहु-चरणीय कार्य एकाइ हो।
 
-![Cloud Agent कार्यको जीवनचक्र](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent कार्यको जीवनचक्र](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > स्रोत: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

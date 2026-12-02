@@ -87,11 +87,11 @@ OmniRoute በ Next.js ላይ የተገነባ የአካባቢያዊ AI ማዞሪ�
 [`docs/diagrams/`](../diagrams/README.md) ውስጥ ይገኛሉ። ለመነሻ ግንዛቤ ሁለቱ ከዚህ በታች እንደገና ቀርበዋል፤
 የተቀሩት ከየጎራቸው ጋር በተያያዙ መመሪያዎች ውስጥ ተገናኝተዋል።
 
-![የጥያቄ ሂደት (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![የጥያቄ ሂደት (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ምንጭ፦ [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![ባለ3-ንብርብር የመቋቋም ሞዴል](../diagrams/exported/resilience-3layers.svg)
+![ባለ3-ንብርብር የመቋቋም ሞዴል](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ምንጭ፦ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — እንዲሁም ከ
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) እና ከ `CLAUDE.md` የመቋቋም ማጣቀሻ ጋር ተገናኝቷል።

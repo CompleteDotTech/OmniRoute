@@ -16,7 +16,7 @@ Cloud Agent -tehtävä **ei** ole tavallinen keskustelun täydennyspyyntö. Se o
 työyksikkö, jonka suorittaminen voi kestää minuuteista tunteihin, joka voi tuottaa Pull Requestin
 artefaktinaan ja joka tukee jatkoviestejä sekä (joillakin palveluntarjoajilla) suunnitelman hyväksyntävaiheita.
 
-![Cloud Agent -tehtävän elinkaari](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent -tehtävän elinkaari](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Lähde: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

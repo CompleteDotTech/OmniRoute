@@ -317,7 +317,7 @@ File di primo livello in `src/lib/`:
 
 Database SQLite singleton (`getDbInstance()` in `core.ts`, WAL journaling).** Non scrivere mai SQL grezzo nelle rotte o nei gestori** — passa attraverso questi moduli.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Fonte: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -602,7 +602,7 @@ Organizzata in 6 sottocartelle in base allo scopo.
 
 ## 9. Richiesta di pipeline (riepilogo)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Fonte: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

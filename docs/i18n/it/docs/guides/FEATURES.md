@@ -53,7 +53,7 @@ Gestisci le connessioni ai provider di IA: provider OAuth (Claude Code, Codex), 
 
 Le connessioni OpenRouter possono memorizzare un `preset` specifico per connessione nelle Advanced Settings. Quando è impostato, OmniRoute lo invia come campo di primo livello della richiesta OpenRouter, ad esempio `"preset": "email-copywriter"`, a meno che la richiesta del client non abbia già specificato il proprio `preset`.
 
-![Dashboard dei provider](../screenshots/01-providers.png)
+![Dashboard dei provider](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Miglioramenti combo recenti:
 - **Ordinamento per livelli composito** — `defaultTier -> fallbackTier` ora influenza l'ordine execution/fallback di runtime per i passaggi combinati di livello superiore
 - **Modelli di prompt di sistema** — combo `system_message` supporta i segnaposto `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` e `{{FINGERPRINT}}` lato server, espansi dalla destinazione effettivamente instradata subito prima dell'invio. Consentito e non ricorsivo; i segnaposto sconosciuti rimangono letterali; i valori vuoti si espandono fino a diventare vuoti; i prompt del sistema client non vengono mai riscritti. `{{FINGERPRINT}}` si risolve solo per i provider gratuiti basati su impronte digitali con un'impronta digitale fissata o ruotata automaticamente. — si espande per svuotarsi altrove (ad esempio connessioni con impronta singola, provider non Fp). L'espansione copre il ciclo di invio standard, il round robin e le sessioni di cache di contesto bloccate; la fusione, il caos, la pipeline e le strategie di esecuzione annidata non espandono ancora i segnaposto.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Miglioramenti combo recenti:
 
 Analisi completa dell'utilizzo con consumo dei token, stime dei costi, mappe di calore delle attività, grafici della distribuzione settimanale e suddivisioni per provider.
 
-![Dashboard delle analisi](../screenshots/03-analytics.png)
+![Dashboard delle analisi](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Analisi completa dell'utilizzo con consumo dei token, stime dei costi, mappe di 
 
 Monitoraggio in tempo reale: tempo di attività, memoria, versione, percentili di latenza (p50/p95/p99), statistiche della cache, stati dei circuit breaker dei provider, sessioni attive con monitoraggio delle quote e stato delle destinazioni delle combinazioni.
 
-![Dashboard dello stato](../screenshots/04-health.png)
+![Dashboard dello stato](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Monitoraggio in tempo reale: tempo di attività, memoria, versione, percentili d
 
 Quattro modalità per il debug delle traduzioni API: **Playground** (convertitore di formato), **Chat Tester** (richieste in tempo reale), **Test Bench** (test in batch) e **Live Monitor** (flusso in tempo reale).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Pannello completo delle impostazioni con **7 schede**:
 - **Resilienza** — Persistenza dei limiti di frequenza, regolazione del circuit breaker, disattivazione automatica degli account bloccati, monitoraggio della scadenza dei provider, soglia di passaggio di consegne di **Context Relay** e configurazione del modello di riepilogo, classificazione degli errori 429 per provider e opzione `useUpstream429BreakerHints`, periodi di sospensione dei modelli
 - **Avanzate** — Override della configurazione, audit trail della configurazione, modalità di degradazione del fallback, degradazione della modalità in background per Responses API
 
-![Dashboard delle impostazioni](../screenshots/06-settings.png)
+![Dashboard delle impostazioni](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Pannello completo delle impostazioni con **7 schede**:
 
 Configurazione con un solo clic per gli strumenti di programmazione IA: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor e Factory Droid. Include applicazione/ripristino automatici della configurazione, profili di connessione e mappatura dei modelli.
 
-![Dashboard degli strumenti CLI](../screenshots/07-cli-tools.png)
+![Dashboard degli strumenti CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Genera immagini, video e musica dalla dashboard. Supporta OpenAI, xAI, Together,
 
 Registrazione delle richieste in tempo reale con filtri per provider, modello, account e chiave API. Mostra codici di stato, utilizzo dei token, latenza e dettagli delle risposte.
 
-![Log di utilizzo](../screenshots/08-usage.png)
+![Log di utilizzo](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Registrazione delle richieste in tempo reale con filtri per provider, modello, a
 
 Il tuo endpoint API unificato con suddivisione delle funzionalità: completamenti chat, API Responses, embedding, generazione di immagini, riordinamento, trascrizione audio, sintesi vocale, moderazione e chiavi API registrate. Per l'accesso remoto sono disponibili Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel e il supporto per proxy cloud.
 
-![Dashboard degli endpoint](../screenshots/09-endpoint.png)
+![Dashboard degli endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

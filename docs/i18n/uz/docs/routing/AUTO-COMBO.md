@@ -218,7 +218,7 @@ Bu yerda hujjatlashtirilgan dastlabki chalkashlik haqida [#7992](https://github.
 
 Auto-Combo Engine dinamik ravishda a yordamida har bir so'rov uchun eng yaxshi provider/model tanlaydi** 16 faktorli skoring funktsiyasi** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` da belgilangan). Standart og'irliklar yig'indisi `1.0`; maxsus og'irliklar `normalizeScoringWeights()` tomonidan qayta normallashtiriladi. O'n olti — `cacheAffinity` va `resetWindowAffinity` — ikkitasi `0` standart og'irligini ko'taradi; `reliability` `0` `DEFAULT_WEIGHTS` da olib boradi, lekin `0.03` umumiy paketlarda va `0.04` `reliability-first` da olib boradi va `quality` `0.02` paketlarda olib boradi (`0.03` in `quality-first`): ular hali ham har bir nomzod uchun hisoblab chiqiladi va `cacheAffinity` geyts prompt-kesh deduplication prompt-cache deduplication in the ball tashqari, shuning uchun sukut bo‘yicha ovoz bermaydi.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Manba: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` orqali qayta tiklash). Fayl nomi tarixiy; manba va ko'rsatilgan diagramma `DEFAULT_WEIGHTS` da e'lon qilingan barcha 16 omilni ko'rsatadi.
 

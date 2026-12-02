@@ -16,7 +16,7 @@ API ndị pụrụ iche nke onye na-eweta ọrụ.
 nwere ọtụtụ usoro, nke nwere ike iwe nkeji ruo ọtụtụ awa, nwee ike ịmepụta Pull Request dị ka
 artifact ya, ma na-akwado ozi ndị ọzọ na-esochi na (n'aka ụfọdụ ndị na-eweta ọrụ) ọnụ ụzọ nkwado atụmatụ.
 
-![Usoro ndụ ọrụ Onye Nnọchi Anya Igwe Ojii](../diagrams/exported/cloud-agent-flow.svg)
+![Usoro ndụ ọrụ Onye Nnọchi Anya Igwe Ojii](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Isi iyi: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

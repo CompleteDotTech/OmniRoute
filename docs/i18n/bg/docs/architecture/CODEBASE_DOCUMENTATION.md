@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 Singleton SQLite база данни (`getDbInstance()` в `core.ts`, WAL журналиране).** Никога не пишете необработен SQL в маршрути или манипулатори** — премине през тези модули.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Източник: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. Тръбопровод за заявки (обобщение)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Източник: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

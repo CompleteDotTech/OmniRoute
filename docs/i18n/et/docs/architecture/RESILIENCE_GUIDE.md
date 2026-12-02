@@ -6,7 +6,7 @@
 
 OmniRoute on kolm erinevat, kuid omavahel seotud vastupidavusmehhanismi. Igal neist on erinev ulatus ja eesmärk. Hoidke need marsruutimise käitumise silumisel eraldi.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Allikas: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -732,7 +732,7 @@ Ausad piirangud:
 
 OmniRoute'il on kolm omavahel seotud, kuid eristatavat ajutiste tõrgete mehhanismi. Hoia nende
 ulatused marsruutimiskäitumise silumisel selgelt eraldi. Kiirülevaate saamiseks vaata
-[3-kihilist tõrkekindluse diagrammi](../diagrams/exported/resilience-3layers.svg)
+[3-kihilist tõrkekindluse diagrammi](../../../../diagrams/exported/resilience-3layers.svg)
 (lähtefail: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)).
 
 ### Pakkuja kaitselüliti

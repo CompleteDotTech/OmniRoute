@@ -191,7 +191,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 자동 콤보 엔진은 다음을 사용하여 각 요청에 가장 적합한 provider/model 동적으로 선택합니다.** 16요인 채점 기능** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` 에 정의됨) 기본 가중치 합계는 `1.0` 입니다. 사용자 정의 가중치는 `normalizeScoringWeights()` 에 의해 재정규화됩니다. 16개의 — `cacheAffinity` 및 `resetWindowAffinity` — 중 2개는 `0` 의 기본 가중치를 갖습니다. `reliability` `DEFAULT_WEIGHTS` 에서 `0` 운반하지만 zqq에서는 `0.03`, `reliability-first` 에서 `0.04` 운반하며, `quality` `0.02` 팩으로 운반합니다(`0.03` 에서 `quality-first`): 여전히 모든 후보에 대해 계산되며 `cacheAffinity` 점수 외부에서 프롬프트 캐시 중복 제거를 수행하므로 팩이 수행하는 동안 기본 팩터가 0인 요소는 기본적으로 투표하지 않습니다.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > 소스: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` 통해 재생성). 파일 이름은 역사적입니다. 소스 및 렌더링된 다이어그램은 `DEFAULT_WEIGHTS` 에 선언된 16개 요소를 모두 보여줍니다.
 

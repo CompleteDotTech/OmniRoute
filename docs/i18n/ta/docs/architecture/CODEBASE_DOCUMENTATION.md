@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 சிங்கிள்டன் SQLite தரவுத்தளம் ( `core.ts` இல்`getDbInstance()`, WAL ஜர்னலிங்).** raw SQL வழிகளில் அல்லது கையாளுபவர்களில் எழுத வேண்டாம்** — இந்த தொகுதிகள் வழியாக செல்கிறது.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > ஆதாரம்: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. கோரிக்கை பைப்லைன் (சுருக்கம்)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ஆதாரம்: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

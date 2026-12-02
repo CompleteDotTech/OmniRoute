@@ -87,11 +87,11 @@ v3.8.0 プラットフォームの正規かつバージョン管理された Mer
 [`docs/diagrams/`](../diagrams/README.md) にあります。概要把握のため、そのうち 2 つを以下に再掲します。
 その他は、各ドメイン固有のガイドからリンクされています。
 
-![リクエストパイプライン (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![リクエストパイプライン (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ソース: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3層レジリエンスモデル](../diagrams/exported/resilience-3layers.svg)
+![3層レジリエンスモデル](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ソース: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) —
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) および `CLAUDE.md` のレジリエンスリファレンスからもリンクされています。

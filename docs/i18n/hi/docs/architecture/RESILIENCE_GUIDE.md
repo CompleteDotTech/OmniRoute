@@ -6,7 +6,7 @@
 
 OmniRoute में तीन विशिष्ट लेकिन संबंधित लचीलापन तंत्र हैं। प्रत्येक का एक अलग दायरा और उद्देश्य है। रूटिंग व्यवहार को डीबग करते समय उन्हें अलग रखें।
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -801,7 +801,7 @@ quota-text fallback (`buildSubscriptionQuotaFallback`, `accountFallback.ts`; 1h 
 
 OmniRoute में तीन परस्पर संबंधित लेकिन अलग-अलग अस्थायी-विफलता तंत्र हैं। रूटिंग व्यवहार
 डिबग करते समय इनके दायरे को अलग रखें। एक नज़र में समझने के लिए
-[3-लेयर रेज़िलिएन्स डायग्राम](../diagrams/exported/resilience-3layers.svg)
+[3-लेयर रेज़िलिएन्स डायग्राम](../../../../diagrams/exported/resilience-3layers.svg)
 (स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)) देखें।
 
 ### प्रोवाइडर सर्किट ब्रेकर

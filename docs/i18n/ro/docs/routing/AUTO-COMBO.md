@@ -211,7 +211,7 @@ Consultați [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) și [
 
 Motorul Auto-Combo selectează dinamic cel mai bun provider/model pentru fiecare solicitare folosind a** Funcția de punctare cu 16 factori** (definit în `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Suma ponderilor implicite este `1.0`; Greutățile personalizate sunt renormalizate prin `normalizeScoringWeights()`. Două dintre cele șaisprezece — `cacheAffinity` și `resetWindowAffinity` — poartă o pondere implicită de `0`; `reliability` poartă `0` în `DEFAULT_WEIGHTS`, dar `0.03` în pachete generice și `0.04` în `reliability-first`, iar `quality` poartă `0.02` în pachete (`0.03` în `quality-first`): acestea sunt încă calculate pentru fiecare candidat, iar `cacheAffinity` porți deduplicarea prompt-cache în afara scorului, astfel încât pachetele pur și simplu nu votează implicit.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Sursa: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regenerare prin `npm run docs:render-diagrams`). Numele fișierului este istoric; sursa și diagrama redată arată toți cei 16 factori declarați în `DEFAULT_WEIGHTS`.
 

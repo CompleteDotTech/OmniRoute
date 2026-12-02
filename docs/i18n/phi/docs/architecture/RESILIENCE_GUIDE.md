@@ -6,7 +6,7 @@
 
 OmniRoute ay may tatlong natatanging ngunit magkakaugnay na mekanismo ng resilience. Ang bawat isa ay may iba't ibang saklaw at layunin. Panatilihing hiwalay ang mga ito kapag nagde-debug ng gawi sa pagruruta.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Pinagmulan: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -736,7 +736,7 @@ Mga tapat na limitasyon:
 
 May tatlong magkakaugnay ngunit magkakaibang mekanismo ng pansamantalang kabiguan ang OmniRoute.
 Panatilihing hiwalay ang kanilang saklaw kapag nagde-debug ng pag-uugali ng pagruruta. Tingnan ang
-[3-layer resilience diagram](../diagrams/exported/resilience-3layers.svg)
+[3-layer resilience diagram](../../../../diagrams/exported/resilience-3layers.svg)
 (pinagmulan: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 para sa map na madaling tingnan sa isang sulyap.
 

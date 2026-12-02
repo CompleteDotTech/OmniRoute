@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 Singleton база даних SQLite (`getDbInstance()` у `core.ts`, WAL журналювання).** Ніколи не пишіть необроблений SQL у маршрути чи обробники** — пройти через ці модулі.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Джерело: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. Конвеєр запитів (підсумок)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Джерело: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

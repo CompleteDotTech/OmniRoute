@@ -328,7 +328,7 @@ Data, sinxronizasiya, OAuth, bacarıq, yaddaş və digər məlumatları həmiş�
 Singleton SQLite verilənlər bazası (`getDbInstance()` in `core.ts`, WAL jurnallaşdırması).
 **Marşrutlarda və ya handler-lərdə heç vaxt xam SQL yazmayın** — bu modullar vasitəsilə işləyin.
 
-![Verilənlər bazası sxeminə ümumi baxış (seçilmiş əsas cədvəllər)](../diagrams/exported/db-schema-overview.svg)
+![Verilənlər bazası sxeminə ümumi baxış (seçilmiş əsas cədvəllər)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Mənbə: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -705,7 +705,7 @@ Təyinatına görə 6 alt qovluqda təşkil olunub.
 
 ## 9. Sorğu konveyeri (Xülasə)
 
-![Sorğu konveyeri (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Sorğu konveyeri (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Mənbə: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

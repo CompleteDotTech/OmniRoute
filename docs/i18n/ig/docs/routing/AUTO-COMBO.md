@@ -210,7 +210,7 @@ Lee [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) na [#7111](ht
 
 Igwe nchikota akpaaka na-ahọrọ provider/model kacha mma maka arịrịọ ọ bụla site na iji a** Ọrụ akara 16** (akọwapụtara na `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Nchikota arọ nke ndabara na `1.0`; A na-emezigharị ịdị arọ omenala site na `normalizeScoringWeights()`. Abụọ n'ime iri na isii — `cacheAffinity` na `resetWindowAffinity` — na-ebu ibu arọ nke `0`; `reliability` na-ebu `0` na `DEFAULT_WEIGHTS` mana `0.03` na ngwugwu jeneriki na `0.04` na `reliability-first`, na `quality` na-ebu `0.02` na ngwugwu (`0.03` na `quality-first`): a ka na-agbakọ ha maka onye ọ bụla na-eme ntuli aka, na `cacheAffinity` gates Quick-cache deduplication na-abụghị akara, ya mere ihe efu efu anaghị eme votu na ndabara mgbe ngwugwu na-eme.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Isi mmalite: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (megharia site na `npm run docs:render-diagrams`). Aha faịlụ bụ akụkọ ihe mere eme; isi mmalite na eserese eserese na-egosi ihe niile 16 ekwuputara na `DEFAULT_WEIGHTS`.
 

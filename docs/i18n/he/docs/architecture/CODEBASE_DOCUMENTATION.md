@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 מסד נתונים של Singleton SQLite (`getDbInstance()` in `core.ts`, WAL journaling).** לעולם אל תכתוב SQL גולמי במסלולים או במטפלים** — לעבור על המודולים האלה.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > מקור: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. בקש צינור (סיכום)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > מקור: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

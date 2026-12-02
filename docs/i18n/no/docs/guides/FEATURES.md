@@ -53,7 +53,7 @@ Administrer tilkoblinger til AI-leverandører: OAuth-leverandører (Claude Code,
 
 OpenRouter-tilkoblinger kan lagre en `preset` per tilkobling i Avanserte innstillinger. Når denne er angitt, sender OmniRoute den som et felt på øverste nivå i OpenRouter-forespørselen, for eksempel `"preset": "email-copywriter"`, med mindre klientforespørselen allerede har angitt sin egen `preset`.
 
-![Leverandørkontrollpanel](../screenshots/01-providers.png)
+![Leverandørkontrollpanel](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Nylige kombinasjonsforbedringer:
 - **Bestilling av komposittlag** — `defaultTier -> fallbackTier` påvirker nå runtime execution/fallback rekkefølgen for kombinasjonstrinn på toppnivå
 - **Systemmeldingsmaler** — combo `system_message` støtter server-side `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` og `{{FINGERPRINT}}` plassholdere, utvidet fra det faktisk rutede målet rett før sending. Godkjent og ikke-rekursiv; ukjente plassholdere forblir bokstavelige; tomme verdier utvides til tomme; klientsystemmeldinger skrives aldri om. `{{FINGERPRINT}}` løses bare for fingeravtrykkbaserte gratisleverandører med et festet eller automatisk rotert fingeravtrykk — det utvides til tom andre steder (f.eks. enkeltfingeravtrykkstilkoblinger, ikke-fp-leverandører). Utvidelsen dekker standard forsendelsessløyfe, round-robin og festede kontekstbufferøkter; fusjon, kaos, pipeline og nested-execute-strategier utvider ikke plassholdere ennå.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Nylige kombinasjonsforbedringer:
 
 Omfattende bruksanalyse med tokenforbruk, kostnadsestimater, aktivitetsvarmekart, diagrammer for ukentlig fordeling og oppdelinger per leverandør.
 
-![Analysekontrollpanel](../screenshots/03-analytics.png)
+![Analysekontrollpanel](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Omfattende bruksanalyse med tokenforbruk, kostnadsestimater, aktivitetsvarmekart
 
 Sanntidsovervåking: oppetid, minne, versjon, latenspersentiler (p50/p95/p99), hurtigbufferstatistikk, tilstander for leverandørenes kretsbrytere, aktive kvoteovervåkede økter og helsetilstand for kombinasjonsmål.
 
-![Kontrollpanel for systemhelse](../screenshots/04-health.png)
+![Kontrollpanel for systemhelse](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Sanntidsovervåking: oppetid, minne, versjon, latenspersentiler (p50/p95/p99), h
 
 Fire moduser for feilsøking av API-oversettelser: **Sandkasse** (formatkonvertering), **Chat-tester** (direkteforespørsler), **Testbenk** (gruppetester) og **Direkteovervåking** (sanntidsstrøm).
 
-![Oversetter-sandkasse](../screenshots/05-translator.png)
+![Oversetter-sandkasse](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Omfattende innstillingspanel med **7 faner**:
 - **Robusthet** — Bevaring av hastighetsgrenser, finjustering av effektbryter, automatisk deaktivering av utestengte kontoer, overvåking av leverandørutløp, **Kontekstoverføring** med terskel for overlevering og konfigurasjon av oppsummeringsmodell, leverandørspesifikk 429-klassifisering og bryteren `useUpstream429BreakerHints`, modellnedkjøling
 - **Avansert** — Konfigurasjonsoverstyringer, revisjonsspor for konfigurasjon, degraderingsmodus for reserveløsning, degradering av bakgrunnsmodus for Responses API
 
-![Kontrollpanel for innstillinger](../screenshots/06-settings.png)
+![Kontrollpanel for innstillinger](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Omfattende innstillingspanel med **7 faner**:
 
 Ettklikkskonfigurasjon for KI-kodeverktøy: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor og Factory Droid. Inkluderer automatisk bruk og tilbakestilling av konfigurasjon, tilkoblingsprofiler og modelltilordning.
 
-![Kontrollpanel for CLI-verktøy](../screenshots/07-cli-tools.png)
+![Kontrollpanel for CLI-verktøy](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generer bilder, videoer og musikk fra kontrollpanelet. Støtter OpenAI, xAI, Tog
 
 Sanntidslogging av forespørsler med filtrering etter leverandør, modell, konto og API-nøkkel. Viser statuskoder, tokenbruk, ventetid og svardetaljer.
 
-![Brukslogger](../screenshots/08-usage.png)
+![Brukslogger](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Sanntidslogging av forespørsler med filtrering etter leverandør, modell, konto
 
 Det enhetlige API-endepunktet ditt med oversikt over funksjonalitet: Chat Completions, Responses API, Embeddings, bildegenerering, omrangering, lydtranskripsjon, tekst-til-tale, moderering og registrerte API-nøkler. Støtte for Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel og skyproxy er tilgjengelig for ekstern tilgang.
 
-![Endepunktkontrollpanel](../screenshots/09-endpoint.png)
+![Endepunktkontrollpanel](../../../../screenshots/09-endpoint.png)
 
 ---
 

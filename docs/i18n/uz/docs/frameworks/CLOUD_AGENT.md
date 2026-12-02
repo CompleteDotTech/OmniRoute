@@ -17,7 +17,7 @@ soatgacha davom etishi, artefakt sifatida Pull Request yaratishi hamda keyingi x
 (ayrim provayderlarda) reja tasdiqlash bosqichlarini qo‘llab-quvvatlashi mumkin bo‘lgan,
 saqlanuvchi, ko‘p bosqichli ish birligidir.
 
-![Cloud Agent vazifasining hayot sikli](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent vazifasining hayot sikli](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Manba: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

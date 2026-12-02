@@ -53,7 +53,7 @@ Beheer verbindingen met AI-providers: OAuth-providers (Claude Code, Codex), API-
 
 Voor OpenRouter-verbindingen kan per verbinding een `preset` worden opgeslagen onder Advanced Settings. Wanneer deze is ingesteld, verstuurt OmniRoute deze als een veld op het hoogste niveau van het OpenRouter-verzoek, bijvoorbeeld `"preset": "email-copywriter"`, tenzij het clientverzoek al een eigen `preset` bevat.
 
-![Providerdashboard](../screenshots/01-providers.png)
+![Providerdashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Recente combo-verbeteringen:
 - **Samengestelde laagbestelling** — `defaultTier -> fallbackTier` beïnvloedt nu de runtime execution/fallback volgorde voor combo-stappen op het hoogste niveau
 - **Sjablonen voor systeemprompts** — combo `system_message` ondersteunt server-side `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` en `{{FINGERPRINT}}` tijdelijke aanduidingen, uitgebreid vanaf het feitelijk gerouteerde doel vlak voor verzending. Staat op de toelatingslijst en is niet-recursief; onbekende tijdelijke aanduidingen blijven letterlijk; lege waarden breiden uit naar leeg; clientsysteemprompts worden nooit herschreven. `{{FINGERPRINT}}` werkt alleen voor gratis providers op basis van vingerafdrukken met een vastgezette of automatisch geroteerde vingerafdruk. — breidt zich uit om elders te worden leeggemaakt (bijvoorbeeld verbindingen met één vingerafdruk, niet-FP-providers). De uitbreiding omvat de standaard dispatch-loop-, round-robin- en vastgezette context-cache-sessies; fusie-, chaos-, pijplijn- en geneste-uitvoerstrategieën breiden de tijdelijke aanduidingen nog niet uit.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Recente combo-verbeteringen:
 
 Uitgebreide gebruiksanalyses met tokenverbruik, kostenramingen, activiteitsheatmaps, grafieken met wekelijkse verdelingen en uitsplitsingen per provider.
 
-![Analysedashboard](../screenshots/03-analytics.png)
+![Analysedashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Uitgebreide gebruiksanalyses met tokenverbruik, kostenramingen, activiteitsheatm
 
 Realtimebewaking van uptime, geheugen, versie, latentiepercentielen (p50/p95/p99), cachestatistieken, statussen van circuitbreakers van providers, actieve sessies met quotabewaking en de status van combinatiedoelen.
 
-![Systeemstatusdashboard](../screenshots/04-health.png)
+![Systeemstatusdashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Realtimebewaking van uptime, geheugen, versie, latentiepercentielen (p50/p95/p99
 
 Vier modi voor het debuggen van API-vertalingen: **Playground** (formaatconverter), **Chat Tester** (liveverzoeken), **Test Bench** (batchtests) en **Live Monitor** (realtimestream).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Uitgebreid instellingenpaneel met **7 tabbladen**:
 - **Veerkracht** — Persistentie van snelheidslimieten, afstemming van de circuitbreaker, automatisch uitschakelen van geblokkeerde accounts, bewaking van het verlopen van providers, overdrachtsdrempel voor **Context Relay** en configuratie van het samenvattingsmodel, 429-classificatie per provider en de schakelaar `useUpstream429BreakerHints`, modelcooldowns
 - **Geavanceerd** — Configuratieoverschrijvingen, audittrail van configuraties, fallback-degradatiemodus, degradatie van de achtergrondmodus voor de Responses API
 
-![Instellingendashboard](../screenshots/06-settings.png)
+![Instellingendashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Uitgebreid instellingenpaneel met **7 tabbladen**:
 
 Configuratie met één klik voor AI-programmeertools: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor en Factory Droid. Biedt geautomatiseerde toepassing/reset van configuraties, verbindingsprofielen en modeltoewijzing.
 
-![Dashboard voor CLI-tools](../screenshots/07-cli-tools.png)
+![Dashboard voor CLI-tools](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Genereer afbeeldingen, video's en muziek vanuit het dashboard. Ondersteunt OpenA
 
 Realtime registratie van aanvragen met filters op provider, model, account en API-sleutel. Toont statuscodes, tokengebruik, latentie en responsdetails.
 
-![Gebruikslogboeken](../screenshots/08-usage.png)
+![Gebruikslogboeken](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Realtime registratie van aanvragen met filters op provider, model, account en AP
 
 Uw uniforme API-eindpunt met een overzicht van de mogelijkheden: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations en geregistreerde API-sleutels. Ondersteuning voor Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel en cloudproxy's is beschikbaar voor externe toegang.
 
-![Eindpuntdashboard](../screenshots/09-endpoint.png)
+![Eindpuntdashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -9,7 +9,7 @@
 
 OmniRoute memiliki pipeline otorisasi yang sadar rute yang menjaga setiap permintaan API. Klasifikasi bersifat **deterministik** dan **fail-closed** — apa pun yang tidak dapat diklasifikasikan akan berakhir sebagai `MANAGEMENT` dan memerlukan sesi atau token tingkat manajemen. Halaman ini menjelaskan model untuk insinyur yang memelihara rute atau merancang endpoint baru.
 
-![Pipeline AuthZ (3 kelas rute + evaluasi kebijakan)](../diagrams/exported/authz-pipeline.svg)
+![Pipeline AuthZ (3 kelas rute + evaluasi kebijakan)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Sumber: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

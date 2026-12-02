@@ -53,7 +53,7 @@ Bainistigh ceangail soláthraithe AI: soláthraithe OAuth (Claude Code, Codex), 
 
 Is féidir le ceangail OpenRouter stóráil `preset` in aghaidh an cheangail i Socraithe Ardshocraíochta. Nuair a shocraítear é, seolann OmniRoute é mar réimse iarratais barrleibhél OpenRouter, mar shampla `"preset": "email-copywriter"`, mura bhfuil `preset` féin curtha ar fáil ag an iarratas cliént cheana féin.
 
-![Deais Soláthraithe](../screenshots/01-providers.png)
+![Deais Soláthraithe](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -82,7 +82,7 @@ Feabhsuithe le déanaí ar theaglamaí:
   taisce comhthéacs pinnithe; ní leathnaíonn straitéisí fusion, chaos, pipeline
   agus nested-execute sealbhóirí ionaid go fóill.
 
-![Painéal na dTeaglamaí](../screenshots/02-combos.png)
+![Painéal na dTeaglamaí](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -90,7 +90,7 @@ Feabhsuithe le déanaí ar theaglamaí:
 
 Anailísíocht úsáide chuimsitheach le tomhaltas comharthaí, meastacháin costais, mapaí teasa gníomhaíochta, cairteanna dáileadh seachtainiúla, agus breakdown in aghaidh an sholáthraí.
 
-![Deais Anailísíochta](../screenshots/03-analytics.png)
+![Deais Anailísíochta](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -98,7 +98,7 @@ Anailísíocht úsáide chuimsitheach le tomhaltas comharthaí, meastacháin cos
 
 Monatóireacht fhíor-am: am ag obair, cuimhne, leagan, céatadáin moille (p50/p95/p99), staitisticí taisce, stáit briseadóir slabhra soláthraithe, seisiúin ghníomhacha le faireamh ceadanna, agus sláinte spriocanna combo.
 
-![Deais Sláinte](../screenshots/04-health.png)
+![Deais Sláinte](../../../../screenshots/04-health.png)
 
 ---
 
@@ -106,7 +106,7 @@ Monatóireacht fhíor-am: am ag obair, cuimhne, leagan, céatadáin moille (p50/
 
 Ceithre mhodh chun aistriúcháin API a dhífhabhtú: **Clósúchán** (tiontaire formáide), **Tástálaí Comhrá** (iarratais bheo), **Binse Tástála** (tástálacha baisc), agus **Monatóir Beo** (sruth fíor-ama).
 
-![Clósúchán Aistritheora](../screenshots/05-translator.png)
+![Clósúchán Aistritheora](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -134,7 +134,7 @@ Painéal socruithe cuimsitheach le **7 gcluaisín**:
 - **Athléimneacht** — Leanúnachas teorann ráta, tiúnadh scoradáin chiorcaid, díchumasú uathoibríoch cuntas toirmiscthe, monatóireacht ar dhul in éag soláthraithe, tairseach aistrithe **Sealaíocht Chomhthéacs** agus cumraíocht múnla achoimre, aicmiú 429 in aghaidh an tsoláthraí & scorán `useUpstream429BreakerHints`, tréimhsí fuaraithe múnla
 - **Ard** — Forlíonta cumraíochta, rianta iniúchta cumraíochta, mód díghrádaithe titime, mód díghrádaithe cúlra do API Freagraí
 
-![Deais Socruithe](../screenshots/06-settings.png)
+![Deais Socruithe](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -142,7 +142,7 @@ Painéal socruithe cuimsitheach le **7 gcluaisín**:
 
 Cumraíocht aon-chliceáil d'uirlisí códála AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, agus Factory Droid. Gnéithe cur i bhfeidhm/athshocrú uathoibríoch cumraíochta, próifílí ceangail, agus mapáil múnla.
 
-![Deais Uirlisí CLI](../screenshots/07-cli-tools.png)
+![Deais Uirlisí CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -240,7 +240,7 @@ Gin pictiúirí, físeáin, agus ceol ón mbord. Tacaíonn sé le OpenAI, xAI, T
 
 Logáil iarratais fíor-ama le scagadh de réir soláthraí, samhla, cuntais, agus eochair API. Taispeánann sé códanna stádais, úsáid comharthaí, moill, agus sonraí freagra.
 
-![Logaí Úsáide](../screenshots/08-usage.png)
+![Logaí Úsáide](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -248,7 +248,7 @@ Logáil iarratais fíor-ama le scagadh de réir soláthraí, samhla, cuntais, ag
 
 Do thamaí API aonfhoirme le miondealú cumais: Comhlánúchtaí Comhrá, Freagraí API, Leabú, Gin Pictiúir, Athraing, Transcríobh Fuaime, Téacs-go-Glór, Moderáíochtaí, agus eochracha API cláraithe. Tacaíocht le Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, agus seachthreoraí scamall le haghaidh rochtain iargúlta.
 
-![Painéal Túama](../screenshots/09-endpoint.png)
+![Painéal Túama](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -6,7 +6,7 @@
 
 OmniRoute ir trīs atšķirīgi, bet saistīti noturības mehānismi. Katram no tiem ir atšķirīgs darbības joma un mērķis. Atkļūdojot maršrutēšanas darbību, turiet tos atsevišķi.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Avots: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -749,7 +749,7 @@ kvota. Godīgi ierobežojumi:
 
 OmniRoute ir trīs savstarpēji saistīti, bet atšķirīgi pagaidu kļūmju mehānismi. Atkļūdojot
 maršrutēšanas uzvedību, turiet to darbības jomas atsevišķi. Skatiet
-[3 slāņu noturības diagrammu](../diagrams/exported/resilience-3layers.svg)
+[3 slāņu noturības diagrammu](../../../../diagrams/exported/resilience-3layers.svg)
 (avots: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)),
 lai ātri gūtu pārskatu.
 

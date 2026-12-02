@@ -210,7 +210,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine प्रत्येक अनुरोध के लिए सर्वोत्तम प्रदाता/मॉडल को एक **16-कारक स्कोरिंग फ़ंक्शन** (`open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` में परिभाषित) का उपयोग करके गतिशील रूप से चुनता है। डिफ़ॉल्ट भारों का योग `1.0` होता है; कस्टम भारों को `normalizeScoringWeights()` द्वारा पुनः सामान्यीकृत किया जाता है। इन सोलह में से दो — `cacheAffinity` और `resetWindowAffinity` — का डिफ़ॉल्ट भार `0` है; `reliability` का `DEFAULT_WEIGHTS` में भार `0`, लेकिन सामान्य पैक्स में `0.03` और `reliability-first` में `0.04` है, तथा `quality` का पैक्स में भार `0.02` (`quality-first` में `0.03`) है: फिर भी प्रत्येक उम्मीदवार के लिए इनकी गणना की जाती है, और `cacheAffinity` स्कोर के बाहर प्रॉम्प्ट-कैश डीडुप्लिकेशन को नियंत्रित करता है, इसलिए शून्य-डिफ़ॉल्ट वाले कारक डिफ़ॉल्ट रूप से वोट नहीं करते, जबकि पैक्स ऐसा करते हैं।
 
-![Auto-Combo की 16-कारक स्कोरिंग](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo की 16-कारक स्कोरिंग](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > स्रोत: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (`npm run docs:render-diagrams` के माध्यम से पुनः जनरेट करें)। फ़ाइल नाम ऐतिहासिक है; स्रोत और रेंडर किया गया आरेख `DEFAULT_WEIGHTS` में घोषित सभी 16 कारक दिखाते हैं।
 

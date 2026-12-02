@@ -53,7 +53,7 @@ v3.7.x → v3.8.0 週期新增了零設定自動路由、新提供者、OAuth �
 
 OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`。設定後，OmniRoute 會將其作為 OpenRouter 的頂層請求欄位傳送，例如 `"preset": "email-copywriter"`；但若用戶端請求已提供自己的 `preset`，則不會覆寫。
 
-![提供者儀表板](../screenshots/01-providers.png)
+![提供者儀表板](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`
 - **複合層排序**— `defaultTier -> fallbackTier`現在影響頂層組合步驟的運行時execution/fallback順序
 - **系統提示模板**—組合`system_message`支援伺服器端`{{MODEL_ID}}`、 `{{PROVIDER_ID}}`、 `{{ACCOUNT}}`和`{{FINGERPRINT}}`佔位符，在調度之前從實際路由的目標擴展。列入許可名單且非遞歸；未知的佔位符保持原義；空值擴展為空；客戶端系統提示永遠不會被重寫。 `{{FINGERPRINT}}`僅解析具有固定或自動旋轉指紋—的基於指紋的免費提供者，它會擴展到其他地方的空（例如單指紋連接、非 fp 提供者）。擴展涵蓋標準調度循環、循環和固定上下文快取會話；融合、混沌、管道和嵌套執行策略尚未擴展佔位符。
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`
 
 提供全面的用量分析，包括權杖消耗量、成本估算、活動熱圖、每週分布圖表，以及各提供者的細項分析。
 
-![分析儀表板](../screenshots/03-analytics.png)
+![分析儀表板](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`
 
 即時監控：運作時間、記憶體、版本、延遲百分位數（p50/p95/p99）、快取統計資料、提供者斷路器狀態、作用中的配額監控工作階段，以及組合目標健康狀態。
 
-![健康狀態儀表板](../screenshots/04-health.png)
+![健康狀態儀表板](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`
 
 四種用於偵錯 API 翻譯的模式：**遊樂場**（格式轉換器）、**聊天測試器**（即時請求）、**測試平台**（批次測試）及**即時監控器**（即時串流）。
 
-![翻譯器遊樂場](../screenshots/05-translator.png)
+![翻譯器遊樂場](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`
 - **韌性** — 速率限制持久化、斷路器調校、自動停用遭封鎖的帳戶、提供者到期監控、**內容中繼**交接閾值及摘要模型設定、各提供者的 429 分類與 `useUpstream429BreakerHints` 切換開關、模型冷卻時間
 - **進階** — 設定覆寫、設定稽核軌跡、後援降級模式、Responses API 的背景模式降級
 
-![設定儀表板](../screenshots/06-settings.png)
+![設定儀表板](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ OpenRouter 連線可在「進階設定」中儲存每個連線專屬的 `preset`
 
 一鍵設定 AI 程式設計工具：Claude Code、Codex CLI、OpenClaw、Kilo Code、Antigravity、Cline、Continue、Cursor 及 Factory Droid。功能包括自動套用／重設設定、連線設定檔及模型對應。
 
-![CLI 工具儀表板](../screenshots/07-cli-tools.png)
+![CLI 工具儀表板](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ OAuth提供者的一鍵「修復環境」操作可恢復遺失的環境變數並
 
 即時記錄請求，並可依提供者、模型、帳戶及 API 金鑰篩選。顯示狀態碼、權杖用量、延遲時間及回應詳細資料。
 
-![用量記錄](../screenshots/08-usage.png)
+![用量記錄](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ OAuth提供者的一鍵「修復環境」操作可恢復遺失的環境變數並
 
 您的統一 API 端點，並提供各項功能明細：Chat Completions、Responses API、Embeddings、Image Generation、Reranking、Audio Transcription、Text-to-Speech、Moderations，以及已註冊的 API 金鑰。支援 Cloudflare Quick Tunnel、Tailscale Funnel、ngrok Tunnel 及雲端代理，以供遠端存取。
 
-![端點儀表板](../screenshots/09-endpoint.png)
+![端點儀表板](../../../../screenshots/09-endpoint.png)
 
 ---
 

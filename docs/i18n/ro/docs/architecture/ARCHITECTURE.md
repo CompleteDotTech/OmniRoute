@@ -87,11 +87,11 @@ Sursele Mermaid canonice, cu versiuni controlate, pentru platforma v3.8.0 se afl
 [`docs/diagrams/`](../diagrams/README.md). Două dintre acestea sunt reproduse mai jos pentru orientare;
 celelalte sunt incluse ca linkuri în ghidurile specifice domeniilor lor.
 
-![Fluxul de procesare a cererilor (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Fluxul de procesare a cererilor (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sursă: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Model de reziliență cu 3 straturi](../diagrams/exported/resilience-3layers.svg)
+![Model de reziliență cu 3 straturi](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sursă: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — inclus și ca link în
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) și în referința privind reziliența din `CLAUDE.md`.

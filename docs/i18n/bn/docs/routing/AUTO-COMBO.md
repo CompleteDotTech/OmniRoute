@@ -190,7 +190,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 অটো-কম্বো ইঞ্জিন গতিশীলভাবে a ব্যবহার করে প্রতিটি অনুরোধের জন্য সেরা provider/model নির্বাচন করে** 16-ফ্যাক্টর স্কোরিং ফাংশন** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` তে সংজ্ঞায়িত)। ডিফল্ট ওজনের যোগফল `1.0`; কাস্টম ওজন `normalizeScoringWeights()` দ্বারা পুনর্নবীকরণ করা হয়। ষোলটির মধ্যে দুটি — `cacheAffinity` এবং `resetWindowAffinity` — `0` এর একটি ডিফল্ট ওজন বহন করে; `reliability` `DEFAULT_WEIGHTS` এ `0` বহন করে কিন্তু জেনেরিক প্যাকগুলিতে `0.03` এবং `reliability-first` তে `0.04`, এবং `quality` প্যাকে `0.02` বহন করে (`0.03` এ `quality-first`): সেগুলি এখনও প্রতিটি প্রার্থীর জন্য গণনা করা হয়, এবং `cacheAffinity` গেট প্রম্পট-ক্যাশে ডিডুপ্লিকেশনের মাধ্যমে ভোটের স্কোর-এর বাইরে নয়, তাই প্যাকগুলি করে।
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > উত্স: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` এর মাধ্যমে পুনরুদ্ধার করুন)। ফাইলের নাম ঐতিহাসিক; উৎস এবং রেন্ডার করা ডায়াগ্রাম `DEFAULT_WEIGHTS` তে ঘোষিত সমস্ত 16টি ফ্যাক্টর দেখায়।
 

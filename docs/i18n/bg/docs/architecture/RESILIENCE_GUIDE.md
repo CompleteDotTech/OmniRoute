@@ -6,7 +6,7 @@
 
 OmniRoute има три различни, но свързани механизма за устойчивост. Всеки от тях има различен обхват и предназначение. Разграничаването им е важно при отстраняване на проблеми с поведението на маршрутизирането.
 
-![3-слоен модел на устойчивост](../diagrams/exported/resilience-3layers.svg)
+![3-слоен модел на устойчивост](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Източник: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -793,7 +793,7 @@ IP семейството в cooldown. За доставчик в allowlist ог
 
 OmniRoute има три свързани, но различни механизма за временни откази. Пазете техния
 обхват разделен при отстраняване на грешки в поведението на маршрутизирането. Вижте
-[диаграмата на 3-слойната устойчивост](../diagrams/exported/resilience-3layers.svg)
+[диаграмата на 3-слойната устойчивост](../../../../diagrams/exported/resilience-3layers.svg)
 (източник: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 за карта с един поглед.
 

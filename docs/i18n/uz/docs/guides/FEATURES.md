@@ -53,7 +53,7 @@ AI provayder ulanishlarini boshqaring: OAuth provayderlari (Claude Code, Codex),
 
 OpenRouter ulanishlari Kengaytirilgan sozlamalarda har bir ulanish uchun alohida `preset` saqlashi mumkin. U oʻrnatilgan boʻlsa, mijoz soʻrovi oʻzining `preset` qiymatini allaqachon taqdim etmagan taqdirda, OmniRoute uni OpenRouter soʻrovining yuqori darajadagi maydoni sifatida yuboradi, masalan, `"preset": "email-copywriter"`.
 
-![Provayderlar boshqaruv paneli](../screenshots/01-providers.png)
+![Provayderlar boshqaruv paneli](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ So'nggi kombinatsiya yaxshilanishlari:
 - **Kompozit darajali buyurtma** — `defaultTier -> fallbackTier` endi yuqori darajadagi kombinatsiyalangan qadamlar uchun ish vaqti execution/fallback tartibiga ta'sir qiladi
 - **Tizim so'rovi shablonlar** — combo `system_message` server tomonidagi `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` va `{{FINGERPRINT}}` to'ldiruvchilarni qo'llab-quvvatlaydi, jo'natishdan oldin haqiqatda yo'naltirilgan maqsaddan kengaytirilgan. Ruxsat etilgan va rekursiv bo'lmagan; noma'lum to'ldiruvchilar tom ma'noda qoladi; bo'sh qiymatlar bo'shgacha kengayadi; mijoz tizimi takliflari hech qachon qayta yozilmaydi. `{{FINGERPRINT}}` faqat barmoq iziga asoslangan bepul provayderlar uchun hal qilinadi, barmoq izi qadalgan yoki avtomatik aylantiriladi — u boshqa joyda boʻsh qilib kengaytiriladi (masalan, bitta barmoq izi ulanishlari, fp boʻlmagan provayderlar). Kengaytirish standart jo'natish siklini, aylanma robin va mahkamlangan kontekst-kesh seanslarini qamrab oladi; termoyadroviy, betartiblik, quvur liniyasi va ichki o'rnatish strategiyalari hali to'ldiruvchilarni kengaytirmaydi.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ So'nggi kombinatsiya yaxshilanishlari:
 
 Token sarfi, xarajat hisob-kitoblari, faollik issiqlik xaritalari, haftalik taqsimot diagrammalari va har bir provayder boʻyicha tafsilotlarni oʻz ichiga olgan keng qamrovli foydalanish tahlili.
 
-![Tahlil boshqaruv paneli](../screenshots/03-analytics.png)
+![Tahlil boshqaruv paneli](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Token sarfi, xarajat hisob-kitoblari, faollik issiqlik xaritalari, haftalik taqs
 
 Real vaqt rejimidagi monitoring: uzluksiz ishlash vaqti, xotira, versiya, kechikish percentillari (p50/p95/p99), kesh statistikasi, provayder circuit breaker holatlari, kvotasi faol kuzatilayotgan sessiyalar va kombinatsiya maqsadlari holati.
 
-![Tizim holati boshqaruv paneli](../screenshots/04-health.png)
+![Tizim holati boshqaruv paneli](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Real vaqt rejimidagi monitoring: uzluksiz ishlash vaqti, xotira, versiya, kechik
 
 API tarjimalarini nosozliklardan tozalash uchun toʻrtta rejim: **Sinov maydonchasi** (format konvertori), **Chat sinov vositasi** (jonli soʻrovlar), **Sinov stendi** (ommaviy sinovlar) va **Jonli monitoring** (real vaqt oqimi).
 
-![Tarjimon sinov maydonchasi](../screenshots/05-translator.png)
+![Tarjimon sinov maydonchasi](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Butun boshqaruv paneli uchun moslashtiriladigan rang mavzulari. 7 ta tayyor rang
 - **Barqarorlik** — Tezlik cheklovlarini saqlash, avtomatik uzgichni sozlash, taqiqlangan hisoblarni avtomatik oʻchirish, provayder amal qilish muddati monitoringi, **Kontekst uzatish** chegarasi va xulosa modeli konfiguratsiyasi, har bir provayder uchun 429 tasnifi va `useUpstream429BreakerHints` almashlab ulagichi, modelning kutish muddatlari
 - **Kengaytirilgan** — Konfiguratsiyani qayta belgilash, konfiguratsiya auditi jurnali, zaxira variantga oʻtishda pasaytirish rejimi, Responses API uchun fon rejimini pasaytirish
 
-![Sozlamalar boshqaruv paneli](../screenshots/06-settings.png)
+![Sozlamalar boshqaruv paneli](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Butun boshqaruv paneli uchun moslashtiriladigan rang mavzulari. 7 ta tayyor rang
 
 AI dasturlash vositalari uchun bir marta bosish orqali konfiguratsiya qilish: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor va Factory Droid. Konfiguratsiyani avtomatik qoʻllash/qayta tiklash, ulanish profillari va model xaritalash imkoniyatlarini oʻz ichiga oladi.
 
-![CLI vositalari boshqaruv paneli](../screenshots/07-cli-tools.png)
+![CLI vositalari boshqaruv paneli](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Boshqaruv panelidan tasvirlar, videolar va musiqa yarating. OpenAI, xAI, Togethe
 
 Provayder, model, hisob va API kaliti bo‘yicha filtrlash imkoniyatiga ega real vaqt rejimidagi so‘rovlar jurnali. Holat kodlari, token sarfi, kechikish va javob tafsilotlarini ko‘rsatadi.
 
-![Foydalanish jurnallari](../screenshots/08-usage.png)
+![Foydalanish jurnallari](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Provayder, model, hisob va API kaliti bo‘yicha filtrlash imkoniyatiga ega real
 
 Imkoniyatlar bo‘yicha taqsimotga ega yagona API so‘nggi nuqtangiz: chatni yakunlash, Responses API, vektorli ifodalar, tasvir yaratish, qayta tartiblash, audio transkripsiyasi, matndan nutqqa o‘girish, moderatsiya va ro‘yxatdan o‘tkazilgan API kalitlari. Masofadan kirish uchun Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel va bulutli proksi qo‘llab-quvvatlanadi.
 
-![So‘nggi nuqta boshqaruv paneli](../screenshots/09-endpoint.png)
+![So‘nggi nuqta boshqaruv paneli](../../../../screenshots/09-endpoint.png)
 
 ---
 

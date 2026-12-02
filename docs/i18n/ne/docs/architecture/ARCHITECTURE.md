@@ -87,11 +87,11 @@ v3.8.0 प्लेटफर्मका प्रमाणिक, संस्�
 [`docs/diagrams/`](../diagrams/README.md) मा उपलब्ध छन्। अभिमुखीकरणका लागि तीमध्ये दुईवटा तल पुनः प्रस्तुत गरिएका छन्;
 बाँकी आरेखहरू तिनका डोमेन-विशिष्ट मार्गदर्शिकाहरूबाट लिङ्क गरिएका छन्।
 
-![अनुरोध पाइपलाइन (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![अनुरोध पाइपलाइन (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > स्रोत: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![३-तहको लचिलोपन मोडेल](../diagrams/exported/resilience-3layers.svg)
+![३-तहको लचिलोपन मोडेल](../../../../diagrams/exported/resilience-3layers.svg)
 
 > स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — यसलाई
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) र `CLAUDE.md` को लचिलोपन सन्दर्भबाट पनि लिङ्क गरिएको छ।

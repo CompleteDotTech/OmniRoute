@@ -317,7 +317,7 @@ Faịlụ ọkwa dị elu na `src/lib/`:
 
 Singleton SQLite nchekwa data (`getDbInstance()` na `core.ts`, akwụkwọ akụkọ WAL ).** Edela SQL raw n'ụzọ ma ọ bụ ndị njikwa** — gafere modul ndị a.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Isi mmalite: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ A haziri ya n'ime folda nta 6 dịka ebumnuche ha si dị.
 
 ## 9. Rịọ pipeline (nchịkọta)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Isi mmalite: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

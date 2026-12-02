@@ -87,11 +87,11 @@ v3.8.0 հարթակի կանոնական, տարբերակների վերահս�
 [`docs/diagrams/`](../diagrams/README.md) պանակում։ Ստորև կողմնորոշման համար վերարտադրված են դրանցից երկուսը,
 իսկ մնացածի հղումները ներառված են համապատասխան ոլորտային ուղեցույցներում։
 
-![Հարցման մշակման շղթա (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Հարցման մշակման շղթա (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Սկզբնաղբյուր՝ [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Դիմակայունության եռաշերտ մոդել](../diagrams/exported/resilience-3layers.svg)
+![Դիմակայունության եռաշերտ մոդել](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Սկզբնաղբյուր՝ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — հղումը ներառված է նաև
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md)-ում և `CLAUDE.md`-ի դիմակայունության տեղեկատու բաժնում։

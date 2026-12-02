@@ -11,7 +11,7 @@ OmniRoute 将第三方云托管编码智能体（Codex Cloud、Cursor、Devin、
 
 Cloud Agent 任务**不是**常规的聊天补全。它是一个持久化的多步骤工作单元，可能需要数分钟到数小时才能完成，可以生成 Pull Request 作为产物，并支持后续消息以及（部分提供者支持的）计划审批门禁。
 
-![Cloud Agent 任务生命周期](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent 任务生命周期](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > 来源：[diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

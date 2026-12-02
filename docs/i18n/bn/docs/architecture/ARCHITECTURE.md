@@ -87,11 +87,11 @@ v3.8.0 প্ল্যাটফর্মের প্রামাণ্য, স�
 [`docs/diagrams/`](../diagrams/README.md)-এ রয়েছে। ধারণা দেওয়ার জন্য নিচে দুটি পুনরুৎপাদন করা হয়েছে;
 বাকিগুলো তাদের ডোমেইন-নির্দিষ্ট গাইড থেকে লিঙ্ক করা আছে।
 
-![রিকোয়েস্ট পাইপলাইন (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![রিকোয়েস্ট পাইপলাইন (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > সোর্স: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![৩-স্তরবিশিষ্ট সহনশীলতা মডেল](../diagrams/exported/resilience-3layers.svg)
+![৩-স্তরবিশিষ্ট সহনশীলতা মডেল](../../../../diagrams/exported/resilience-3layers.svg)
 
 > সোর্স: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — আরও লিঙ্ক করা আছে
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) এবং `CLAUDE.md`-এর সহনশীলতা রেফারেন্স থেকে।

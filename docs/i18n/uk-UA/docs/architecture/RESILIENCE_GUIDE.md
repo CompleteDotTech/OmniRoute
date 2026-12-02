@@ -6,7 +6,7 @@
 
 OmniRoute має три різні, але пов’язані механізми стійкості. Кожна з них має різні масштаби та призначення. Тримайте їх окремо під час налагодження поведінки маршрутизації.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Джерело: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -790,7 +790,7 @@ AND; пропущене поле відповідає будь-якому зна
 
 OmniRoute має три пов'язані, але різні механізми обробки тимчасових збоїв. Під час
 налагодження поведінки маршрутизації тримайте їхні межі окремо. Див.
-[діаграму 3-рівневої стійкості](../diagrams/exported/resilience-3layers.svg)
+[діаграму 3-рівневої стійкості](../../../../diagrams/exported/resilience-3layers.svg)
 (джерело: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 для швидкого огляду.
 

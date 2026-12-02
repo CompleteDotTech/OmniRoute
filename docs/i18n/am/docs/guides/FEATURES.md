@@ -53,7 +53,7 @@
 
 የOpenRouter ግንኙነቶች በAdvanced Settings ውስጥ ለእያንዳንዱ ግንኙነት `preset` ማከማቸት ይችላሉ። ሲዋቀር፣ የደንበኛው ጥያቄ የራሱን `preset` አስቀድሞ ካላቀረበ በስተቀር፣ OmniRoute እንደ OpenRouter ከፍተኛ-ደረጃ የጥያቄ መስክ ይልከዋል፤ ለምሳሌ `"preset": "email-copywriter"`።
 
-![የአቅራቢዎች Dashboard](../screenshots/01-providers.png)
+![የአቅራቢዎች Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@
 - **የተቀናጀ ደረጃ ማዘዝ** — `defaultTier -> fallbackTier` አሁን ለከፍተኛ-ደረጃ ጥምር ደረጃዎች የሩጫ ጊዜ execution/fallback ትዕዛዝ ላይ ተጽዕኖ ያሳድራል።
 - **የስርዓት መጠየቂያ አብነቶች** — combo `system_message` የአገልጋይ ወገን `{{MODEL_ID}}`፣ `{{PROVIDER_ID}}`፣ `{{ACCOUNT}}` እና `{{FINGERPRINT}}` ቦታ ያዥዎችን ይደግፋል፣ ከመላኩ በፊት በትክክል ከተዘረጋው ኢላማ ተዘርግቷል። የተፈቀደ እና የማይደጋገም; ያልታወቁ ቦታ ያዢዎች ቃል በቃል ይቆያሉ; ባዶ እሴቶች ወደ ባዶነት ይሰፋሉ; የደንበኛ ስርዓት ጥያቄዎች በጭራሽ አይጻፉም። `{{FINGERPRINT}}` የሚፈታው በጣት አሻራ ላይ ለተመሰረቱ ነፃ አቅራቢዎች በተሰካ ወይም በራስ-የተሽከረከረ የጣት አሻራ — በሌላ ቦታ ወደ ባዶነት ይሰፋል (ለምሳሌ ነጠላ-ጣት አሻራ ግንኙነቶች፣ fp ያልሆኑ አቅራቢዎች)። ማስፋፊያ መደበኛውን የመላኪያ ሉፕ፣ ክብ-ሮቢን እና የተሰኩ አውድ-መሸጎጫ ክፍለ ጊዜዎችን ይሸፍናል፤ ውህደት፣ ትርምስ፣ የቧንቧ መስመር እና የጎጆ ማስፈጸሚያ ስልቶች ቦታ ያዥዎችን እስካሁን አላስፋፉም።
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@
 
 የቶከን ፍጆታ፣ የወጪ ግምቶች፣ የእንቅስቃሴ ሙቀት ካርታዎች፣ ሳምንታዊ የስርጭት ገበታዎች እና በአቅራቢ የተከፋፈሉ ዝርዝሮችን የያዘ አጠቃላይ የአጠቃቀም ትንታኔ።
 
-![የትንታኔ Dashboard](../screenshots/03-analytics.png)
+![የትንታኔ Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@
 
 የእውነተኛ ጊዜ ክትትል፦ የስራ ላይ ቆይታ፣ ማህደረ ትውስታ፣ ስሪት፣ የመዘግየት ፐርሰንታይሎች (p50/p95/p99)፣ የcache ስታቲስቲክስ፣ የአቅራቢ circuit breaker ሁኔታዎች፣ ኮታቸው በንቃት የሚከታተል ክፍለ-ጊዜዎች እና የጥምረት ዒላማ ጤና።
 
-![የጤና Dashboard](../screenshots/04-health.png)
+![የጤና Dashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@
 
 የAPI ትርጉሞችን ለማረም አራት ሁነታዎች፦ **Playground** (የቅርጸት መቀየሪያ)፣ **Chat Tester** (ቀጥታ ጥያቄዎች)፣ **Test Bench** (የጥቅል ሙከራዎች) እና **Live Monitor** (የእውነተኛ ጊዜ ዥረት)።
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@
 - **የመቋቋም ችሎታ** — የፍጥነት ገደብ ጽናት፣ የወረዳ ቆራጭ ማስተካከያ፣ የታገዱ መለያዎችን በራስ-ሰር ማሰናከል፣ የአቅራቢ የማብቂያ ጊዜ ክትትል፣ **Context Relay** የርክክብ ጣሪያ እና የማጠቃለያ ሞዴል ውቅር፣ ለእያንዳንዱ አቅራቢ የ429 ምደባ እና `useUpstream429BreakerHints` ማብሪያ፣ የሞዴል ማቀዝቀዣ ጊዜዎች
 - **የላቀ** — የውቅር መሻሮች፣ የውቅር ኦዲት መዝገብ፣ የተጠባባቂ አፈጻጸም ቅነሳ ሁነታ፣ ለResponses API የጀርባ ሁነታ አፈጻጸም ቅነሳ
 
-![Settings Dashboard](../screenshots/06-settings.png)
+![Settings Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@
 
 ለAI ኮድ ማዘጋጃ መሣሪያዎች በአንድ ጠቅታ ውቅር፦ Claude Code፣ Codex CLI፣ OpenClaw፣ Kilo Code፣ Antigravity፣ Cline፣ Continue፣ Cursor እና Factory Droid። በራስ-ሰር የውቅር ተግባራዊ ማድረግ/ዳግም ማስጀመር፣ የግንኙነት መገለጫዎች እና የሞዴል ማዛመድን ያካትታል።
 
-![CLI Tools Dashboard](../screenshots/07-cli-tools.png)
+![CLI Tools Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@
 
 በአቅራቢ፣ ሞዴል፣ መለያ እና API ቁልፍ የማጣራት ችሎታ ያለው ቅጽበታዊ የጥያቄ ምዝገባ። የሁኔታ ኮዶችን፣ የቶከን አጠቃቀምን፣ መዘግየትን እና የምላሽ ዝርዝሮችን ያሳያል።
 
-![የአጠቃቀም መዝገቦች](../screenshots/08-usage.png)
+![የአጠቃቀም መዝገቦች](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@
 
 የችሎታ ዝርዝር ያለው የተዋሃደ API መጨረሻ ነጥብዎ፦ Chat Completions፣ Responses API፣ Embeddings፣ Image Generation፣ Reranking፣ Audio Transcription፣ Text-to-Speech፣ Moderations እና የተመዘገቡ API ቁልፎች። ለርቀት መዳረሻ Cloudflare Quick Tunnel፣ Tailscale Funnel፣ ngrok Tunnel እና የደመና ፕሮክሲ ድጋፍ ይገኛሉ።
 
-![የመጨረሻ ነጥብ ዳሽቦርድ](../screenshots/09-endpoint.png)
+![የመጨረሻ ነጥብ ዳሽቦርድ](../../../../screenshots/09-endpoint.png)
 
 ---
 

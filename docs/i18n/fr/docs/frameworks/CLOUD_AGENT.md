@@ -16,7 +16,7 @@ Une tâche Cloud Agent n’est **pas** une complétion de chat classique. Il s�
 durable et en plusieurs étapes, qui peut prendre de quelques minutes à plusieurs heures, produire une Pull Request comme
 artefact et prendre en charge les messages de suivi ainsi que, chez certains fournisseurs, des étapes d’approbation du plan.
 
-![Cycle de vie d’une tâche Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Cycle de vie d’une tâche Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Source : [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 មូលដ្ឋានទិន្នន័យ Singleton SQLite (`getDbInstance()` ក្នុង `core.ts`, WAL journaling) ។** កុំសរសេរ SQL ឆៅក្នុងផ្លូវ ឬឧបករណ៍ដោះស្រាយ** — ឆ្លងកាត់ម៉ូឌុលទាំងនេះ។
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > ប្រភព៖ [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Command ដែលប្រើជាទូទៅ៖
 
 ## 9. ស្នើសុំបំពង់ (សង្ខេប)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ប្រភព៖ [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

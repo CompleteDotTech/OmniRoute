@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 ସିଙ୍ଗଲେଟନ୍ SQLite ଡାଟାବେସ୍ ( `core.ts` ରେ`getDbInstance()`, WAL ଜର୍ଣ୍ଣାଲିଂ)।** କଞ୍ଚା SQL ରୁଟ୍ କିମ୍ବା ହ୍ୟାଣ୍ଡେଲର୍ ରେ ଲେଖନ୍ତୁ ନାହିଁ।** — ଏହି ମଡ୍ୟୁଲଗୁଡ଼ିକ ଦେଇ ଯାଆନ୍ତୁ।
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > ଉତ୍ସ: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9। ପାଇପଲାଇନ ଅନୁରୋଧ (ସାରାଂଶ)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ଉତ୍ସ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -87,11 +87,11 @@ v3.8.0 தளத்திற்கான நியமமான, பதிப்�
 [`docs/diagrams/`](../diagrams/README.md) இல் உள்ளன. புரிதலுக்காக அவற்றில் இரண்டு கீழே மீண்டும் வழங்கப்பட்டுள்ளன;
 மற்றவை அவற்றின் களம் சார்ந்த வழிகாட்டிகளிலிருந்து இணைக்கப்பட்டுள்ளன.
 
-![கோரிக்கை செயலாக்கத் தொடர் (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![கோரிக்கை செயலாக்கத் தொடர் (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > மூலம்: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-அடுக்கு மீள்திறன் மாதிரி](../diagrams/exported/resilience-3layers.svg)
+![3-அடுக்கு மீள்திறன் மாதிரி](../../../../diagrams/exported/resilience-3layers.svg)
 
 > மூலம்: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — மேலும்
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) மற்றும் `CLAUDE.md` மீள்திறன் குறிப்பிலிருந்தும் இணைக்கப்பட்டுள்ளது.

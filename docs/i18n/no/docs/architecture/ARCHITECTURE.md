@@ -87,11 +87,11 @@ De kanoniske, versjonskontrollerte Mermaid-kildene for v3.8.0-plattformen finnes
 [`docs/diagrams/`](../diagrams/README.md). To av dem er gjengitt nedenfor for oversiktens skyld;
 resten er lenket fra de domenespesifikke veiledningene.
 
-![Forespørselsflyt (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Forespørselsflyt (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Kilde: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-lags robusthetsmodell](../diagrams/exported/resilience-3layers.svg)
+![3-lags robusthetsmodell](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Kilde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — også lenket fra
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) og robusthetsreferansen i `CLAUDE.md`.

@@ -16,7 +16,7 @@ s API špecifickými pre jednotlivých poskytovateľov.
 pracovnú jednotku, ktorá môže trvať niekoľko minút až hodín, môže vytvoriť Pull Request ako svoj
 artefakt a podporuje následné správy a (u niektorých poskytovateľov) schvaľovacie brány plánu.
 
-![Životný cyklus úlohy cloudového agenta](../diagrams/exported/cloud-agent-flow.svg)
+![Životný cyklus úlohy cloudového agenta](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Zdroj: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

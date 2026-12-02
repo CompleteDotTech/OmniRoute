@@ -218,7 +218,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ഓട്ടോ-കോംബോ എഞ്ചിൻ ചലനാത്മകമായി ഓരോ അഭ്യർത്ഥനയ്ക്കും മികച്ച provider/model തിരഞ്ഞെടുക്കുന്നു** 16-ഘടക സ്കോറിംഗ് പ്രവർത്തനം** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ൽ നിർവചിച്ചിരിക്കുന്നു). ഡിഫോൾട്ട് വെയിറ്റ് തുക `1.0` ആണ്; ഇഷ്ടാനുസൃത ഭാരം `normalizeScoringWeights()` പുനഃക്രമീകരിക്കുന്നു. പതിനാറ് — `cacheAffinity`, `resetWindowAffinity` — എന്നിവയിൽ രണ്ടെണ്ണം `0` യുടെ ഡിഫോൾട്ട് ഭാരം വഹിക്കുന്നു; `reliability` `DEFAULT_WEIGHTS` ൽ `0` വഹിക്കുന്നു, എന്നാൽ `0.03` ജനറിക് പായ്ക്കുകളിലും `reliability-first` ൽ `0.04`, `quality` പായ്ക്കുകളിലും `0.02` വഹിക്കുന്നു (`0.03` ൽ `quality-first`): അവ ഇപ്പോഴും ഓരോ സ്ഥാനാർത്ഥിക്ക് വേണ്ടിയും കണക്കാക്കുന്നു, കൂടാതെ `cacheAffinity` ഗേറ്റുകൾ പ്രോംപ്റ്റ്-കാഷെ ഡിഡ്യൂപ്ലിക്കേഷൻ വഴി വോട്ട് ചെയ്യാതെ, സ്കോറിന് പുറത്തുള്ള ഘടകങ്ങളെ ഡീഡപ്ലിക്കേഷൻ ചെയ്യരുത്. ചെയ്യുക.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ഉറവിടം: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` വഴി പുനരുജ്ജീവിപ്പിക്കുക). ഫയലിൻ്റെ പേര് ചരിത്രപരമാണ്; ഉറവിടവും റെൻഡർ ചെയ്ത ഡയഗ്രാമും `DEFAULT_WEIGHTS` ൽ പ്രഖ്യാപിച്ചിരിക്കുന്ന 16 ഘടകങ്ങളും കാണിക്കുന്നു.
 

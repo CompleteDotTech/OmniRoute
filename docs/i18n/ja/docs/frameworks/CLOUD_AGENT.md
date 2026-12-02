@@ -15,7 +15,7 @@ Cloud Agent タスクは、通常のチャット補完では**ありません**�
 作業単位であり、成果物として Pull Request を生成できるほか、
 フォローアップメッセージや（一部のプロバイダーでは）プラン承認ゲートをサポートします。
 
-![Cloud Agent タスクのライフサイクル](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent タスクのライフサイクル](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > 出典: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -16,7 +16,7 @@ Cloud Agent ಕಾರ್ಯವು ಸಾಮಾನ್ಯ ಚಾಟ್ ಪೂರ�
 ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದ, Pull Request ಅನ್ನು ತನ್ನ ಕಲಾಕೃತಿಯಾಗಿ ರಚಿಸಬಹುದಾದ, ಅನುಸರಣೆ ಸಂದೇಶಗಳನ್ನು ಮತ್ತು
 (ಕೆಲವು ಪೂರೈಕೆದಾರರಲ್ಲಿ) ಯೋಜನೆ ಅನುಮೋದನೆಯ ಹಂತಗಳನ್ನು ಬೆಂಬಲಿಸುವ ದೀರ್ಘಕಾಲ ಉಳಿಯುವ, ಬಹು-ಹಂತದ ಕೆಲಸದ ಘಟಕವಾಗಿದೆ.
 
-![Cloud Agent ಕಾರ್ಯದ ಜೀವನಚಕ್ರ](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent ಕಾರ್ಯದ ಜೀವನಚಕ್ರ](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ಮೂಲ: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

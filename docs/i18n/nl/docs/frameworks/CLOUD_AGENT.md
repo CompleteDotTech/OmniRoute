@@ -16,7 +16,7 @@ Een Cloud Agent-taak is **geen** gewone chatvoltooiing. Het is een duurzame werk
 stappen die minuten tot uren kan duren, een Pull Request als artefact kan opleveren en
 vervolgberichten en (bij sommige providers) goedkeuringsstappen voor plannen ondersteunt.
 
-![Levenscyclus van een Cloud Agent-taak](../diagrams/exported/cloud-agent-flow.svg)
+![Levenscyclus van een Cloud Agent-taak](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Bron: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -16,7 +16,7 @@ konkrečių teikėjų API.
 darbo vienetas, kurio vykdymas gali trukti nuo kelių minučių iki kelių valandų, kurio
 artefaktas gali būti „Pull Request“ ir kuris palaiko papildomus pranešimus bei (kai kurių teikėjų atveju) plano patvirtinimo etapus.
 
-![„Cloud Agent“ užduoties gyvavimo ciklas](../diagrams/exported/cloud-agent-flow.svg)
+![„Cloud Agent“ užduoties gyvavimo ciklas](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Šaltinis: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

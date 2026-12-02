@@ -330,7 +330,7 @@ Ficheiros de nível superior em `src/lib/`:
 Base de dados SQLite singleton (`getDbInstance()` em `core.ts`, com journaling WAL).
 **Nunca escreva SQL bruto em rotas ou handlers** — utilize estes módulos.
 
-![Visão geral do esquema da base de dados (tabelas principais selecionadas)](../diagrams/exported/db-schema-overview.svg)
+![Visão geral do esquema da base de dados (tabelas principais selecionadas)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Origem: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -713,7 +713,7 @@ Organizada em 6 subpastas por finalidade.
 
 ## 9. Pipeline de pedidos (resumo)
 
-![Pipeline de pedidos (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline de pedidos (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Fonte: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -87,11 +87,11 @@ Isi mmalite Mermaid ndị a na-achịkwa ụdị ha maka nyiwe v3.8.0 dị na
 [`docs/diagrams/`](../diagrams/README.md). E gosipụtara abụọ n’ime ha n’okpuru iji nyere aka ịghọta nhazi ahụ;
 e jikọtara ndị fọdụrụ na ntuziaka ndị metụtara ngalaba ha kpọmkwem.
 
-![Usoro arịrịọ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Usoro arịrịọ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Isi mmalite: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Ụdị nkwụsi ike nwere oyi akwa atọ](../diagrams/exported/resilience-3layers.svg)
+![Ụdị nkwụsi ike nwere oyi akwa atọ](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Isi mmalite: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — e jikọtara ya kwa site na
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) na nrụtụaka nkwụsi ike dị na `CLAUDE.md`.

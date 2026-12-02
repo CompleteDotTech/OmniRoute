@@ -87,11 +87,11 @@ v3.8.0 პლატფორმის კანონიკური, ვერ�
 [`docs/diagrams/`](../diagrams/README.md)-ში. ორი მათგანი ორიენტირებისთვის ქვემოთაა წარმოდგენილი;
 დანარჩენებზე ბმულები მოცემულია შესაბამისი სფეროს სახელმძღვანელოებში.
 
-![მოთხოვნის დამუშავების ჯაჭვი (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![მოთხოვნის დამუშავების ჯაჭვი (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > წყარო: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![მედეგობის 3-შრიანი მოდელი](../diagrams/exported/resilience-3layers.svg)
+![მედეგობის 3-შრიანი მოდელი](../../../../diagrams/exported/resilience-3layers.svg)
 
 > წყარო: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ბმული ასევე მოცემულია
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md)-სა და `CLAUDE.md`-ის მედეგობის საცნობარო ნაწილში.

@@ -16,7 +16,7 @@ task របស់ Cloud Agent **មិនមែន**ជា chat completion ធ�
 ឯកតាការងារពហុជំហានដែលរក្សាទុកបានយូរ អាចចំណាយពេលពីច្រើននាទីដល់ច្រើនម៉ោង អាចបង្កើត Pull Request ជា
 artifact របស់វា ហើយគាំទ្រសារបន្តបន្ទាប់ និង (នៅក្នុង provider មួយចំនួន) ច្រកអនុម័តផែនការ។
 
-![វដ្តជីវិតរបស់ task Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![វដ្តជីវិតរបស់ task Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ប្រភព: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

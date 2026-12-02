@@ -53,7 +53,7 @@ Kelola koneksi penyedia AI: penyedia OAuth (Claude Code, Codex), penyedia kunci 
 
 Koneksi OpenRouter dapat menyimpan `preset` per koneksi di Pengaturan Lanjutan. Jika ditetapkan, OmniRoute akan mengirimkannya sebagai bidang permintaan tingkat teratas OpenRouter, misalnya `"preset": "email-copywriter"`, kecuali permintaan klien telah menyediakan `preset` sendiri.
 
-![Dasbor Penyedia](../screenshots/01-providers.png)
+![Dasbor Penyedia](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Peningkatan kombo terbaru:
 - **Pemesanan tingkat komposit** — `defaultTier -> fallbackTier` sekarang memengaruhi urutan execution/fallback runtime untuk langkah kombo tingkat atas
 - **Templat perintah sistem** — combo `system_message` mendukung placeholder `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` dan `{{FINGERPRINT}}` di sisi server, diperluas dari target yang dirutekan sebenarnya tepat sebelum pengiriman. Diizinkan dan non-rekursif; placeholder yang tidak diketahui tetap literal; nilai kosong diperluas menjadi kosong; perintah sistem klien tidak pernah ditulis ulang. `{{FINGERPRINT}}` hanya menyelesaikan untuk penyedia gratis berbasis sidik jari dengan sidik jari yang disematkan atau diputar otomatis — diperluas untuk mengosongkan di tempat lain (misalnya koneksi sidik jari tunggal, penyedia non-fp). Ekspansi mencakup sesi loop pengiriman standar, round-robin, dan cache konteks yang disematkan; strategi fusion, chaos, pipeline, dan nested-execute belum memperluas placeholder.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Peningkatan kombo terbaru:
 
 Analitik penggunaan yang komprehensif dengan konsumsi token, estimasi biaya, peta panas aktivitas, grafik distribusi mingguan, dan perincian per penyedia.
 
-![Dasbor Analitik](../screenshots/03-analytics.png)
+![Dasbor Analitik](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Analitik penggunaan yang komprehensif dengan konsumsi token, estimasi biaya, pet
 
 Pemantauan waktu nyata: waktu aktif, memori, versi, persentil latensi (p50/p95/p99), statistik cache, status circuit breaker penyedia, sesi aktif yang dipantau kuotanya, dan kesehatan target kombo.
 
-![Dasbor Kesehatan](../screenshots/04-health.png)
+![Dasbor Kesehatan](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Pemantauan waktu nyata: waktu aktif, memori, versi, persentil latensi (p50/p95/p
 
 Empat mode untuk men-debug terjemahan API: **Playground** (konverter format), **Penguji Chat** (permintaan langsung), **Bangku Uji** (pengujian batch), dan **Monitor Langsung** (stream waktu nyata).
 
-![Playground Penerjemah](../screenshots/05-translator.png)
+![Playground Penerjemah](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Panel pengaturan komprehensif dengan **7 tab**:
 - **Ketahanan** — Persistensi batas laju, penyesuaian circuit breaker, penonaktifan otomatis akun yang diblokir, pemantauan masa berlaku penyedia, ambang serah terima **Context Relay** dan konfigurasi model ringkasan, klasifikasi 429 per penyedia & tombol aktif/nonaktif `useUpstream429BreakerHints`, cooldown model
 - **Lanjutan** — Penimpaan konfigurasi, jejak audit konfigurasi, mode degradasi fallback, degradasi mode latar belakang untuk Responses API
 
-![Dasbor Pengaturan](../screenshots/06-settings.png)
+![Dasbor Pengaturan](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Panel pengaturan komprehensif dengan **7 tab**:
 
 Konfigurasi sekali klik untuk alat pengodean AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, dan Factory Droid. Menyediakan penerapan/pengaturan ulang konfigurasi otomatis, profil koneksi, dan pemetaan model.
 
-![Dasbor Alat CLI](../screenshots/07-cli-tools.png)
+![Dasbor Alat CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Buat gambar, video, dan musik dari dasbor. Mendukung OpenAI, xAI, Together, Hype
 
 Pencatatan permintaan secara real-time dengan pemfilteran berdasarkan penyedia, model, akun, dan kunci API. Menampilkan kode status, penggunaan token, latensi, dan detail respons.
 
-![Log Penggunaan](../screenshots/08-usage.png)
+![Log Penggunaan](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Pencatatan permintaan secara real-time dengan pemfilteran berdasarkan penyedia, 
 
 Endpoint API terpadu Anda dengan perincian kemampuan: Penyelesaian Obrolan, API Respons, Embedding, Pembuatan Gambar, Pemeringkatan Ulang, Transkripsi Audio, Teks-ke-Ucapan, Moderasi, dan kunci API yang terdaftar. Dukungan Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, dan proksi cloud tersedia untuk akses jarak jauh.
 
-![Dasbor Endpoint](../screenshots/09-endpoint.png)
+![Dasbor Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

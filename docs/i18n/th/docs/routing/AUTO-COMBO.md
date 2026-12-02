@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine จะเลือก provider/model ที่ดีที่สุดแบบไดนามิกสำหรับแต่ละคำขอโดยใช้** ฟังก์ชั่นการให้คะแนน 16 ปัจจัย** (กำหนดใน `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`) น้ำหนักเริ่มต้นรวมเป็น `1.0`; น้ำหนักที่กำหนดเองจะถูกทำให้เป็นมาตรฐานใหม่โดย `normalizeScoringWeights()` สองในสิบหก — `cacheAffinity` และ `resetWindowAffinity` — มีน้ำหนักเริ่มต้นเป็น `0`; `reliability` มี `0` ใน `DEFAULT_WEIGHTS` แต่ `0.03` ในแพ็คทั่วไปและ `0.04` ใน `reliability-first` และ `quality` มี `0.02` ในแพ็ค (`0.03` ใน `quality-first`): ยังคงคำนวณสำหรับผู้สมัครทุกคน และ `cacheAffinity` เกตการขจัดข้อมูลซ้ำซ้อนแคชทันทีที่อยู่นอกคะแนน ดังนั้นปัจจัยที่เป็นศูนย์เริ่มต้นจึงไม่ลงคะแนนตามค่าเริ่มต้นในขณะที่แพ็คทำ
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ที่มา: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (สร้างใหม่ผ่าน `npm run docs:render-diagrams`) ชื่อไฟล์เป็นข้อมูลทางประวัติศาสตร์ แหล่งที่มาและแผนภาพที่แสดงผลแสดงปัจจัยทั้งหมด 16 ประการที่ประกาศใน `DEFAULT_WEIGHTS`
 

@@ -6,7 +6,7 @@
 
 OmniRoute má tri odlišné, ale súvisiace mechanizmy odolnosti. Každá má iný rozsah a účel. Pri ladení smerovania ich držte oddelene.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Zdroj: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -750,7 +750,7 @@ segmentované podľa IP rovnakým signálom ako vyčerpaná kvóta. Čestné lim
 
 OmniRoute má tri príbuzné, ale odlišné mechanizmy dočasných zlyhaní. Pri ladení správania
 smerovania udržujte ich rozsahy oddelené. Pre mapu na prvý pohľad pozri
-[diagram trojvrstvovej odolnosti](../diagrams/exported/resilience-3layers.svg)
+[diagram trojvrstvovej odolnosti](../../../../diagrams/exported/resilience-3layers.svg)
 (zdroj: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)).
 
 ### Istič poskytovateľa (Provider Circuit Breaker)

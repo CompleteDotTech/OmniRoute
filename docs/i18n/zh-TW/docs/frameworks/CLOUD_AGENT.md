@@ -16,7 +16,7 @@ Cloud Agent 任務**不是**一般的聊天補全。它是一個持久、包含�
 工作單元，可能需要數分鐘到數小時才能完成，能以 Pull Request 作為其
 產出，並支援後續訊息以及（在部分提供者中）計畫核准閘門。
 
-![Cloud Agent 任務生命週期](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent 任務生命週期](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > 來源：[diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

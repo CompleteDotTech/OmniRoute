@@ -333,7 +333,7 @@ Route → CORS 預檢 → Zod 請求本文驗證 → 選用的驗證
 單例 SQLite 資料庫（`core.ts` 中的 `getDbInstance()`，使用 WAL 日誌記錄）。
 **絕不可在路由或處理常式中撰寫原始 SQL** — 請透過這些模組。
 
-![資料庫結構概觀（選定的核心資料表）](../diagrams/exported/db-schema-overview.svg)
+![資料庫結構概觀（選定的核心資料表）](../../../../diagrams/exported/db-schema-overview.svg)
 
 > 來源：[diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -708,7 +708,7 @@ bin/
 
 ## 9. 請求管線（摘要）
 
-![請求管線（/v1/chat/completions）](../diagrams/exported/request-pipeline.svg)
+![請求管線（/v1/chat/completions）](../../../../diagrams/exported/request-pipeline.svg)
 
 > 來源：[diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

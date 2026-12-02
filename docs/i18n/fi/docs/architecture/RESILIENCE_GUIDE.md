@@ -6,7 +6,7 @@
 
 OmniRoute on kolme erillistä, mutta toisiinsa liittyvää joustavuusmekanismia. Jokaisella on eri laajuus ja tarkoitus. Pidä ne erillään, kun korjaat reitityskäyttäytymistä.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Lähde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -878,7 +878,7 @@ kiintiö. Rehelliset rajoitukset:
 
 OmniRoutessa on kolme toisiinsa liittyvää mutta erillistä tilapäisvirhemekanismia. Pidä
 niiden vaikutusaluet erillään reitityksen käyttäytymistä virheenkorjatessasi. Katso
-[3-kerroksinen vikasietoisuuskaavio](../diagrams/exported/resilience-3layers.svg)
+[3-kerroksinen vikasietoisuuskaavio](../../../../diagrams/exported/resilience-3layers.svg)
 (lähde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 nopeaa yleiskuvaa varten.
 

@@ -6,7 +6,7 @@
 
 OmniRoute verfügt über drei unterschiedliche, aber verwandte Resilienzmechanismen. Jeder hat einen anderen Umfang und Zweck. Halten Sie sie beim Debuggen des Routing-Verhaltens getrennt.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Quelle: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -761,7 +761,7 @@ erschöpftes Kontingent. Faire Grenzen:
 
 OmniRoute verfügt über drei verwandte, aber unterschiedliche Mechanismen für temporäre
 Fehler. Halten Sie deren Geltungsbereiche beim Debuggen des Routing-Verhaltens getrennt.
-Siehe das [3-Schichten-Resilienzdiagramm](../diagrams/exported/resilience-3layers.svg)
+Siehe das [3-Schichten-Resilienzdiagramm](../../../../diagrams/exported/resilience-3layers.svg)
 (Quelle: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 für eine Übersicht auf einen Blick.
 

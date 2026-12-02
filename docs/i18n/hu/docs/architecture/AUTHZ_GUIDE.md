@@ -9,7 +9,7 @@
 
 Az OmniRoute útvonal-érzékeny engedélyezési folyamattal rendelkezik, amely minden API kérést ellenőriz. Az osztályozás **determinisztikus** és **fail-closed** (hibásan zárt) — minden, ami nem osztályozható, `MANAGEMENT` kategóriába kerül, és munkamenet vagy menedzsment szintű tokent igényel. Ez az oldal a modelljét magyarázza el azoknak a mérnököknek, akik útvonalakat tartanak karban vagy új végpontokat terveznek.
 
-![AuthZ folyamat (3 útvonalkategória + házirend-értékelés)](../diagrams/exported/authz-pipeline.svg)
+![AuthZ folyamat (3 útvonalkategória + házirend-értékelés)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Forrás: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

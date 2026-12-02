@@ -17,7 +17,7 @@ Devin, Jules) как долгосрочными задачами. Каждый �
 которая может создавать Pull Request в качестве артефакта и поддерживает последующие сообщения,
 а также (у некоторых провайдеров) этапы утверждения плана.
 
-![Жизненный цикл задачи Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Жизненный цикл задачи Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Источник: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

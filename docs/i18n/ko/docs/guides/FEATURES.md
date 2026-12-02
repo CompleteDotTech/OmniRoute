@@ -53,7 +53,7 @@ AI 제공업체 연결을 관리합니다: OAuth 제공업체(Claude Code, Codex
 
 OpenRouter 연결은 Advanced Settings에서 연결별 `preset`을 저장할 수 있습니다. 설정된 경우, 클라이언트 요청에서 자체 `preset`을 이미 제공하지 않았다면 OmniRoute는 이를 OpenRouter의 최상위 요청 필드로 전송합니다. 예: `"preset": "email-copywriter"`.
 
-![제공업체 대시보드](../screenshots/01-providers.png)
+![제공업체 대시보드](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter 연결은 Advanced Settings에서 연결별 `preset`을 저장할 수
 - **복합 계층 주문** — `defaultTier -> fallbackTier` 이제 최상위 콤보 단계의 런타임 execution/fallback 순서에 영향을 미칩니다.
 - **시스템 프롬프트 템플릿** — 콤보 `system_message` 디스패치 직전에 실제로 라우팅된 대상에서 확장된 서버 측 `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` 및 `{{FINGERPRINT}}` 자리 표시자를 지원합니다. 허용 목록에 포함되어 있으며 비재귀적입니다. 알 수 없는 자리 표시자는 문자 그대로 유지됩니다. 빈 값은 빈 값으로 확장됩니다. 클라이언트 시스템 프롬프트는 다시 작성되지 않습니다. `{{FINGERPRINT}}` 고정되거나 자동 회전된 지문을 사용하는 지문 기반 무료 공급자에 대해서만 확인합니다. — 는 다른 곳(예: 단일 지문 연결, fp가 아닌 공급자)으로 확장됩니다. 확장에는 표준 디스패치 루프, 라운드 로빈 및 고정된 컨텍스트 캐시 세션이 포함됩니다. 융합, 혼돈, 파이프라인 및 중첩 실행 전략은 아직 자리 표시자를 확장하지 않습니다.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter 연결은 Advanced Settings에서 연결별 `preset`을 저장할 수
 
 토큰 사용량, 비용 추정치, 활동 히트맵, 주간 분포 차트 및 제공업체별 세부 내역을 포함한 종합적인 사용량 분석을 제공합니다.
 
-![분석 대시보드](../screenshots/03-analytics.png)
+![분석 대시보드](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ OpenRouter 연결은 Advanced Settings에서 연결별 `preset`을 저장할 수
 
 실시간 모니터링: 가동 시간, 메모리, 버전, 지연 시간 백분위수(p50/p95/p99), 캐시 통계, 제공업체 회로 차단기 상태, 활성 할당량 모니터링 세션 및 콤보 대상 상태.
 
-![상태 대시보드](../screenshots/04-health.png)
+![상태 대시보드](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ OpenRouter 연결은 Advanced Settings에서 연결별 `preset`을 저장할 수
 
 API 번역을 디버깅하기 위한 네 가지 모드: **플레이그라운드**(형식 변환기), **채팅 테스터**(실시간 요청), **테스트 벤치**(일괄 테스트), **라이브 모니터**(실시간 스트림).
 
-![번역기 플레이그라운드](../screenshots/05-translator.png)
+![번역기 플레이그라운드](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ API 번역을 디버깅하기 위한 네 가지 모드: **플레이그라운드*
 - **복원력** — 속도 제한 유지, 회로 차단기 조정, 차단된 계정 자동 비활성화, 제공자 만료 모니터링, **Context Relay** 핸드오프 임계값 및 요약 모델 구성, 제공자별 429 분류 및 `useUpstream429BreakerHints` 토글, 모델 쿨다운
 - **고급** — 구성 재정의, 구성 감사 추적, 폴백 성능 저하 모드, Responses API의 백그라운드 모드 성능 저하
 
-![설정 대시보드](../screenshots/06-settings.png)
+![설정 대시보드](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ API 번역을 디버깅하기 위한 네 가지 모드: **플레이그라운드*
 
 AI 코딩 도구를 위한 원클릭 구성: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor 및 Factory Droid. 자동화된 구성 적용/초기화, 연결 프로필 및 모델 매핑 기능을 제공합니다.
 
-![CLI 도구 대시보드](../screenshots/07-cli-tools.png)
+![CLI 도구 대시보드](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ CLI 에이전트를 검색하고 관리하기 위한 대시보드입니다. 다�
 
 제공업체, 모델, 계정 및 API 키별 필터링을 지원하는 실시간 요청 로깅 기능입니다. 상태 코드, 토큰 사용량, 지연 시간 및 응답 세부 정보를 표시합니다.
 
-![사용량 로그](../screenshots/08-usage.png)
+![사용량 로그](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ CLI 에이전트를 검색하고 관리하기 위한 대시보드입니다. 다�
 
 기능별로 구분된 통합 API 엔드포인트로, Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations 및 등록된 API 키를 제공합니다. 원격 액세스를 위해 Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel 및 클라우드 프록시를 지원합니다.
 
-![엔드포인트 대시보드](../screenshots/09-endpoint.png)
+![엔드포인트 대시보드](../../../../screenshots/09-endpoint.png)
 
 ---
 

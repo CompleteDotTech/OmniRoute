@@ -214,7 +214,7 @@ Pierwotne źródło opisanego tutaj nieporozumienia można znaleźć w [#7992](h
 
 Silnik Auto-Combo dynamicznie wybiera najlepszą provider/model dla każdego żądania za pomocą a** 16-czynnikowa funkcja punktacji** (zdefiniowane w `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Domyślna suma wag wynosi `1.0`; niestandardowe wagi są renormalizowane przez `normalizeScoringWeights()`. Dwa z szesnastu — `cacheAffinity` i `resetWindowAffinity` — mają domyślną wagę `0`; `reliability` przenosi `0` w `DEFAULT_WEIGHTS`, ale `0.03` w pakietach ogólnych i `0.04` w `reliability-first`, a `quality` przenosi `0.02` w paczkach (`0.03` w `quality-first`): są one nadal obliczane dla każdego kandydata, a `cacheAffinity` bramuje deduplikację pamięci podręcznej poza wynikiem, więc domyślne współczynniki zerowe po prostu nie głosują domyślnie, podczas gdy pakiety to robią.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Źródło: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regeneracja przez `npm run docs:render-diagrams`). Nazwa pliku ma charakter historyczny; źródłowy i renderowany diagram pokazuje wszystkie 16 czynników zadeklarowanych w `DEFAULT_WEIGHTS`.
 

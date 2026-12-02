@@ -53,7 +53,7 @@ Jikwaa njikọ ndị na-eweta AI: ndị na-eweta OAuth (Claude Code, Codex), nd�
 
 Njikọ OpenRouter nwere ike idobe `preset` nke njikọ ọ bụla na Advanced Settings. Mgbe atọrọ ya, OmniRoute na-eziga ya dịka mpaghara arịrịọ OpenRouter nke ọkwa kachasị elu, dịka ọmụmaatụ `"preset": "email-copywriter"`, ma ọ bụrụ na arịrịọ onye ahịa enyebeghị `preset` nke ya.
 
-![Dashboard Ndị Na-eweta Ọrụ](../screenshots/01-providers.png)
+![Dashboard Ndị Na-eweta Ọrụ](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Nkwalite mkpokọta nso nso a:
 - **Ịtụ ọkwa n'ọkwa mejupụtara** — `defaultTier -> fallbackTier` ugbu a na-emetụta usoro ojiri gaa execution/fallback maka usoro nchikota nke ọkwa dị elu
 - **Ndebiri ngwa ngwa sistemụ** — combo `system_message` na-akwado ihe nkesa-n'akụkụ `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` na `{{FINGERPRINT}}` ebe agbasawanye site na ebumnobi na-ebugharị ozugbo tupu izipu ya. Enyere aha na nke na-abụghị nke a na-emegharị; ebe amaghi ama na-anọ nkịtị; ụkpụrụ efu gbasaa ruo efu; Agaghị edegharị usoro mkpali ndị ahịa. `{{FINGERPRINT}}` na-ekpebi naanị maka ndị na-eweta n'efu dabere na mkpisiaka nwere akara mkpisiaka mkpịrị aka ma ọ bụ tụgharịa — ọ gbasaa ka ọ tọgbọ chakoo ebe ọzọ (dịka njikọ otu mkpịsị aka, ndị na-enyeghị fp). Mgbasawanye na-ekpuchi loop izipu ọkọlọtọ, okirikiri-robin, na oge ihe ndebe ihe nkedo etinyere; njikọ, ọgba aghara, pipeline na atumatu akwụ ụgwọ anaghị agbasawanye ndị na-edebe ebe.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Nkwalite mkpokọta nso nso a:
 
 Nnyocha ojiji zuru ezu nwere oriri token, atụmatụ ọnụ ahịa, heatmap ọrụ, chaatị nkesa kwa izu, na nkọwa kewara dịka provider.
 
-![Dashboard Nnyocha](../screenshots/03-analytics.png)
+![Dashboard Nnyocha](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Nnyocha ojiji zuru ezu nwere oriri token, atụmatụ ọnụ ahịa, heatmap �
 
 Nlekota ozugbo: uptime, memory, version, percentile latency (p50/p95/p99), ọnụ ọgụgụ cache, ọnọdụ circuit breaker nke provider, session ndị nọ n’ọrụ a na-enyocha quota ha, na ahụike ebumnuche combo.
 
-![Dashboard Ahụike](../screenshots/04-health.png)
+![Dashboard Ahụike](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Nlekota ozugbo: uptime, memory, version, percentile latency (p50/p95/p99), ọn�
 
 Ụdị ọrụ anọ maka ịchọpụta ma dozie nsogbu na ntụgharị API: **Ebe Nnwale** (ihe ntụgharị usoro), **Nnwale Mkparịtaụka** (arịrịọ ozugbo), **Oche Nnwale** (nnwale n'ìgwè), na **Nlele Ozugbo** (iyi data ozugbo).
 
-![Ebe Nnwale Ntụgharị](../screenshots/05-translator.png)
+![Ebe Nnwale Ntụgharị](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Ogwe ntọala zuru ezu nwere **taabụ 7**:
 - **Nkwụsi Ike** — Ịchekwa rate limit, ịhazi circuit breaker, ịkwụsị akaụntụ amachibidoro na-akpaghị aka, nlekota ngafe oge provider, oke mbufe **Context Relay** na nhazi model nchịkọta, nhazi 429 maka provider ọ bụla na mgba ọkụ `useUpstream429BreakerHints`, oge nkwụsịtụ model
 - **Nke Dị Elu** — Mgbanwe karịrị nhazi, ndekọ nyocha nhazi, ọnọdụ mbelata ogo fallback, mbelata ogo ọnọdụ ndabere maka Responses API
 
-![Dashboard Ntọala](../screenshots/06-settings.png)
+![Dashboard Ntọala](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Ogwe ntọala zuru ezu nwere **taabụ 7**:
 
 Nhazi otu-pịa maka ngwaọrụ ide koodu AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, na Factory Droid. Ọ gụnyere itinye/weghachite config na-akpaghị aka, profaịlụ njikọ, na ijikọ model.
 
-![Dashboard Ngwaọrụ CLI](../screenshots/07-cli-tools.png)
+![Dashboard Ngwaọrụ CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Mepụta onyonyo, vidio, na egwu site na dashboard. Ọ na-akwado OpenAI, xAI, T
 
 Ndekọ arịrịọ ozugbo nwere nzacha dịka onye na-eweta, model, account, na API key si dị. Ọ na-egosi status codes, ojiji token, latency, na nkọwa response.
 
-![Ndekọ Ojiji](../screenshots/08-usage.png)
+![Ndekọ Ojiji](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Ndekọ arịrịọ ozugbo nwere nzacha dịka onye na-eweta, model, account, n
 
 API endpoint gị jikọtara ọnụ nke nwere nkọwa ikike ndị a: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations, na API keys ndị e debanyere aha. Nkwado Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, na cloud proxy dị maka nnweta site n'ebe dị anya.
 
-![Dashboard Endpoint](../screenshots/09-endpoint.png)
+![Dashboard Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

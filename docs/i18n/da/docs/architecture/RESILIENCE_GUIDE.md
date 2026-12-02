@@ -6,7 +6,7 @@
 
 OmniRoute har tre forskellige, men relaterede modstandsmekanismer. Hver har et forskelligt omfang og formål. Hold dem adskilt, når du fejlfinder routingadfærd.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Kilde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -781,7 +781,7 @@ provider er en IP-baseret ratebegrænsning det samme signal som en opbrugt quota
 
 OmniRoute har tre relaterede, men forskellige mekanismer til midlertidige fejl. Hold
 deres anvendelsesområde adskilt, når du fejlsøger routing-adfærd. Se
-[3-lags robusthedsdiagrammet](../diagrams/exported/resilience-3layers.svg)
+[3-lags robusthedsdiagrammet](../../../../diagrams/exported/resilience-3layers.svg)
 (kilde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 for et hurtigt overblik.
 

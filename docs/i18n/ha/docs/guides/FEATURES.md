@@ -53,7 +53,7 @@ Sarrafa haɗin masu bayar da AI: masu bayarwa na OAuth (Claude Code, Codex), mas
 
 Haɗin OpenRouter na iya adana `preset` na musamman ga kowane haɗi a Advanced Settings. Idan an saita shi, OmniRoute zai aika da shi a matsayin filin buƙata na matakin sama na OpenRouter, misali `"preset": "email-copywriter"`, sai dai idan buƙatar abokin hulɗa ta riga ta samar da nata `preset`.
 
-![Dashboard na Masu Bayarwa](../screenshots/01-providers.png)
+![Dashboard na Masu Bayarwa](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Haɓaka haɗawa na baya-bayan nan:
 - **Yin oda mai haɗe-haɗe** — `defaultTier -> fallbackTier` yanzu yana rinjayar odar lokacin gudu execution/fallback don matakan haɗaɗɗiyar matakin matakin sama
 - **Samfuran faɗakarwa na tsarin** — combo `system_message` yana goyan bayan ɓangaren uwar garken `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` da `{{FINGERPRINT}}` masu riƙewa, wanda aka faɗaɗa daga ainihin maƙasudin kai tsaye kafin aikawa. An ba da izini kuma ba mai maimaitawa ba; wuraren da ba a san su ba suna zama na zahiri; ƙimar komai suna faɗaɗa zuwa komai; Ba a taɓa sake rubutawa tsarin abokin ciniki ba. `{{FINGERPRINT}}` yana warwarewa kawai don masu samar da kyauta na tushen sawun yatsa tare da madanni ko jujjuya sawun yatsa — yana faɗaɗa zuwa fanko a wani wuri (misali haɗin sawun yatsa ɗaya, masu ba da fp ba). Fadadawa ya ƙunshi daidaitaccen madaidaicin madauki, zagaye-robin, da maƙallan ma'ajin ma'auni; hadewa, hargitsi, bututun bututu da dabarun aiwatar da gida-gida ba su fadada masu wurin ba tukuna.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Haɓaka haɗawa na baya-bayan nan:
 
 Cikakken nazarin amfani wanda ya haɗa da cin token, ƙiyasin farashi, taswirorin zafin ayyuka, jadawalin rarrabawar mako-mako, da bayanai dalla-dalla na kowane mai bayarwa.
 
-![Dashboard na Nazari](../screenshots/03-analytics.png)
+![Dashboard na Nazari](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Cikakken nazarin amfani wanda ya haɗa da cin token, ƙiyasin farashi, taswirori
 
 Sa-ido na ainihin lokaci: tsawon lokacin aiki, ƙwaƙwalwa, siga, kaso-kason jinkiri (p50/p95/p99), ƙididdigar ma'ajiyar wucin-gadi, halayen circuit breaker na masu bayarwa, zaman sa-idon ƙayyadadden amfani masu aiki, da lafiyar maƙasudin haɗe-haɗe.
 
-![Dashboard na Lafiya](../screenshots/04-health.png)
+![Dashboard na Lafiya](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Sa-ido na ainihin lokaci: tsawon lokacin aiki, ƙwaƙwalwa, siga, kaso-kason jin
 
 Hanyoyi huɗu don gano matsalolin fassarar API: **Filin Gwaji** (mai sauya tsari), **Mai Gwajin Tattaunawa** (buƙatun kai-tsaye), **Dandalin Gwaji** (gwaje-gwajen rukuni), da **Mai Sa Ido Kai-tsaye** (kwararar bayanai a ainihin lokaci).
 
-![Filin Gwajin Fassara](../screenshots/05-translator.png)
+![Filin Gwajin Fassara](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Cikakken ɓangaren saituna mai **shafuka 7**:
 - **Juriya** — Adana rate limit, daidaita circuit breaker, kashe asusun da aka haramta ta atomatik, sa ido kan ƙarewar mai bayarwa, iyakar miƙa aikin **Context Relay** da saitin samfurin taƙaitawa, rarraba 429 na kowane mai bayarwa da maɓallin `useUpstream429BreakerHints`, lokutan hutun samfura
 - **Na Ci-gaba** — Overrides na configuration, audit trail na configuration, yanayin fallback degradation, degradation na yanayin bango don Responses API
 
-![Dashboard na Saituna](../screenshots/06-settings.png)
+![Dashboard na Saituna](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Cikakken ɓangaren saituna mai **shafuka 7**:
 
 Saitawa da dannawa ɗaya don kayan aikin coding na AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, da Factory Droid. Ya ƙunshi amfani/sake saita config ta atomatik, profiles na haɗi, da model mapping.
 
-![Dashboard na Kayan Aikin CLI](../screenshots/07-cli-tools.png)
+![Dashboard na Kayan Aikin CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Rubutun umarni na cirewa cikin tsabta don duk hanyoyin shigarwa:
 
 Rajistar buƙatu a ainihin lokaci tare da tacewa bisa mai samarwa, samfuri, asusu, da maɓallin API. Yana nuna lambobin matsayi, amfani da token, jinkiri, da cikakkun bayanan amsa.
 
-![Rajistan Amfani](../screenshots/08-usage.png)
+![Rajistan Amfani](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Rajistar buƙatu a ainihin lokaci tare da tacewa bisa mai samarwa, samfuri, asus
 
 Haɗaɗɗen endpoint ɗin API ɗinku tare da bayanin iyawa: Kammala Taɗi, Responses API, Embeddings, Ƙirƙirar Hoto, Sake Jerantawa, Rubuta Sauti, Rubutu-zuwa-Magana, Moderations, da maɓallan API da aka yi wa rajista. Akwai goyon bayan Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, da wakilin cloud don samun damar nesa.
 
-![Dashboard na Endpoint](../screenshots/09-endpoint.png)
+![Dashboard na Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

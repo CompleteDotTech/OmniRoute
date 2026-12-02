@@ -17,7 +17,7 @@ munkaegység, amelynek végrehajtása percektől akár órákig is tarthat, ered
 Pull Requestet hozhat létre, valamint támogatja az utólagos üzeneteket és — egyes szolgáltatóknál —
 a tervjóváhagyási ellenőrzési pontokat.
 
-![A Cloud Agent-feladat életciklusa](../diagrams/exported/cloud-agent-flow.svg)
+![A Cloud Agent-feladat életciklusa](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Forrás: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

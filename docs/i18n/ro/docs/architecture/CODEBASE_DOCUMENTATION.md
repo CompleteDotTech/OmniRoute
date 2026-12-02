@@ -330,7 +330,7 @@ Fișiere de nivel superior din `src/lib/`:
 Bază de date SQLite singleton (`getDbInstance()` în `core.ts`, jurnalizare WAL).
 **Nu scrieți niciodată SQL brut în rute sau handler-e** — folosiți aceste module.
 
-![Prezentare generală a schemei bazei de date (tabelele de bază selectate)](../diagrams/exported/db-schema-overview.svg)
+![Prezentare generală a schemei bazei de date (tabelele de bază selectate)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Sursă: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -710,7 +710,7 @@ Organizat în 6 subdirectoare în funcție de scop.
 
 ## 9. Pipeline-ul solicitării (rezumat)
 
-![Pipeline-ul solicitării (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline-ul solicitării (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sursă: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -6,7 +6,7 @@
 
 OmniRoute har tre distinkta men relaterade motståndsmekanismer. Var och en har olika omfattning och syfte. Håll dem åtskilda när du felsöker routingbeteende.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Källa: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -806,7 +806,7 @@ samma signal som en uttömd kvot. Rimliga begränsningar:
 
 OmniRoute har tre relaterade men åtskilda mekanismer för tillfälliga fel. Håll deras
 omfattning åtskild när du felsöker routningsbeteendet. Se
-[resiliensdiagrammet med tre lager](../diagrams/exported/resilience-3layers.svg)
+[resiliensdiagrammet med tre lager](../../../../diagrams/exported/resilience-3layers.svg)
 (källa: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 för en snabb överblick.
 

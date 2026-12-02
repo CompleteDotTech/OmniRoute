@@ -17,7 +17,7 @@ Devin, Jules) দীর্ঘমেয়াদি টাস্ক হিসে�
 একটি Pull Request তৈরি করতে পারে এবং ফলো-আপ বার্তা ও (কিছু প্রোভাইডারের ক্ষেত্রে)
 পরিকল্পনা অনুমোদনের ধাপ সমর্থন করে।
 
-![Cloud Agent টাস্কের জীবনচক্র](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent টাস্কের জীবনচক্র](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > উৎস: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

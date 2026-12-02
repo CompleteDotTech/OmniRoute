@@ -6,7 +6,7 @@
 
 OmniRoute tiene tres mecanismos de resiliencia distintos pero relacionados. Cada uno tiene un alcance y propósito diferente. Manténgalos separados al depurar el comportamiento de enrutamiento.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Fuente: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -784,7 +784,7 @@ tiempo de espera a la familia de IP. Límites razonables:
 
 OmniRoute tiene tres mecanismos de fallo temporal relacionados pero distintos. Mantén su
 alcance separado al depurar el comportamiento de enrutamiento. Consulta el
-[diagrama de resiliencia de 3 capas](../diagrams/exported/resilience-3layers.svg)
+[diagrama de resiliencia de 3 capas](../../../../diagrams/exported/resilience-3layers.svg)
 (fuente: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 para obtener un mapa de un vistazo.
 

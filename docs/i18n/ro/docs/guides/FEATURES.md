@@ -53,7 +53,7 @@ Gestionați conexiunile cu furnizorii AI: furnizori OAuth (Claude Code, Codex), 
 
 Conexiunile OpenRouter pot stoca un `preset` pentru fiecare conexiune în Setări avansate. Când este configurat, OmniRoute îl trimite drept câmp de nivel superior al cererii OpenRouter, de exemplu `"preset": "email-copywriter"`, cu excepția cazului în care cererea clientului a furnizat deja propriul `preset`.
 
-![Panoul de control Furnizori](../screenshots/01-providers.png)
+![Panoul de control Furnizori](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Creați combinații de modele de rutare cu 22 de strategii publice: prioritate, 
 - **Comandă de niveluri compozite** — `defaultTier -> fallbackTier` influențează acum ordinea execution/fallback de rulare pentru pașii combinați de nivel superior
 - **Șabloane de prompt de sistem** — combo `system_message` acceptă substituenții `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` și `{{FINGERPRINT}}` de pe partea de server, extinși de la ținta rutată efectiv chiar înainte de expediere. Permis și nerecursiv; substituenții necunoscuți rămân literali; valorile goale se extind în gol; prompturile sistemului client nu sunt niciodată rescrise. `{{FINGERPRINT}}` se rezolvă numai pentru furnizorii gratuiti bazați pe amprentă digitală cu o amprentă fixată sau rotită automat — se extinde pentru a goli în altă parte (de exemplu, conexiuni cu o singură amprentă, furnizori non-fp). Extinderea acoperă bucla de expediere standard, sesiuni round-robin și cache de context fixat; fuziunea, haosul, pipeline și strategiile de execuție imbricată nu extind încă substituenții.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Creați combinații de modele de rutare cu 22 de strategii publice: prioritate, 
 
 Analize complete privind utilizarea, cu consumul de tokenuri, estimări ale costurilor, hărți termice ale activității, grafice ale distribuției săptămânale și defalcări pentru fiecare furnizor.
 
-![Panoul de control Analize](../screenshots/03-analytics.png)
+![Panoul de control Analize](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Analize complete privind utilizarea, cu consumul de tokenuri, estimări ale cost
 
 Monitorizare în timp real: durata de funcționare, memoria, versiunea, percentilele latenței (p50/p95/p99), statisticile cache-ului, stările întrerupătoarelor de circuit ale furnizorilor, sesiunile active monitorizate pentru cote și starea țintelor combinațiilor.
 
-![Panoul de control Starea sistemului](../screenshots/04-health.png)
+![Panoul de control Starea sistemului](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Monitorizare în timp real: durata de funcționare, memoria, versiunea, percenti
 
 Patru moduri pentru depanarea traducerilor API: **Spațiu de testare** (convertor de formate), **Tester de chat** (solicitări live), **Banc de testare** (teste în lot) și **Monitorizare live** (flux în timp real).
 
-![Spațiu de testare pentru traducător](../screenshots/05-translator.png)
+![Spațiu de testare pentru traducător](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Panou complet de setări cu **7 file**:
 - **Reziliență** — Persistența limitelor de rată, ajustarea disjunctorului, dezactivarea automată a conturilor interzise, monitorizarea expirării furnizorilor, pragul de transfer **Context Relay** și configurarea modelului de rezumare, clasificarea 429 per furnizor și comutatorul `useUpstream429BreakerHints`, perioade de așteptare pentru modele
 - **Avansat** — Suprascrieri ale configurației, pista de audit a configurației, modul de degradare pentru fallback, degradarea modului de fundal pentru Responses API
 
-![Panoul de control pentru setări](../screenshots/06-settings.png)
+![Panoul de control pentru setări](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Panou complet de setări cu **7 file**:
 
 Configurare cu un singur clic pentru instrumentele IA de programare: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor și Factory Droid. Include aplicarea/resetarea automată a configurației, profiluri de conexiune și maparea modelelor.
 
-![Panoul de control pentru instrumentele CLI](../screenshots/07-cli-tools.png)
+![Panoul de control pentru instrumentele CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generați imagini, videoclipuri și muzică din panoul de control. Acceptă Open
 
 Înregistrarea în timp real a solicitărilor, cu filtrare după furnizor, model, cont și cheie API. Afișează codurile de stare, utilizarea tokenurilor, latența și detaliile răspunsurilor.
 
-![Jurnale de utilizare](../screenshots/08-usage.png)
+![Jurnale de utilizare](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Generați imagini, videoclipuri și muzică din panoul de control. Acceptă Open
 
 Endpointul API unificat, cu detalierea capabilităților: completări de chat, Responses API, încorporări, generare de imagini, reclasificare, transcriere audio, transformarea textului în vorbire, moderare și chei API înregistrate. Pentru acces de la distanță sunt disponibile Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel și suportul pentru proxy cloud.
 
-![Panoul endpointului](../screenshots/09-endpoint.png)
+![Panoul endpointului](../../../../screenshots/09-endpoint.png)
 
 ---
 

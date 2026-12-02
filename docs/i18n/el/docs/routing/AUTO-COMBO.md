@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Το Auto-Combo Engine επιλέγει δυναμικά το καλύτερο provider/model για κάθε αίτημα χρησιμοποιώντας ένα** Συνάρτηση βαθμολόγησης 16 παραγόντων** (ορίζεται στο `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Το προεπιλεγμένο άθροισμα βαρών σε `1.0`; Τα προσαρμοσμένα βάρη κανονικοποιούνται εκ νέου από `normalizeScoringWeights()`. Δύο από τα δεκαέξι — `cacheAffinity` και `resetWindowAffinity` — έχουν προεπιλεγμένο βάρος `0`. `reliability` μεταφέρει `0` σε `DEFAULT_WEIGHTS` αλλά `0.03` σε γενικά πακέτα και `0.04` σε `reliability-first` και `quality` μεταφέρει `0.02` σε πακέτα (`0.03` σε `quality-first`): εξακολουθούν να υπολογίζονται για κάθε υποψήφιο και `cacheAffinity` πύλες προτρέπει την αφαίρεση της προσωρινής μνήμης εκτός της βαθμολογίας, επομένως τα μηδενικά προεπιλεγμένα πακέτα απλώς δεν ψηφίζουν από προεπιλογή.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Πηγή: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regenerate via `npm run docs:render-diagrams`). Το όνομα αρχείου είναι ιστορικό. το διάγραμμα πηγής και απόδοσης δείχνουν και τους 16 παράγοντες που δηλώνονται σε `DEFAULT_WEIGHTS`.
 

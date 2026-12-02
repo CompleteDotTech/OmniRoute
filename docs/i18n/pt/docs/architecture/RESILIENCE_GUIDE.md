@@ -6,7 +6,7 @@
 
 O OmniRoute tem três mecanismos de resiliência distintos, mas relacionados. Cada um tem um âmbito e uma finalidade diferentes. Mantenha-os separados ao depurar o comportamento do encaminhamento.
 
-![Modelo de resiliência em 3 camadas](../diagrams/exported/resilience-3layers.svg)
+![Modelo de resiliência em 3 camadas](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -880,7 +880,7 @@ uma quota esgotada. Limitações honestas:
 
 O OmniRoute tem três mecanismos de falha temporária relacionados mas distintos. Mantenha os seus
 âmbitos separados ao depurar o comportamento de encaminhamento. Consulte o
-[diagrama de resiliência de 3 camadas](../diagrams/exported/resilience-3layers.svg)
+[diagrama de resiliência de 3 camadas](../../../../diagrams/exported/resilience-3layers.svg)
 (fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 para um mapa de consulta imediata.
 

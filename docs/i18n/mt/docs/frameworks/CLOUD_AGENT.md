@@ -16,7 +16,7 @@ Kompitu ta’ Cloud Agent **mhuwiex** tlestija regolari ta’ chat. Huwa unità 
 durabbli u b’diversi passi li tista’ tieħu minn minuti sa sigħat, tista’ tipproduċi Pull Request bħala
 l-artefatt tagħha, u tappoġġja messaġġi ta’ segwitu u (għal xi fornituri) stadji ta’ approvazzjoni tal-pjan.
 
-![Ċiklu tal-ħajja ta’ kompitu ta’ Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Ċiklu tal-ħajja ta’ kompitu ta’ Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Sors: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

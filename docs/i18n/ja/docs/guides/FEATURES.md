@@ -53,7 +53,7 @@ AIプロバイダー接続を管理します：OAuthプロバイダー（Claude 
 
 OpenRouter接続では、「Advanced Settings」で接続ごとの`preset`を保存できます。設定すると、クライアントリクエストですでに独自の`preset`が指定されていない限り、OmniRouteはそれをOpenRouterのトップレベルリクエストフィールドとして送信します（例：`"preset": "email-copywriter"`）。
 
-![プロバイダーダッシュボード](../screenshots/01-providers.png)
+![プロバイダーダッシュボード](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter接続では、「Advanced Settings」で接続ごとの`preset`を保
 - **複合層の順序付け**— `defaultTier -> fallbackTier` 、トップレベルのコンボ ステップのランタイムexecution/fallback順序に影響を与えるようになりました
 - **システムプロンプトテンプレート**—コンボ`system_message`ディスパッチ直前に実際にルーティングされたターゲットから展開された、サーバー側の`{{MODEL_ID}}`、 `{{PROVIDER_ID}}`、 `{{ACCOUNT}}`および`{{FINGERPRINT}}`プレースホルダーをサポートします。ホワイトリストに登録されており、再帰的ではありません。不明なプレースホルダーは文字通りのままです。空の値は空に展開されます。クライアント システム プロンプトが書き換えられることはありません。 `{{FINGERPRINT}}` 、固定または自動回転されたフィンガープリント—を持つフィンガープリントベースの無料プロバイダーに対してのみ解決され、他の場所 (単一フィンガープリント接続、非 fp プロバイダーなど) を空に展開します。拡張では、標準のディスパッチ ループ、ラウンドロビン、ピン留めされたコンテキスト キャッシュ セッションがカバーされます。フュージョン、カオス、パイプライン、およびネストされた実行戦略では、プレースホルダーはまだ展開されません。
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter接続では、「Advanced Settings」で接続ごとの`preset`を保
 
 トークン消費量、コスト見積もり、アクティビティヒートマップ、週間分布チャート、プロバイダー別の内訳を含む包括的な使用状況分析を提供します。
 
-![分析ダッシュボード](../screenshots/03-analytics.png)
+![分析ダッシュボード](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ OpenRouter接続では、「Advanced Settings」で接続ごとの`preset`を保
 
 リアルタイム監視：稼働時間、メモリ、バージョン、レイテンシーパーセンタイル（p50/p95/p99）、キャッシュ統計、プロバイダーのサーキットブレーカー状態、アクティブなクォータ監視対象セッション、コンボターゲットのヘルス。
 
-![ヘルスダッシュボード](../screenshots/04-health.png)
+![ヘルスダッシュボード](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ OpenRouter接続では、「Advanced Settings」で接続ごとの`preset`を保
 
 API 翻訳をデバッグするための 4 つのモード：**プレイグラウンド**（フォーマット変換）、**チャットテスター**（ライブリクエスト）、**テストベンチ**（バッチテスト）、**ライブモニター**（リアルタイムストリーム）。
 
-![翻訳プレイグラウンド](../screenshots/05-translator.png)
+![翻訳プレイグラウンド](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ API 翻訳をデバッグするための 4 つのモード：**プレイグラ�
 - **回復性** — レート制限の永続化、サーキットブレーカーの調整、禁止されたアカウントの自動無効化、プロバイダーの有効期限監視、**コンテキストリレー**の引き継ぎしきい値と要約モデルの設定、プロバイダー単位の 429 分類と `useUpstream429BreakerHints` の切り替え、モデルのクールダウン
 - **詳細設定** — 設定のオーバーライド、設定監査証跡、フォールバックのデグレードモード、Responses API のバックグラウンドモードにおけるデグレード
 
-![設定ダッシュボード](../screenshots/06-settings.png)
+![設定ダッシュボード](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ API 翻訳をデバッグするための 4 つのモード：**プレイグラ�
 
 AI コーディングツール向けのワンクリック設定：Claude Code、Codex CLI、OpenClaw、Kilo Code、Antigravity、Cline、Continue、Cursor、Factory Droid。設定の自動適用／リセット、接続プロファイル、モデルマッピングを提供します。
 
-![CLI ツールダッシュボード](../screenshots/07-cli-tools.png)
+![CLI ツールダッシュボード](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ CLI エージェントを検出・管理するためのダッシュボード。1
 
 プロバイダー、モデル、アカウント、API キーでフィルタリングできるリアルタイムのリクエストログです。ステータスコード、トークン使用量、レイテンシー、レスポンスの詳細を表示します。
 
-![使用状況ログ](../screenshots/08-usage.png)
+![使用状況ログ](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ CLI エージェントを検出・管理するためのダッシュボード。1
 
 機能別の内訳を備えた統合 API エンドポイントです。Chat Completions、Responses API、Embeddings、画像生成、再ランキング、音声文字起こし、テキスト読み上げ、Moderations、登録済み API キーに対応しています。リモートアクセスには、Cloudflare Quick Tunnel、Tailscale Funnel、ngrok Tunnel、クラウドプロキシを利用できます。
 
-![エンドポイントダッシュボード](../screenshots/09-endpoint.png)
+![エンドポイントダッシュボード](../../../../screenshots/09-endpoint.png)
 
 ---
 

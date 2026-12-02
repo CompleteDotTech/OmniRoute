@@ -17,7 +17,7 @@ APIዎች ጋር ሳይገናኙ ጥያቄ + የማከማቻ URL እንዲያስ
 የክትትል መልዕክቶችን እንዲሁም (በአንዳንድ አቅራቢዎች) የዕቅድ ማጽደቂያ መግቢያዎችን
 የሚደግፍ ዘላቂ፣ ባለብዙ-ደረጃ የሥራ አሃድ ነው።
 
-![የCloud Agent ተግባር የሕይወት ዑደት](../diagrams/exported/cloud-agent-flow.svg)
+![የCloud Agent ተግባር የሕይወት ዑደት](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ምንጭ፦ [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

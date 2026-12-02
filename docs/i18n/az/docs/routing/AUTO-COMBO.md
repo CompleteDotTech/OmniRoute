@@ -226,7 +226,7 @@ Burada sənədləşdirilən ilkin anlaşılmazlıq üçün
 
 Avtomatik Kombo Mühərrik a istifadə edərək hər sorğu üçün ən yaxşı provider/model dinamik olaraq seçir** 16 faktorlu qiymətləndirmə funksiyası** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ilə müəyyən edilir). Defolt çəkilər `1.0` ilə cəmlənir; xüsusi çəkilər `normalizeScoringWeights()` tərəfindən yenidən normallaşdırılır. On altı — `cacheAffinity` və `resetWindowAffinity` — -dan ikisi standart çəkisi `0` daşıyır; `reliability` `DEFAULT_WEIGHTS` -də `0`, lakin ümumi paketlərdə `0.03` və `0.04` `reliability-first`-də daşıyır və `quality` `0.02` paketlərdə daşıyır (`0.03` -da `quality-first`): onlar hələ də hər bir namizəd üçün hesablanır və `cacheAffinity` qapıları keş-keş təkmilləşdirməni təklif edir, xaldan kənarda isə sadəcə olaraq səs vermir.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Mənbə: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` vasitəsilə bərpa edin). Fayl adı tarixidir; mənbə və göstərilən diaqram `DEFAULT_WEIGHTS`-də elan edilmiş 16 faktorun hamısını göstərir.
 

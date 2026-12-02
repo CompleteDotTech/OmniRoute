@@ -16,7 +16,7 @@ Uma tarefa de Agente de Nuvem **não** é uma conclusão de chat comum. Ela é u
 durável e composta por várias etapas, que pode levar de minutos a horas, produzir um Pull Request como
 artefato e oferecer suporte a mensagens de acompanhamento e (em alguns provedores) etapas de aprovação do plano.
 
-![Ciclo de vida de uma tarefa de Agente de Nuvem](../diagrams/exported/cloud-agent-flow.svg)
+![Ciclo de vida de uma tarefa de Agente de Nuvem](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Fonte: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

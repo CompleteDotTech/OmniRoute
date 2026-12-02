@@ -317,7 +317,7 @@ Izmantojot šos moduļus, vienmēr importējiet datus, sinhronizāciju, OAuth, p
 
 Singleton SQLite datu bāze (`getDbInstance()` in `core.ts`, WAL journaling).** Nekad nerakstiet neapstrādātu SQL maršrutos vai apstrādātājos** — iet caur šiem moduļiem.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Avots: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Sakārtoti 6 apakšmapēs pēc nolūka.
 
 ## 9. Pieprasījuma konveijera (kopsavilkums)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Avots: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

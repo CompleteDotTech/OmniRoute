@@ -16,7 +16,7 @@ Tác vụ Cloud Agent **không phải** là một lượt hoàn thành trò chuy
 đơn vị công việc bền vững, gồm nhiều bước, có thể mất từ vài phút đến vài giờ, có thể tạo ra Pull Request làm
 artifact và hỗ trợ các thông báo tiếp nối cũng như (ở một số nhà cung cấp) các bước phê duyệt kế hoạch.
 
-![Vòng đời tác vụ Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Vòng đời tác vụ Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Nguồn: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

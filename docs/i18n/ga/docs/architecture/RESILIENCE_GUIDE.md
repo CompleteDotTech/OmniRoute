@@ -6,7 +6,7 @@
 
 Tá trí mheicníocht athléimneachta ar leith ach gaolmhar OmniRoute. Tá raon feidhme agus cuspóir difriúil ag gach ceann acu. Coinnigh ar leithligh iad agus iompar ródaithe á dífhabhtú.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Foinse: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -775,7 +775,7 @@ macánta:
 
 Tá trí mheicníocht theipeanna sealadacha ag OmniRoute atá gaolmhar ach ar leithligh ó
 chéile. Coinnigh a raon feidhme scartha agus iompar ródaithe á dhífhabhtú agat. Féach an
-[léaráid athléimneachta 3 chiseal](../diagrams/exported/resilience-3layers.svg)
+[léaráid athléimneachta 3 chiseal](../../../../diagrams/exported/resilience-3layers.svg)
 (foinse: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 le haghaidh forbhreathnaithe gasta.
 

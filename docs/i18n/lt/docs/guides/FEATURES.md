@@ -53,7 +53,7 @@ Valdykite ryšius su DI teikėjais: OAuth teikėjus (Claude Code, Codex), API ra
 
 OpenRouter ryšiams išplėstiniuose nustatymuose galima išsaugoti kiekvienam ryšiui skirtą `preset`. Kai jis nustatytas, OmniRoute siunčia jį kaip aukščiausio lygio OpenRouter užklausos lauką, pavyzdžiui, `"preset": "email-copywriter"`, nebent kliento užklausoje jau pateiktas nuosavas `preset`.
 
-![Teikėjų valdymo skydas](../screenshots/01-providers.png)
+![Teikėjų valdymo skydas](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Naujausi kombinuoti patobulinimai:
 - **Sudėtinis pakopų užsakymas** — `defaultTier -> fallbackTier` dabar turi įtakos vykdymo laiko execution/fallback tvarkai aukščiausio lygio kombinuotiems žingsniams
 - **Sistemos raginimo šablonai** — combo `system_message` palaiko serverio `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` ir `{{FINGERPRINT}}` vietos rezervavimo ženklus, išplėstus iš faktiškai nukreipto tikslo prieš pat išsiuntimą. Leidžiamas sąrašas ir nerekursyvus; nežinomi vietos žymekliai lieka tiesioginiai; tuščios reikšmės išplečiamos į tuščias; kliento sistemos raginimai niekada neperrašomi. `{{FINGERPRINT}}` išsprendžia tik pirštų atspaudais pagrįstus nemokamus teikėjus, turinčius prisegtą arba automatiškai pasuktą piršto atspaudą. — jis išplečiamas ir tuščias kitur (pvz., vieno piršto atspaudo ryšiai, ne fp teikėjai). Išplėtimas apima standartinę siuntimo ciklo, apvalaus veikimo ir prisegtos konteksto talpyklos seansus; sintezė, chaosas, vamzdynas ir įdėtos vykdymo strategijos dar neišplečia vietos rezervavimo ženklų.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Naujausi kombinuoti patobulinimai:
 
 Išsami naudojimo analizė, apimanti prieigos raktų suvartojimą, išlaidų įverčius, veiklos šilumos žemėlapius, savaitinio pasiskirstymo diagramas ir kiekvieno teikėjo duomenų išklotines.
 
-![Analizės valdymo skydas](../screenshots/03-analytics.png)
+![Analizės valdymo skydas](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Išsami naudojimo analizė, apimanti prieigos raktų suvartojimą, išlaidų įv
 
 Stebėjimas realiuoju laiku: veikimo trukmė, atmintis, versija, delsos procentiliai (p50/p95/p99), talpyklos statistika, teikėjų grandinės pertraukiklių būsenos, aktyvūs seansai su kvotų stebėjimu ir derinių paskirčių būklė.
 
-![Būklės valdymo skydas](../screenshots/04-health.png)
+![Būklės valdymo skydas](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Stebėjimas realiuoju laiku: veikimo trukmė, atmintis, versija, delsos procenti
 
 Keturi API vertimų derinimo režimai: **Bandomoji aplinka** (formatų keitiklis), **Pokalbių testavimo įrankis** (tiesioginės užklausos), **Testavimo stendas** (paketiniai testai) ir **Tiesioginis stebėjimas** (srautas realiuoju laiku).
 
-![Vertėjo bandomoji aplinka](../screenshots/05-translator.png)
+![Vertėjo bandomoji aplinka](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Išsamus nustatymų skydelis su **7 kortelėmis**:
 - **Atsparumas** — Užklausų dažnio apribojimų išlaikymas, grandinės pertraukiklio derinimas, automatinis užblokuotų paskyrų išjungimas, teikėjų galiojimo stebėjimas, **Context Relay** perdavimo slenkstis ir suvestinės modelio konfigūracija, kiekvieno teikėjo 429 klasifikacija ir `useUpstream429BreakerHints` perjungiklis, modelių atvėsimo laikotarpiai
 - **Išplėstiniai** — Konfigūracijos perrašymai, konfigūracijos audito seka, atsarginio režimo suprastinimas, Responses API foninio režimo suprastinimas
 
-![Nustatymų valdymo skydelis](../screenshots/06-settings.png)
+![Nustatymų valdymo skydelis](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Išsamus nustatymų skydelis su **7 kortelėmis**:
 
 AI programavimo įrankių konfigūravimas vienu spustelėjimu: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor ir Factory Droid. Galimybės apima automatinį konfigūracijos pritaikymą / nustatymą iš naujo, ryšio profilius ir modelių susiejimą.
 
-![CLI įrankių valdymo skydelis](../screenshots/07-cli-tools.png)
+![CLI įrankių valdymo skydelis](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generuokite vaizdus, vaizdo įrašus ir muziką iš valdymo skydelio. Palaikomi 
 
 Užklausų registravimas realiuoju laiku su filtravimu pagal teikėją, modelį, paskyrą ir API raktą. Rodomi būsenos kodai, žetonų naudojimas, delsa ir išsami atsakymo informacija.
 
-![Naudojimo žurnalai](../screenshots/08-usage.png)
+![Naudojimo žurnalai](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Užklausų registravimas realiuoju laiku su filtravimu pagal teikėją, modelį,
 
 Jūsų bendras API galinis taškas su galimybių apžvalga: pokalbių užbaigimai, Responses API, įterpiniai, vaizdų generavimas, pakartotinis reitingavimas, garso transkribavimas, teksto vertimas kalba, moderavimas ir užregistruoti API raktai. Nuotolinei prieigai galima naudoti Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel ir debesijos tarpinio serverio palaikymą.
 
-![Galinio taško valdymo skydas](../screenshots/09-endpoint.png)
+![Galinio taško valdymo skydas](../../../../screenshots/09-endpoint.png)
 
 ---
 

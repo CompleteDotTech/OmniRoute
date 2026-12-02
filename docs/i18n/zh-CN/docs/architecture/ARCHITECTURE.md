@@ -96,11 +96,11 @@ v3.8.0 平台的权威版本控制 Mermaid 源文件位于
 [`docs/diagrams/`](../diagrams/README.md)。以下展示其中两幅以供概览；
 其余图表可从各自领域指南中获取。
 
-![请求管线 (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![请求管线 (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > 源文件：[diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![三层容灾模型](../diagrams/exported/resilience-3layers.svg)
+![三层容灾模型](../../../../diagrams/exported/resilience-3layers.svg)
 
 > 源文件：[diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — 另见
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) 和 `CLAUDE.md` 中的容灾参考。

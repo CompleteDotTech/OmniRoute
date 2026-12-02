@@ -6,7 +6,7 @@
 
 OmniRoute ima tri različne, a povezane mehanizme odpornosti. Vsak ima drugačen obseg in namen. Pri odpravljanju napak pri usmerjanju jih hranite ločeno.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Vir: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -853,7 +853,7 @@ Poštene omejitve:
 OmniRoute ima tri povezane, a ločene mehanizme za obravnavo začasnih napak. Pri
 razhroščevanju obnašanja usmerjanja ohranjajte njihova področja ločena. Za pregled na
 prvi pogled glejte
-[diagram 3-slojne odpornosti](../diagrams/exported/resilience-3layers.svg)
+[diagram 3-slojne odpornosti](../../../../diagrams/exported/resilience-3layers.svg)
 (vir: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)).
 
 ### Prekinjevalnik ponudnika (circuit breaker)

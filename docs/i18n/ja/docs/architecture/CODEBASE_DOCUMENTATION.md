@@ -331,7 +331,7 @@ Route → CORS プリフライト → Zod ボディ検証 → オプションの
 シングルトン SQLite データベース（`core.ts` の `getDbInstance()`、WAL ジャーナリング）。
 **ルートやハンドラーで raw SQL を直接記述しないでください** — 必ずこれらのモジュールを経由します。
 
-![データベーススキーマの概要（主要なコアテーブル）](../diagrams/exported/db-schema-overview.svg)
+![データベーススキーマの概要（主要なコアテーブル）](../../../../diagrams/exported/db-schema-overview.svg)
 
 > 出典: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -715,7 +715,7 @@ bin/
 
 ## 9. リクエストパイプライン（概要）
 
-![リクエストパイプライン（/v1/chat/completions）](../diagrams/exported/request-pipeline.svg)
+![リクエストパイプライン（/v1/chat/completions）](../../../../diagrams/exported/request-pipeline.svg)
 
 > 出典: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

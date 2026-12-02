@@ -210,7 +210,7 @@ Pôvodné nejasnosti, ktoré táto dokumentácia objasňuje, nájdete v [#7992](
 
 Auto-Combo Engine dynamicky vyberá najlepšiu provider/model pre každú požiadavku pomocou a** 16-faktorová bodovacia funkcia** (definované v `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Súčet predvolených váh je `1.0`; vlastné váhy sú renormalizované pomocou `normalizeScoringWeights()`. Dve zo šestnástich — `cacheAffinity` a `resetWindowAffinity` — majú štandardnú váhu `0`; `reliability` nesie `0` v `DEFAULT_WEIGHTS`, ale `0.03` v generických balíkoch a `0.04` v `reliability-first` a `quality` nesie `0.02` v balíkoch (`0.03` v `quality-first`): stále sa počítajú pre každého kandidáta a `cacheAffinity` bráni deduplikácii rýchlej vyrovnávacej pamäte mimo skóre, takže faktory s nulovým predvoleným nastavením jednoducho v predvolenom nastavení nehlasujú.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Zdroj: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regenerovať cez `npm run docs:render-diagrams`). Názov súboru je historický; zdroj a vykreslený diagram zobrazujú všetkých 16 faktorov deklarovaných v `DEFAULT_WEIGHTS`.
 

@@ -6,7 +6,7 @@
 
 OmniRoute ina njia tatu tofauti lakini zinazohusiana za ustahimilivu. Kila moja ina upeo tofauti na kusudi. Ziweke tofauti wakati wa kurekebisha tabia ya uelekezaji.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Chanzo: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -707,7 +707,7 @@ iliyoisha. Vizuizi vya kweli:
 
 OmniRoute ina mbinu tatu zinazohusiana lakini tofauti za kushughulikia kushindwa kwa muda. Weka
 wigo wao tofauti unapotatua tabia ya uelekezaji. Angalia
-[mchoro wa tabaka 3 za ustahimilivu](../diagrams/exported/resilience-3layers.svg)
+[mchoro wa tabaka 3 za ustahimilivu](../../../../diagrams/exported/resilience-3layers.svg)
 (chimbuko: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 kwa ramani ya mwonekano wa haraka.
 

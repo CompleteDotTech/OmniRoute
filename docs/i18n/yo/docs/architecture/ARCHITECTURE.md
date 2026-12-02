@@ -87,11 +87,11 @@ Awoṣe asiko asiko akọkọ:
 [`docs/diagrams/`](../diagrams/README.md). A tún ṣe méjì nínú wọn ní ìsàlẹ̀ fún ìtọ́sọ́nà;
 àwọn tó kù ní àwọn ìjápọ̀ láti inú àwọn ìtọ́sọ́nà pàtó fún agbègbè wọn.
 
-![Ìṣàn ìbéèrè (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Ìṣàn ìbéèrè (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Orísun: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Àwòṣe ìfaradà aláfẹ́lẹ̀ mẹ́ta](../diagrams/exported/resilience-3layers.svg)
+![Àwòṣe ìfaradà aláfẹ́lẹ̀ mẹ́ta](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Orísun: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — a tún sopọ̀ mọ́ ọn láti
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) àti ìtọ́kasí ìfaradà `CLAUDE.md`.

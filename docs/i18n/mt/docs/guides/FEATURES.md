@@ -53,7 +53,7 @@ Immaniġġja l-konnessjonijiet tal-fornituri tal-AI: fornituri OAuth (Claude Cod
 
 Il-konnessjonijiet tal-OpenRouter jistgħu jistivixxu `preset` ta' konnessjoni waħda fl-issettjar Avvanzati. Meta stabbilit, l-OmnirRoute jibgħatha bħala l-qasam tal-quċċata tal-istaqsi tal-OpenRouter, pereżempju `"preset": "email-copywriter"`, sakemm l-istaqsi tal-klijent diġà pprovdilhom `preset` tagħhom.
 
-![Providers Dashboard](../screenshots/01-providers.png)
+![Providers Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -77,7 +77,7 @@ Titjib riċenti fil-kombinazzjonijiet:
   l-istrateġiji fusion, chaos, pipeline u nested-execute għadhom ma jestendux
   il-placeholders.
 
-![Dashboard tal-Kombinazzjonijiet](../screenshots/02-combos.png)
+![Dashboard tal-Kombinazzjonijiet](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -85,7 +85,7 @@ Titjib riċenti fil-kombinazzjonijiet:
 
 Analitiċi komprensivi ta' l-użu b'konsum ta' tokens, stimi tal-ispejjeż, heatmaps ta' attivitajiet, grafiki tal-qsim ġimgħali, u t-taqsima għal kull fornitur.
 
-![Analytics Dashboard](../screenshots/03-analytics.png)
+![Analytics Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -93,13 +93,13 @@ Analitiċi komprensivi ta' l-użu b'konsum ta' tokens, stimi tal-ispejjeż, heat
 
 Monitoraġġ real-time: uptime, memorja, versioni, percentili tal-latency (p50/p95/p99), statistika tal-cache, stati tal-circuit breaker tal-fornituri, sessjonijiet attivi ta' monitoraġġ tal-quota, u saħħa tal-miri tal-kombo.
 
-![Health Dashboard](../screenshots/04-health.png)
+![Health Dashboard](../../../../screenshots/04-health.png)
 
 ## 🔧 Terren tal-Playground tal-Traduttur
 
 Erbgħa ta' modi għad-dijanjostika tat-traduzzjonijiet tal-API: **Playground** (konvertitur tal-format), **Chat Tester** (talbiet ħajjin), **Test Bench** (testijiet baġitari), u **Live Monitor** (stream real-time).
 
-![Terren tal-Playground tal-Traduttur](../screenshots/05-translator.png)
+![Terren tal-Playground tal-Traduttur](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -127,7 +127,7 @@ Panal settijiet komprensiv b'**7 tabbar**:
 - **Reżiljenza** — Perżistenza tal-limitu tal-veloċità, aġġustament tal-circuit breaker, diżattivazzjoni awtomatika tal-kontijiet projbita, monitoraġħar tal-iskadenza tal-fornitur, sogta tal-pass塔għoda tal-**Context Relay** u configurazzjoni tal-mudell tal-summari, klassifikazzjoni 429 per-fornitur u tadfip `useUpstream429BreakerHints`, kiriżi tal-mudelli
 - **Avvanzat** — Overrides tal-konfigurazzjoni, traċċar tal-awdit tal-konfigurazzjoni, modalità ta' degradazzjoni fallback, modalità ta' degradazzjoni għat-tħaddim ta' wara l-kwadri għar-Risponsi API
 
-![Panal tal-Settings](../screenshots/06-settings.png)
+![Panal tal-Settings](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -135,7 +135,7 @@ Panal settijiet komprensiv b'**7 tabbar**:
 
 Konfigurazzjoni b'btnuna waħda għall-għodod tal-kodifikazzjoni AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, u Factory Droid. Karatteristiċi jinkludu applikazzjoni/rimi awtomatika tal-konfigurazzjoni, profili tal-konnessjoni, u mappar tal-mudelli.
 
-![Dashboard tal-Għodod CLI](../screenshots/07-cli-tools.png)
+![Dashboard tal-Għodod CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -235,7 +235,7 @@ Iġġenera stampi, vidjows, u mużika mid-dashboard. Jappoġġja OpenAI, xAI, To
 
 Reġistrazzjoni ta' talbiet f'ħin reali b'filtrazzjoni skont il-fornitur, il-mudell, il-kont, u ċ-ċavetta tal-API. Turi kodiċijiet ta' status, użu ta' tokens, latenza, u dettalji tar-rispons.
 
-![Reġistri tal-Użu](../screenshots/08-usage.png)
+![Reġistri tal-Użu](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -243,7 +243,7 @@ Reġistrazzjoni ta' talbiet f'ħin reali b'filtrazzjoni skont il-fornitur, il-mu
 
 L-endpoint unifikat tal-API tiegħek b'tqassim tal-kapaċitajiet: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations, u ċwievet tal-API reġistrati. Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel, u appoġġ għal proxy cloud huma disponibbli għal aċċess mill-bogħod.
 
-![Dashboard tal-Endpoint](../screenshots/09-endpoint.png)
+![Dashboard tal-Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

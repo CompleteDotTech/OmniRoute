@@ -87,11 +87,11 @@ Vyanzo rasmi vya Mermaid vinavyodhibitiwa kwa matoleo kwa ajili ya jukwaa la v3.
 [`docs/diagrams/`](../diagrams/README.md). Miwili imewasilishwa tena hapa chini kwa mwongozo;
 mingine imeunganishwa kutoka kwenye miongozo yake mahususi ya kikoa.
 
-![Mtiririko wa ombi (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Mtiririko wa ombi (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Chanzo: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Muundo wa ustahimilivu wa tabaka 3](../diagrams/exported/resilience-3layers.svg)
+![Muundo wa ustahimilivu wa tabaka 3](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Chanzo: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — pia imeunganishwa kutoka
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) na marejeleo ya ustahimilivu ya `CLAUDE.md`.

@@ -16,7 +16,7 @@ Cloud Agent 작업은 일반적인 채팅 완성이 **아닙니다**. 이는 완
 걸릴 수 있는 지속적인 다단계 작업 단위이며, Pull Request를 결과물로 생성할 수 있고
 후속 메시지와 일부 제공자의 경우 계획 승인 단계를 지원합니다.
 
-![Cloud Agent 작업 수명 주기](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent 작업 수명 주기](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > 출처: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

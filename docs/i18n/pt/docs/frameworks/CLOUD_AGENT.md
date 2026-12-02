@@ -16,7 +16,7 @@ Uma tarefa de Agente Cloud **não** é uma conclusão de chat normal. É uma uni
 duradoura e composta por várias etapas, que pode demorar entre minutos e horas, pode produzir um Pull Request como
 artefacto e suporta mensagens de seguimento e (em alguns fornecedores) pontos de controlo para aprovação do plano.
 
-![Ciclo de vida de uma tarefa de Agente Cloud](../diagrams/exported/cloud-agent-flow.svg)
+![Ciclo de vida de uma tarefa de Agente Cloud](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Fonte: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -212,7 +212,7 @@ A dokumentált eredeti félreértéseket lásd itt: [#7992](https://github.com/d
 
 Az Auto-Combo Engine dinamikusan kiválasztja a legjobb provider/model minden egyes kéréshez a a** 16 faktoros pontozási funkció** (definiálva: `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Az alapértelmezett súlyok összege `1.0`; az egyéni súlyokat `normalizeScoringWeights()` renormalizálja. A tizenhat — `cacheAffinity` és `resetWindowAffinity` — közül kettőnek alapértelmezett súlya `0`; `reliability` hordozza `0` `DEFAULT_WEIGHTS` ben, de `0.03` az általános csomagokban és `0.04` `reliability-first` ban, `quality` pedig `0.02` csomagokban hordozza (`0.03` a `quality-first`-ban): továbbra is minden jelöltnél kiszámításra kerülnek, és `cacheAffinity` kapuja az alapértelmezett pack-cache deduplikációt a pontszámon kívül, míg az s-default a faktort nem teszi meg.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Forrás: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regenerálás `npm run docs:render-diagrams` keresztül). A fájlnév történelmi; a forrás és a megjelenített diagram mind a 16 faktort mutatja `DEFAULT_WEIGHTS`-ben.
 

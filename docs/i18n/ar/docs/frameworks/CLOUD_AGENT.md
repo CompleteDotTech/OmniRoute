@@ -16,7 +16,7 @@
 قد تستغرق من دقائق إلى ساعات، ويمكنها إنتاج طلب سحب بوصفه
 ناتجًا لها، كما تدعم رسائل المتابعة وبوابات الموافقة على الخطة (لدى بعض المزوّدين).
 
-![دورة حياة مهمة وكيل السحابة](../diagrams/exported/cloud-agent-flow.svg)
+![دورة حياة مهمة وكيل السحابة](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > المصدر: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

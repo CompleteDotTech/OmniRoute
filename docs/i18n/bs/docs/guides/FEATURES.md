@@ -55,7 +55,7 @@ Upravljajte konekcijama AI provajdera: OAuth provajderi (Claude Code, Codex), AP
 
 OpenRouter konekcije mogu pohraniti `preset` po konekciji u Advanced Settings. Kada je postavljen, OmniRoute ga šalje kao OpenRouter polje na najvišem nivou zahtjeva, na primjer `"preset": "email-copywriter"`, osim ako klijentski zahtjev već nije dostavio vlastiti `preset`.
 
-![Providers Dashboard](../screenshots/01-providers.png)
+![Providers Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -71,7 +71,7 @@ Nedavna poboljšanja kombinacije:
 - **Kompozitni redoslijed** — `defaultTier -> fallbackTier` sada utiče na execution/fallback redosled izvođenja za kombo korake najvišeg nivoa
 - **Predlošci sistemskih upita** — combo `system_message` podržava `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` i `{{FINGERPRINT}}` čuvare mjesta na strani servera, proširene od stvarno rutiranog cilja neposredno prije slanja. Dozvoljena lista i nerekurzivna; nepoznati čuvari mjesta ostaju doslovni; prazne vrijednosti se proširuju na prazne; sistemski prompti klijenta se nikada ne prepisuju. `{{FINGERPRINT}}` se rješava samo za besplatne provajdere zasnovane na otisku prsta sa zakačenim ili automatski rotiranim otiskom prsta — se proširuje na prazan drugdje (npr. veze sa jednim otiskom prsta, ne-fp provajderi). Proširenje pokriva standardnu petlju otpreme, kružni rad i zakačene sesije kontekstne predmemorije; fuzija, haos, cevovod i strategije ugniježđenog izvršavanja još uvijek ne proširuju rezervirane mjesta.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -79,7 +79,7 @@ Nedavna poboljšanja kombinacije:
 
 Sveobuhvatna analitika korištenja sa potrošnjom tokena, procjenama troškova, heatmap-ama aktivnosti, nedjeljnim grafikonima distribucije i pregledima po provajderu.
 
-![Analytics Dashboard](../screenshots/03-analytics.png)
+![Analytics Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -87,7 +87,7 @@ Sveobuhvatna analitika korištenja sa potrošnjom tokena, procjenama troškova, 
 
 Monitoring u stvarnom vremenu: uptime, memorija, verzija, percentili latencije (p50/p95/p99), statistika cache-a, stanja provider circuit breaker-a, aktivne sesije pod nadzorom kvote i zdravlje ciljeva komba.
 
-![Health Dashboard](../screenshots/04-health.png)
+![Health Dashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -95,7 +95,7 @@ Monitoring u stvarnom vremenu: uptime, memorija, verzija, percentili latencije (
 
 Četiri načina za otklanjanje grešaka u API prevodima: **Playground** (konvertor formata), **Chat Tester** (zahtjevi uživo), **Test Bench** (serijski testovi) i **Live Monitor** (strim u stvarnom vremenu).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -123,7 +123,7 @@ Sveobuhvatan panel postavki sa **7 tabova**:
 - **Resilience** — Trajnost rate limita, podešavanje circuit breaker-a, automatsko onemogućavanje zabranjenih računa, monitoring isteka providera, **Context Relay** prag predaje i konfiguracija summary modela, per-provider 429 klasifikacija i `useUpstream429BreakerHints` prekidač, model cooldowns
 - **Advanced** — Overrides konfiguracije, audit trail konfiguracije, fallback degradation mode, background mode degradation za Responses API
 
-![Settings Dashboard](../screenshots/06-settings.png)
+![Settings Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -131,7 +131,7 @@ Sveobuhvatan panel postavki sa **7 tabova**:
 
 Konfiguracija jednim klikom za AI alate za kodiranje: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor i Factory Droid. Sadrži automatizovano primjenu/resetovanje konfiguracije, profile konekcija i mapiranje modela.
 
-![CLI Tools Dashboard](../screenshots/07-cli-tools.png)
+![CLI Tools Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -230,7 +230,7 @@ Generišite slike, video zapise i muziku iz kontrolne table. Podržava OpenAI, x
 
 Praćenje zahtjeva u stvarnom vremenu uz filtriranje po provajderu, modelu, nalogu i API ključu. Prikazuje statusne kodove, potrošnju tokena, latenciju i detalje odgovora.
 
-![Usage Logs](../screenshots/08-usage.png)
+![Usage Logs](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -238,7 +238,7 @@ Praćenje zahtjeva u stvarnom vremenu uz filtriranje po provajderu, modelu, nalo
 
 Vaš jedinstveni API endpoint sa pregledom mogućnosti: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations i registrovani API ključevi. Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel i podrška za cloud proxy su dostupni za udaljeni pristup.
 
-![Endpoint Dashboard](../screenshots/09-endpoint.png)
+![Endpoint Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

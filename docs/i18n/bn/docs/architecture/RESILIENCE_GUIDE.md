@@ -6,7 +6,7 @@
 
 OmniRoute এর তিনটি স্বতন্ত্র কিন্তু সম্পর্কিত স্থিতিস্থাপকতা প্রক্রিয়া রয়েছে। প্রতিটিরই আলাদা সুযোগ এবং উদ্দেশ্য রয়েছে। রাউটিং আচরণ ডিবাগ করার সময় তাদের আলাদা রাখুন।
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > সূত্র: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -740,7 +740,7 @@ match করে, তাই `{match: "insufficient_quota"}` ওই code বহন
 
 OmniRoute-এ তিনটি সম্পর্কিত কিন্তু স্বতন্ত্র অস্থায়ী-ব্যর্থতা মেকানিজম রয়েছে। রাউটিং আচরণ ডিবাগ করার সময়
 এদের স্কোপ আলাদা রাখুন। এক নজরে দেখার জন্য
-[3-স্তরের রেজিলিয়েন্স ডায়াগ্রাম](../diagrams/exported/resilience-3layers.svg)
+[3-স্তরের রেজিলিয়েন্স ডায়াগ্রাম](../../../../diagrams/exported/resilience-3layers.svg)
 (সোর্স: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 দেখুন।
 

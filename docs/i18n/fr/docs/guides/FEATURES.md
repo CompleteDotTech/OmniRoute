@@ -53,7 +53,7 @@ Gérez les connexions aux fournisseurs d’IA : fournisseurs OAuth (Claude Code,
 
 Les connexions OpenRouter peuvent stocker un `preset` par connexion dans les paramètres avancés. Lorsqu’il est défini, OmniRoute l’envoie en tant que champ de premier niveau de la requête OpenRouter, par exemple `"preset": "email-copywriter"`, sauf si la requête du client a déjà fourni son propre `preset`.
 
-![Tableau de bord des fournisseurs](../screenshots/01-providers.png)
+![Tableau de bord des fournisseurs](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Améliorations récentes des combos :
 - **Ordre de niveau composite** — `defaultTier -> fallbackTier` influence désormais l'ordre execution/fallback d'exécution pour les étapes de combo de niveau supérieur
 - **Modèles d'invite système** — combo `system_message` prend en charge les espaces réservés `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` et `{{FINGERPRINT}}` côté serveur, développés à partir de la cible réellement acheminée juste avant l'expédition. Autorisé et non récursif ; les espaces réservés inconnus restent littéraux ; les valeurs vides deviennent vides ; les invites du système client ne sont jamais réécrites. `{{FINGERPRINT}}` résout uniquement pour les fournisseurs gratuits basés sur les empreintes digitales avec une empreinte digitale épinglée ou à rotation automatique — il s'étend pour être vide ailleurs (par exemple, connexions à empreinte unique, fournisseurs non fp). L'extension couvre les sessions de boucle de répartition standard, de round-robin et de cache contextuel épinglé ; Les stratégies de fusion, de chaos, de pipeline et d'exécution imbriquée n'étendent pas encore les espaces réservés.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Améliorations récentes des combos :
 
 Analyses complètes de l’utilisation avec consommation de jetons, estimations des coûts, cartes thermiques d’activité, graphiques de répartition hebdomadaire et ventilations par fournisseur.
 
-![Tableau de bord des analyses](../screenshots/03-analytics.png)
+![Tableau de bord des analyses](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Analyses complètes de l’utilisation avec consommation de jetons, estimations 
 
 Surveillance en temps réel : durée de fonctionnement, mémoire, version, percentiles de latence (p50/p95/p99), statistiques du cache, états des disjoncteurs des fournisseurs, sessions actives avec surveillance des quotas et état de santé des cibles de combo.
 
-![Tableau de bord de l’état de santé](../screenshots/04-health.png)
+![Tableau de bord de l’état de santé](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Surveillance en temps réel : durée de fonctionnement, mémoire, version, perce
 
 Quatre modes pour déboguer les traductions de l’API : **Playground** (convertisseur de format), **Chat Tester** (requêtes en direct), **Test Bench** (tests par lots) et **Live Monitor** (flux en temps réel).
 
-![Espace de test du traducteur](../screenshots/05-translator.png)
+![Espace de test du traducteur](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Panneau de paramètres complet comportant **7 onglets** :
 - **Résilience** — Persistance des limites de débit, réglage du disjoncteur, désactivation automatique des comptes bannis, surveillance de l’expiration des fournisseurs, seuil de transfert de **Context Relay** et configuration du modèle de résumé, classification des erreurs 429 par fournisseur et option `useUpstream429BreakerHints`, délais de récupération des modèles
 - **Avancé** — Remplacements de configuration, journal d’audit de la configuration, mode de dégradation du mécanisme de repli, dégradation du mode d’arrière-plan pour Responses API
 
-![Tableau de bord des paramètres](../screenshots/06-settings.png)
+![Tableau de bord des paramètres](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Panneau de paramètres complet comportant **7 onglets** :
 
 Configuration en un clic pour les outils de programmation assistée par IA : Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor et Factory Droid. Comprend l’application et la réinitialisation automatisées de la configuration, les profils de connexion et le mappage des modèles.
 
-![Tableau de bord des outils CLI](../screenshots/07-cli-tools.png)
+![Tableau de bord des outils CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Générez des images, des vidéos et de la musique depuis le tableau de bord. Pr
 
 Journalisation des requêtes en temps réel avec filtrage par fournisseur, modèle, compte et clé API. Affiche les codes d’état, l’utilisation des jetons, la latence et les détails des réponses.
 
-![Journaux d’utilisation](../screenshots/08-usage.png)
+![Journaux d’utilisation](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Journalisation des requêtes en temps réel avec filtrage par fournisseur, modè
 
 Votre point de terminaison API unifié avec une vue détaillée des fonctionnalités : complétions de chat, Responses API, plongements, génération d’images, reclassement, transcription audio, synthèse vocale, modération et clés API enregistrées. La prise en charge de Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel et des proxys cloud est disponible pour l’accès à distance.
 
-![Tableau de bord du point de terminaison](../screenshots/09-endpoint.png)
+![Tableau de bord du point de terminaison](../../../../screenshots/09-endpoint.png)
 
 ---
 

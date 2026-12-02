@@ -15,7 +15,7 @@ Devin, Jules) ദീർഘകാലം പ്രവർത്തിക്കു�
 ഒരു പ്രവർത്തന യൂണിറ്റാണ്; ഇതിന് അതിന്റെ ആർട്ടിഫാക്റ്റായി ഒരു Pull Request സൃഷ്ടിക്കാനും,
 തുടർ സന്ദേശങ്ങളെയും (ചില ദാതാക്കളിൽ) പ്ലാൻ അംഗീകാര ഗേറ്റുകളെയും പിന്തുണയ്ക്കാനും കഴിയും.
 
-![Cloud Agent ടാസ്കിന്റെ ജീവിതചക്രം](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent ടാസ്കിന്റെ ജീവിതചക്രം](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ഉറവിടം: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

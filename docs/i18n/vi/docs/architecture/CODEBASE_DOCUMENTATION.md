@@ -331,7 +331,7 @@ Các tệp cấp cao nhất trong `src/lib/`:
 Cơ sở dữ liệu SQLite singleton (`getDbInstance()` trong `core.ts`, ghi nhật ký WAL).
 **Không bao giờ viết SQL thô trong các route hoặc handler** — hãy đi qua các module này.
 
-![Tổng quan schema cơ sở dữ liệu (các bảng cốt lõi được chọn)](../diagrams/exported/db-schema-overview.svg)
+![Tổng quan schema cơ sở dữ liệu (các bảng cốt lõi được chọn)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Nguồn: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -715,7 +715,7 @@ Các lệnh thường dùng:
 
 ## 9. Đường ống yêu cầu (Tóm tắt)
 
-![Đường ống yêu cầu (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Đường ống yêu cầu (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Nguồn: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

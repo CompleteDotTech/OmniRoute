@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 قاعدة بيانات Singleton SQLite (`getDbInstance()` في `core.ts`، WAL Journaling).** لا تكتب أبدًا SQL الخام في المسارات أو المعالجات** — يمر عبر هذه الوحدات.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > المصدر: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. طلب خط الأنابيب (ملخص)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > المصدر: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

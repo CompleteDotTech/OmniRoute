@@ -213,7 +213,7 @@ Xem [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) và [#7111](h
 
 Công cụ Tự động Kết hợp tự động chọn provider/model tốt nhất cho mỗi yêu cầu bằng cách sử dụng** Chức năng chấm điểm 16 yếu tố** (được định nghĩa trong `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Tổng trọng số mặc định là `1.0`; trọng số tùy chỉnh được chuẩn hóa lại bởi `normalizeScoringWeights()`. Hai trong số mười sáu — `cacheAffinity` và `resetWindowAffinity` — có trọng số mặc định là `0`; `reliability` mang `0` trong `DEFAULT_WEIGHTS` nhưng `0.03` trong các gói chung và `0.04` trong `reliability-first` và `quality` mang `0.02` trong các gói (`0.03` trong `quality-first`): chúng vẫn được tính toán cho mọi ứng cử viên và cổng `cacheAffinity` loại bỏ trùng lặp bộ đệm nhắc nhở bên ngoài điểm số, vì vậy các yếu tố mặc định bằng 0 đơn giản là không bỏ phiếu theo mặc định trong khi các gói thì có.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Nguồn: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (tái tạo qua `npm run docs:render-diagrams`). Tên tệp mang tính lịch sử; sơ đồ nguồn và kết xuất hiển thị tất cả 16 yếu tố được khai báo trong `DEFAULT_WEIGHTS`.
 

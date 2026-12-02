@@ -53,7 +53,7 @@ Süni intellekt provayderi bağlantılarını idarə edin: OAuth provayderləri 
 
 OpenRouter bağlantıları Qabaqcıl Parametrlərdə hər bağlantı üçün ayrıca `preset` saxlaya bilər. Təyin edildikdə, müştəri sorğusu öz `preset` dəyərini artıq təqdim etməyibsə, OmniRoute onu OpenRouter-in yuxarı səviyyəli sorğu sahəsi kimi göndərir, məsələn, `"preset": "email-copywriter"`.
 
-![Provayderlər İdarəetmə Paneli](../screenshots/01-providers.png)
+![Provayderlər İdarəetmə Paneli](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Son kombinasiya təkmilləşdirmələri:
 - **Kompozit səviyyəli sifariş** — `defaultTier -> fallbackTier` indi yüksək səviyyəli kombin addımlar üçün icra müddəti execution/fallback sırasına təsir edir
 - **Sistem xəbərdarlığı şablonları** — combo `system_message` göndərilməzdən dərhal əvvəl faktiki yönləndirilmiş hədəfdən genişləndirilmiş server tərəfi `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` və `{{FINGERPRINT}}` yer tutucularını dəstəkləyir. İcazə verilən və rekursiv olmayan; naməlum yer tutucular hərfi olaraq qalır; boş dəyərlər boşluğa qədər genişlənir; müştəri sisteminin göstərişləri heç vaxt yenidən yazılmır. `{{FINGERPRINT}}` yalnız bərkidilmiş və ya avtomatik fırlanan barmaq izi olan barmaq izinə əsaslanan pulsuz provayderlər üçün həll edilir — başqa yerdə boşalmağa genişlənir (məsələn, tək barmaq izi bağlantıları, fp olmayan provayderlər). Genişlənmə standart dispetçer dövrəsini, dəyirmi-robin və bərkidilmiş kontekst-keş seanslarını əhatə edir; birləşmə, xaos, boru kəməri və iç-içə icra strategiyaları yer tutucuları hələ genişləndirmir.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Son kombinasiya təkmilləşdirmələri:
 
 Token istehlakı, xərc təxminləri, fəaliyyət istilik xəritələri, həftəlik paylanma qrafikləri və hər provayder üzrə bölgü ilə əhatəli istifadə analitikası.
 
-![Analitika İdarəetmə Paneli](../screenshots/03-analytics.png)
+![Analitika İdarəetmə Paneli](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Token istehlakı, xərc təxminləri, fəaliyyət istilik xəritələri, həftə
 
 Real vaxt rejimində monitorinq: işləmə müddəti, yaddaş, versiya, gecikmə persentilləri (p50/p95/p99), keş statistikası, provayder dövrəqıranlarının vəziyyətləri, kvotası aktiv şəkildə izlənən sessiyalar və kombinasiya hədəflərinin vəziyyəti.
 
-![Sistem Vəziyyəti İdarəetmə Paneli](../screenshots/04-health.png)
+![Sistem Vəziyyəti İdarəetmə Paneli](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Real vaxt rejimində monitorinq: işləmə müddəti, yaddaş, versiya, gecikmə
 
 API tərcümələrini sazlamaq üçün dörd rejim: **Sınaq Mühiti** (format çeviricisi), **Söhbət Test Aləti** (canlı sorğular), **Test Stendi** (toplu testlər) və **Canlı Monitor** (real vaxt axını).
 
-![Tərcüməçi Sınaq Mühiti](../screenshots/05-translator.png)
+![Tərcüməçi Sınaq Mühiti](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Bütün idarəetmə paneli üçün fərdiləşdirilə bilən rəng mövzuları. 
 - **Dayanıqlılıq** — Sürət limitinin davamlı saxlanması, dövrə kəsicisinin tənzimlənməsi, qadağan edilmiş hesabların avtomatik deaktiv edilməsi, provayderlərin istifadə müddətinin izlənməsi, **Kontekst Ötürülməsi** üçün ötürmə həddi və xülasə modeli konfiqurasiyası, hər provayder üzrə 429 təsnifatı və `useUpstream429BreakerHints` keçidi, modellərin gözləmə müddətləri
 - **Qabaqcıl** — Konfiqurasiya əvəzləmələri, konfiqurasiya audit izi, ehtiyat variantın zəiflədilməsi rejimi, Responses API üçün fon rejiminin zəiflədilməsi
 
-![Parametrlər İdarəetmə Paneli](../screenshots/06-settings.png)
+![Parametrlər İdarəetmə Paneli](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Bütün idarəetmə paneli üçün fərdiləşdirilə bilən rəng mövzuları. 
 
 AI proqramlaşdırma alətləri üçün bir kliklə konfiqurasiya: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor və Factory Droid. Avtomatlaşdırılmış konfiqurasiyanın tətbiqi/sıfırlanması, bağlantı profilləri və model uyğunlaşdırması imkanlarını ehtiva edir.
 
-![CLI Alətləri İdarəetmə Paneli](../screenshots/07-cli-tools.png)
+![CLI Alətləri İdarəetmə Paneli](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Bütün quraşdırma üsulları üçün təmiz silmə skriptləri:
 
 Provayder, model, hesab və API açarına görə filtrləmə ilə real vaxt rejimində sorğu jurnalının aparılması. Status kodlarını, token istifadəsini, gecikməni və cavab təfərrüatlarını göstərir.
 
-![İstifadə Jurnalları](../screenshots/08-usage.png)
+![İstifadə Jurnalları](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Provayder, model, hesab və API açarına görə filtrləmə ilə real vaxt reji
 
 İmkanlar üzrə bölgü ilə vahid API son nöqtəniz: Söhbət Tamamlamaları, Responses API, Vektor Təqdimatları, Şəkil Yaradılması, Yenidən Sıralama, Audio Transkripsiyası, Mətndən Nitqə, Moderasiya və qeydiyyatdan keçirilmiş API açarları. Uzaqdan giriş üçün Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel və bulud proksi dəstəyi mövcuddur.
 
-![Son Nöqtə İdarəetmə Paneli](../screenshots/09-endpoint.png)
+![Son Nöqtə İdarəetmə Paneli](../../../../screenshots/09-endpoint.png)
 
 ---
 

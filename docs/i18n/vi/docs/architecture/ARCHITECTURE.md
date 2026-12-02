@@ -87,11 +87,11 @@ Các nguồn Mermaid chuẩn, được kiểm soát phiên bản cho nền tản
 [`docs/diagrams/`](../diagrams/README.md). Hai sơ đồ được trình bày lại bên dưới để định hướng;
 các sơ đồ còn lại được liên kết từ những hướng dẫn dành riêng cho từng miền.
 
-![Quy trình xử lý yêu cầu (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Quy trình xử lý yêu cầu (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Nguồn: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Mô hình khả năng phục hồi 3 lớp](../diagrams/exported/resilience-3layers.svg)
+![Mô hình khả năng phục hồi 3 lớp](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Nguồn: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — cũng được liên kết từ
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) và tài liệu tham chiếu về khả năng phục hồi `CLAUDE.md`.

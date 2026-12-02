@@ -213,7 +213,7 @@ Pirminė painiava, kurią paaiškina šis dokumentas, aprašyta [#7992](https://
 
 „Auto-Combo Engine“ dinamiškai parenka geriausią provider/model kiekvienai užklausai naudodamas a** 16 koeficientų balų funkcija** (apibrėžta `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Numatytų svorių suma yra `1.0`; pasirinktiniai svoriai renormalizuojami naudojant `normalizeScoringWeights()`. Dviejų iš šešiolikos — `cacheAffinity` ir `resetWindowAffinity` — numatytasis svoris yra `0`; `reliability` neša `0` `DEFAULT_WEIGHTS` bet `0.03` bendruosiuose paketuose ir `0.04` `reliability-first`, o `quality` neša `0.02` paketuose (`0.03` `quality-first`): jie vis tiek apskaičiuojami kiekvienam kandidatui, o `cacheAffinity` blokuoja numatytąjį paketo talpyklos deduplikaciją už balo ribų, o s-default faktoriai tiesiog nebalsuoja zer.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Šaltinis: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (atkurti per `npm run docs:render-diagrams`). Failo pavadinimas yra istorinis; šaltinis ir pateikta diagrama rodo visus 16 veiksnių, deklaruotų `DEFAULT_WEIGHTS`.
 

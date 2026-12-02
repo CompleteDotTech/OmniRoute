@@ -317,7 +317,7 @@ Huipputason tiedostot `src/lib/`:
 
 Yksittäinen SQLite tietokanta (`getDbInstance()` in `core.ts`, WAL päiväkirjaus).** Älä koskaan kirjoita raakaa SQL reiteihin tai käsittelijöihin** — käydä näiden moduulien läpi.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Lähde: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Järjestetty käyttötarkoituksen mukaan kuuteen alikansioon.
 
 ## 9. Request Pipeline (yhteenveto)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Lähde: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

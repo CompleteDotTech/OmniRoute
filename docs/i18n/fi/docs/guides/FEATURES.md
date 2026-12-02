@@ -53,7 +53,7 @@ Hallitse tekoälypalveluntarjoajien yhteyksiä: OAuth-palveluntarjoajia (Claude 
 
 OpenRouter-yhteyksiin voidaan tallentaa yhteyskohtainen `preset` lisäasetuksissa. Kun se on määritetty, OmniRoute lähettää sen OpenRouterin ylätason pyyntökenttänä, esimerkiksi `"preset": "email-copywriter"`, ellei asiakaspyyntö ole jo määrittänyt omaa `preset`-arvoaan.
 
-![Palveluntarjoajien hallintapaneeli](../screenshots/01-providers.png)
+![Palveluntarjoajien hallintapaneeli](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Viimeaikaiset yhdistelmäparannukset:
 - **Yhdistelmätasojen tilaus** — `defaultTier -> fallbackTier` vaikuttaa nyt ajonaikaiseen execution/fallback järjestykseen huipputason yhdistelmävaiheissa
 - **Järjestelmäkehotemallit** — combo `system_message` tukee palvelinpuolen `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` ja `{{FINGERPRINT}}` -paikkamerkkejä, jotka on laajennettu tosiasiallisesti reititetystä kohteesta juuri ennen lähettämistä. Sallittu ja ei-rekursiivinen; tuntemattomat paikkamerkit pysyvät kirjaimellisina; tyhjät arvot laajenevat tyhjiksi; asiakasjärjestelmän kehotteita ei koskaan kirjoiteta uudelleen. `{{FINGERPRINT}}` ratkaisee vain sormenjälkipohjaiset ilmaiset palveluntarjoajat, joilla on kiinnitetty tai automaattisesti kierretty sormenjälki. — se laajenee tyhjenemään muualla (esim. yhden sormenjäljen yhteydet, muut kuin fp-palveluntarjoajat). Laajennus kattaa vakiolähetyssilmukan, round-robin- ja kiinnitetyt kontekstivälimuistiistunnot; fuusio, kaaos, liukuhihna ja sisäkkäiset suoritusstrategiat eivät vielä laajenna paikkamerkkejä.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Viimeaikaiset yhdistelmäparannukset:
 
 Kattava käyttöanalytiikka, joka sisältää tokenien kulutuksen, kustannusarviot, aktiivisuuden lämpökartat, viikoittaiset jakaumakaaviot ja palveluntarjoajakohtaiset erittelyt.
 
-![Analytiikan hallintapaneeli](../screenshots/03-analytics.png)
+![Analytiikan hallintapaneeli](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Kattava käyttöanalytiikka, joka sisältää tokenien kulutuksen, kustannusarvi
 
 Reaaliaikainen valvonta: käyttöaika, muisti, versio, viiveen prosenttipisteet (p50/p95/p99), välimuistitilastot, palveluntarjoajien circuit breaker -tilat, aktiiviset kiintiövalvotut istunnot ja yhdistelmäkohteiden kunto.
 
-![Järjestelmän kunnon hallintapaneeli](../screenshots/04-health.png)
+![Järjestelmän kunnon hallintapaneeli](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Reaaliaikainen valvonta: käyttöaika, muisti, versio, viiveen prosenttipisteet 
 
 Neljä tilaa API-käännösten virheenkorjaukseen: **Playground** (muotomuunnin), **Chat Tester** (reaaliaikaiset pyynnöt), **Test Bench** (erätestit) ja **Live Monitor** (reaaliaikainen seuranta).
 
-![Kääntäjän testialusta](../screenshots/05-translator.png)
+![Kääntäjän testialusta](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Kattava asetuspaneeli, jossa on **7 välilehteä**:
 - **Vikasietoisuus** — Nopeusrajoitusten säilytys, katkaisijan hienosäätö, estettyjen tilien automaattinen poistaminen käytöstä, palveluntarjoajien vanhenemisen valvonta, **Context Relay** -luovutuskynnys ja yhteenvetomallin määritys, palveluntarjoajakohtainen 429-luokittelu ja `useUpstream429BreakerHints`-asetus, mallien jäähdytysajat
 - **Lisäasetukset** — Määritysten ohitukset, määritysten tarkastusloki, varajärjestelmän suorituskyvyn alentamistila, Responses API:n taustatilan suorituskyvyn alentaminen
 
-![Asetusten hallintapaneeli](../screenshots/06-settings.png)
+![Asetusten hallintapaneeli](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Kattava asetuspaneeli, jossa on **7 välilehteä**:
 
 Tekoälyavusteisten ohjelmointityökalujen määritys yhdellä napsautuksella: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor ja Factory Droid. Ominaisuuksiin kuuluvat määritysten automaattinen käyttöönotto ja palautus, yhteysprofiilit sekä mallikartoitus.
 
-![CLI-työkalujen hallintapaneeli](../screenshots/07-cli-tools.png)
+![CLI-työkalujen hallintapaneeli](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Luo kuvia, videoita ja musiikkia hallintapaneelista. Tukee OpenAI-, xAI-, Togeth
 
 Reaaliaikainen pyyntöloki, jota voi suodattaa palveluntarjoajan, mallin, tilin ja API-avaimen mukaan. Näyttää tilakoodit, tunnisteiden käytön, viiveen ja vastauksen tiedot.
 
-![Käyttölokit](../screenshots/08-usage.png)
+![Käyttölokit](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Reaaliaikainen pyyntöloki, jota voi suodattaa palveluntarjoajan, mallin, tilin 
 
 Yhtenäinen API-päätepisteesi ominaisuuksittain eriteltynä: keskustelutäydennykset, Responses API, upotukset, kuvien luonti, uudelleenjärjestely, äänen litterointi, tekstistä puheeksi -muunnos, moderointi ja rekisteröidyt API-avaimet. Etäkäyttöä varten saatavilla ovat Cloudflare Quick Tunnel-, Tailscale Funnel-, ngrok Tunnel- ja pilvivälityspalvelintuki.
 
-![Päätepisteen hallintapaneeli](../screenshots/09-endpoint.png)
+![Päätepisteen hallintapaneeli](../../../../screenshots/09-endpoint.png)
 
 ---
 

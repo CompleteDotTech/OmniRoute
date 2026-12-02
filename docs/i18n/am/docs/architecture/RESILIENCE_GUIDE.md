@@ -6,7 +6,7 @@
 
 OmniRoute ሦስት የተለያዩ ግን ተዛማጅ የመቋቋም ዘዴዎች አሉት። እያንዳንዳቸው የተለየ ወሰን እና ዓላማ አላቸው. የማዘዋወር ባህሪን በሚያስተካክሉበት ጊዜ ይለያዩዋቸው።
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ምንጭ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -640,7 +640,7 @@ connectionId)` ከ `exhaustedConnections` ፍለጋ በፊት) — ተራ የሞ
 
 OmniRoute ሦስት የተያያዙ ግን የተለያዩ ጊዜያዊ-ውድቀት ዘዴዎች አሉት። የማዞሪያ ባህሪ ሲያርሙ
 የእያንዳንዱን መድረክ (scope) በተነጻጸረ ይያዙ። የ
-[3-ንብርብር የችናነት ንድፍ](../diagrams/exported/resilience-3layers.svg)
+[3-ንብርብር የችናነት ንድፍ](../../../../diagrams/exported/resilience-3layers.svg)
 ይመልከቱ (ምንጭ፡ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 በአንድ እይታ ለማየት።
 

@@ -87,11 +87,11 @@ Is-sorsi Mermaid kanoniċi, ikkontrollati bil-verżjoni, għall-pjattaforma v3.8
 [`docs/diagrams/`](../diagrams/README.md). Wieħed minnhom jinġieb hawn taħt għal orjentazzjoni;
 l-oħrajn huma marbuta mill-gwidi speċifiċi tad-doma tagħhom.
 
-![Xbieki tal-ħtiġijiet (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Xbieki tal-ħtiġijiet (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sors: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Mudell tal-resiljenza f’3 saffi](../diagrams/exported/resilience-3layers.svg)
+![Mudell tal-resiljenza f’3 saffi](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sors: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ukoll marbut minn
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) u r-referenza tal-resiljenza tal-`CLAUDE.md`.

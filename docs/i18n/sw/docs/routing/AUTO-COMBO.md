@@ -211,7 +211,7 @@ Angalia [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) na [#7111
 
 Injini ya Mchanganyiko Kiotomatiki huchagua kwa nguvu provider/model bora kwa kila ombi kwa kutumia a** Kitendaji cha alama 16** (imefafanuliwa katika `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Vipimo chaguomsingi vinajumlisha `1.0`; uzani maalum hurekebishwa na `normalizeScoringWeights()`. Mbili kati ya — kumi na sita `cacheAffinity` na `resetWindowAffinity` — hubeba uzito chaguo-msingi wa `0`; `reliability` hubeba `0` katika `DEFAULT_WEIGHTS` lakini `0.03` katika vifurushi vya kawaida na `0.04` katika `reliability-first`, na `quality` hubeba `0.02` katika vifurushi (`0.03` katika `quality-first`): bado zinakokotolewa kwa kila mgombeaji, na milango ya `cacheAffinity` kupunguzwa kwa akiba ya haraka nje ya alama, kwa hivyo vipengee vya kupiga kura kwa chaguo-msingi hazifanyiki kwa urahisi.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Chanzo: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (tengeneza upya kupitia `npm run docs:render-diagrams`). Jina la faili ni la kihistoria; chanzo na mchoro uliotolewa unaonyesha mambo yote 16 yaliyotangazwa katika `DEFAULT_WEIGHTS`.
 

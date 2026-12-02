@@ -331,7 +331,7 @@ v1/
 ฐานข้อมูล SQLite แบบ singleton (`getDbInstance()` ใน `core.ts` พร้อมการบันทึกแบบ WAL)
 **ห้ามเขียน SQL ดิบใน routes หรือ handlers** — ให้เรียกใช้โมดูลเหล่านี้แทน
 
-![ภาพรวมสคีมาฐานข้อมูล (ตารางแกนหลักที่เลือก)](../diagrams/exported/db-schema-overview.svg)
+![ภาพรวมสคีมาฐานข้อมูล (ตารางแกนหลักที่เลือก)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > แหล่งที่มา: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -705,7 +705,7 @@ bin/
 
 ## 9. ไปป์ไลน์คำขอ (สรุป)
 
-![ไปป์ไลน์คำขอ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![ไปป์ไลน์คำขอ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > แหล่งที่มา: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

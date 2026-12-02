@@ -6,7 +6,7 @@
 
 OmniRoute üç fərqli, lakin əlaqəli möhkəmlik mexanizminə malikdir. Hər birinin fərqli əhatə dairəsi və məqsədi var. Marşrutlaşdırma davranışını sazlayarkən onları ayrı saxlayın.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Mənbə: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -762,7 +762,7 @@ qaydaya icazə verilir.
 
 OmniRoute-da əlaqəli, lakin fərqli üç müvəqqəti uğursuzluq mexanizmi var.
 Marşrutlaşdırma davranışını sazlayarkən onların əhatə dairələrini ayrı saxlayın.
-Bir baxışda xəritə üçün [3 qatlı dayanıqlılıq diaqramına](../diagrams/exported/resilience-3layers.svg)
+Bir baxışda xəritə üçün [3 qatlı dayanıqlılıq diaqramına](../../../../diagrams/exported/resilience-3layers.svg)
 (mənbə: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 baxın.
 

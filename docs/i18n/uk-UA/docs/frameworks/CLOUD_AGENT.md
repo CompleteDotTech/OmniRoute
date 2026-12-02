@@ -16,7 +16,7 @@ Devin, Jules) як довготривалі завдання. Кожен аге�
 одиниця роботи, виконання якої може тривати від кількох хвилин до кількох годин, може створювати Pull Request як
 артефакт і підтримує подальші повідомлення та (у деяких постачальників) етапи затвердження плану.
 
-![Життєвий цикл завдання Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Життєвий цикл завдання Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Джерело: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

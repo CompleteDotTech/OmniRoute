@@ -87,11 +87,11 @@ De canonieke, versiebeheerde Mermaid-bronbestanden voor het v3.8.0-platform bevi
 [`docs/diagrams/`](../diagrams/README.md). Ter oriëntatie worden hieronder twee diagrammen weergegeven;
 de overige zijn gekoppeld vanuit hun domeinspecifieke handleidingen.
 
-![Aanvraagpijplijn (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Aanvraagpijplijn (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Bron: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Drielaags weerbaarheidsmodel](../diagrams/exported/resilience-3layers.svg)
+![Drielaags weerbaarheidsmodel](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Bron: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ook gekoppeld vanuit
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) en de weerbaarheidsreferentie in `CLAUDE.md`.

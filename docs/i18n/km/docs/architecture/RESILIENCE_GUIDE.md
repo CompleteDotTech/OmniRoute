@@ -6,7 +6,7 @@
 
 OmniRoute មានយន្តការបីផ្សេងគ្នាប៉ុន្តែពាក់ព័ន្ធ។ នីមួយៗមានវិសាលភាព និងគោលបំណងខុសៗគ្នា។ ទុកពួកវាឱ្យនៅដាច់ពីគ្នានៅពេលបំបាត់កំហុសផ្លូវ។
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ប្រភព៖ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -685,7 +685,7 @@ reached") នឹងត្រូវបានចាត់ថ្នាក់ជា 
 
 OmniRoute មានយន្តការបរាជ័យបណ្តោះអាសន្នបី ដែលទាក់ទងគ្នាប៉ុន្តែខុសគ្នា។ រក្សា
 scope របស់ពួកវាឱ្យដាច់ពីគ្នា នៅពេល debug អាកប្បកិរិយា routing។ សូមមើល
-[គំនូសតាង resilience 3 ជាន់](../diagrams/exported/resilience-3layers.svg)
+[គំនូសតាង resilience 3 ជាន់](../../../../diagrams/exported/resilience-3layers.svg)
 (ប្រភព: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 សម្រាប់ផែនទីសង្ខេបមើលភ្លាមៗ។
 

@@ -317,7 +317,7 @@ Fajlovi najvišeg nivoa u `src/lib/`:
 
 Jedna SQLite baza podataka (`getDbInstance()` u `core.ts`, WAL dnevnik).** Nikada nemojte pisati sirovi SQL u rute ili rukovaoce** — proći kroz ove module.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Izvor: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Organizirano u 6 poddirektorija prema namjeni.
 
 ## 9. Cjevovod zahtjeva (sažetak)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Izvor: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

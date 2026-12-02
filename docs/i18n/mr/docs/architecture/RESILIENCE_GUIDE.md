@@ -6,7 +6,7 @@
 
 OmniRoute मध्ये तीन वेगळ्या परंतु संबंधित लवचिकता यंत्रणा आहेत. प्रत्येकाची व्याप्ती आणि उद्देश वेगळा असतो. राउटिंग वर्तन डीबग करताना त्यांना वेगळे ठेवा.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -748,7 +748,7 @@ AND केले जाते; एखादे field वगळले असल�
 
 OmniRoute मध्ये तीन परस्पर संबंधित पण वेगळ्या तात्पुरत्या-अपयश यंत्रणा आहेत. राउटिंग
 वर्तन डीबग करताना त्यांची व्याप्ती वेगळी ठेवा. एका दृष्टिक्षेपात नकाशा पाहण्यासाठी
-[3-स्तर रेझिलियन्स आकृती](../diagrams/exported/resilience-3layers.svg)
+[3-स्तर रेझिलियन्स आकृती](../../../../diagrams/exported/resilience-3layers.svg)
 (स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 पहा.
 

@@ -87,11 +87,11 @@ Le sorgenti Mermaid canoniche e versionate per la piattaforma v3.8.0 si trovano 
 [`docs/diagrams/`](../diagrams/README.md). Due sono riprodotte di seguito a scopo orientativo;
 le altre sono collegate dalle rispettive guide specifiche di dominio.
 
-![Pipeline delle richieste (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline delle richieste (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sorgente: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Modello di resilienza a 3 livelli](../diagrams/exported/resilience-3layers.svg)
+![Modello di resilienza a 3 livelli](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sorgente: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — collegato anche da
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) e dal riferimento alla resilienza in `CLAUDE.md`.

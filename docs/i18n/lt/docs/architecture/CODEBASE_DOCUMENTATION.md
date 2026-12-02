@@ -317,7 +317,7 @@ Aukščiausio lygio failai `src/lib/`:
 
 Singleton SQLite duomenų bazė (`getDbInstance()` in `core.ts`, WAL journaling).** Niekada nerašykite neapdorotų SQL maršrutuose ar tvarkytuvėse** — eiti per šiuos modulius.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Šaltinis: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Pagal paskirtį suskirstytas į 6 poaplankius.
 
 ## 9. Užklausos vamzdynas (santrauka)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Šaltinis: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
