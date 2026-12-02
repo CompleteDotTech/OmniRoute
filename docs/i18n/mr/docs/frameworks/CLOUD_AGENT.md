@@ -16,7 +16,7 @@ Cloud Agent कार्य हे नियमित चॅट पूर्ण�
 कार्य-एकक आहे, ज्याला काही मिनिटांपासून काही तासांपर्यंत वेळ लागू शकतो, जे त्याची
 कलाकृती म्हणून Pull Request तयार करू शकते आणि फॉलो-अप संदेशांना व (काही प्रदात्यांमध्ये) योजना-मंजुरी गेट्सना समर्थन देते.
 
-![Cloud Agent कार्याचे जीवनचक्र](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent कार्याचे जीवनचक्र](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > स्रोत: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

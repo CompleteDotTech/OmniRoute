@@ -6,7 +6,7 @@
 
 OmniRoute има три различита, али повезана механизма отпорности. Сваки има другачији обим и сврху. Држите их одвојено када отклањате грешке у понашању рутирања.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Извор: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -794,7 +794,7 @@ Poštena ograničenja:
 
 OmniRoute ima tri povezana, ali različita mehanizma za privremene otkaze. Držite njihove
 opsege odvojenima prilikom otklanjanja grešaka u ponašanju rutiranja. Pogledajte
-[dijagram otpornosti u 3 sloja](../diagrams/exported/resilience-3layers.svg)
+[dijagram otpornosti u 3 sloja](../../../../diagrams/exported/resilience-3layers.svg)
 (izvor: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 za mapu pogodnu za brzi pregled.
 

@@ -211,7 +211,7 @@ Duba [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) da [#7111](h
 
 Injin Haɗin Haɗin Kai tsaye yana zaɓar mafi kyawun provider/model don kowace buƙata ta amfani da a** Ayyukan maki 16-factor** (an bayyana a cikin `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Tsohuwar ma'aunin nauyi zuwa `1.0`; ana sabunta ma'aunin nauyi na al'ada ta hanyar `normalizeScoringWeights()`. Biyu daga cikin goma sha shida — `cacheAffinity` da `resetWindowAffinity` — suna ɗauke da madaidaicin nauyin `0`; `reliability` yana xauke da `0` a cikin `DEFAULT_WEIGHTS` amma `0.03` a cikin fakiti na gabaɗaya da `0.04` a cikin `reliability-first`, kuma `quality` yana ɗaukar `0.02` a cikin fakiti (`0.03` a cikin `quality-first`): har yanzu ana lissafta su ga kowane ɗan takara, kuma `cacheAffinity` gates ɗin gaggawar cache deduplication a waje da maki, don haka abubuwan sifili kawai ba sa zaɓe ta tsohuwa yayin fakitin.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Source: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (sake haifuwa ta hanyar `npm run docs:render-diagrams`). Sunan fayil na tarihi ne; tushen da zanen da aka yi ya nuna duk abubuwan 16 da aka bayyana a cikin `DEFAULT_WEIGHTS`.
 

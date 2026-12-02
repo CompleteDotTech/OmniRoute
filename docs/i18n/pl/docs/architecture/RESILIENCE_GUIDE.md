@@ -6,7 +6,7 @@
 
 OmniRoute ma trzy różne, ale powiązane mechanizmy odporności. Każde z nich ma inny zakres i cel. Trzymaj je oddzielnie podczas debugowania zachowania routingu.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > źródło: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -755,7 +755,7 @@ wyczerpany limit. Uczciwe ograniczenia:
 
 OmniRoute ma trzy powiązane, ale odrębne mechanizmy obsługi awarii tymczasowych. Podczas
 debugowania zachowania routingu utrzymuj ich zakresy rozdzielnie. Zobacz
-[diagram 3-warstwowej odporności](../diagrams/exported/resilience-3layers.svg)
+[diagram 3-warstwowej odporności](../../../../diagrams/exported/resilience-3layers.svg)
 (źródło: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)),
 aby uzyskać mapę do szybkiego przeglądu.
 

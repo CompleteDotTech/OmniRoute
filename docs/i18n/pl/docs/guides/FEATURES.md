@@ -53,7 +53,7 @@ Zarządzaj połączeniami z dostawcami AI: dostawcami OAuth (Claude Code, Codex)
 
 Połączenia OpenRouter mogą przechowywać ustawienie `preset` dla każdego połączenia w Ustawieniach zaawansowanych. Gdy jest ono ustawione, OmniRoute wysyła je jako pole najwyższego poziomu żądania OpenRouter, na przykład `"preset": "email-copywriter"`, chyba że żądanie klienta zawiera już własne ustawienie `preset`.
 
-![Panel dostawców](../screenshots/01-providers.png)
+![Panel dostawców](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Ostatnie ulepszenia kombinacji:
 - **Zamawianie warstw złożonych** — `defaultTier -> fallbackTier` wpływa teraz na kolejność execution/fallback w czasie wykonywania dla kroków combo najwyższego poziomu
 - **Szablony podpowiedzi systemowych** — combo `system_message` obsługuje po stronie serwera symbole zastępcze `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` i `{{FINGERPRINT}}`, rozwijane z faktycznie kierowanego celu tuż przed wysyłką. Lista dozwolonych i nierekursywna; nieznane symbole zastępcze pozostają dosłowne; puste wartości rozwijają się do pustych; monity systemowe klienta nigdy nie są przepisywane. `{{FINGERPRINT}}` rozwiązuje tylko dla bezpłatnych dostawców opartych na odciskach palców z przypiętym lub automatycznie obracanym odciskiem palca. — rozszerza się do pustego gdzie indziej (np. połączenia z jednym odciskiem palca, dostawcy nie-fp). Rozszerzenie obejmuje standardową pętlę wysyłania, działanie okrężne i przypięte sesje kontekstowej pamięci podręcznej; Strategie fuzji, chaosu, potoku i wykonywania zagnieżdżonego nie rozwijają jeszcze symboli zastępczych.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Ostatnie ulepszenia kombinacji:
 
 Kompleksowa analityka użycia obejmująca zużycie tokenów, szacunkowe koszty, mapy cieplne aktywności, wykresy rozkładu tygodniowego oraz zestawienia według dostawców.
 
-![Panel analityki](../screenshots/03-analytics.png)
+![Panel analityki](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Kompleksowa analityka użycia obejmująca zużycie tokenów, szacunkowe koszty, 
 
 Monitorowanie w czasie rzeczywistym: czas działania, pamięć, wersja, percentyle opóźnień (p50/p95/p99), statystyki pamięci podręcznej, stany wyłączników automatycznych dostawców, aktywne sesje z monitorowaniem limitów oraz kondycja celów kombinacji.
 
-![Panel kondycji](../screenshots/04-health.png)
+![Panel kondycji](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Monitorowanie w czasie rzeczywistym: czas działania, pamięć, wersja, percenty
 
 Cztery tryby debugowania tłumaczeń API: **Playground** (konwerter formatów), **Chat Tester** (żądania na żywo), **Test Bench** (testy wsadowe) oraz **Live Monitor** (strumień w czasie rzeczywistym).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Rozbudowany panel ustawień z **7 kartami**:
 - **Odporność** — Trwałe przechowywanie limitów żądań, dostrajanie mechanizmu circuit breaker, automatyczne wyłączanie zablokowanych kont, monitorowanie wygaśnięcia dostawców, próg przekazania **Context Relay** i konfiguracja modelu podsumowującego, klasyfikacja błędów 429 dla poszczególnych dostawców oraz przełącznik `useUpstream429BreakerHints`, okresy wyciszenia modeli
 - **Zaawansowane** — Nadpisywanie konfiguracji, dziennik audytu konfiguracji, tryb degradacji mechanizmu rezerwowego, degradacja trybu działania w tle dla Responses API
 
-![Panel ustawień](../screenshots/06-settings.png)
+![Panel ustawień](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Rozbudowany panel ustawień z **7 kartami**:
 
 Konfiguracja narzędzi AI do programowania jednym kliknięciem: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor i Factory Droid. Obejmuje automatyczne stosowanie/resetowanie konfiguracji, profile połączeń i mapowanie modeli.
 
-![Panel narzędzi CLI](../screenshots/07-cli-tools.png)
+![Panel narzędzi CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generuj obrazy, filmy i muzykę z poziomu panelu. Obsługuje OpenAI, xAI, Togeth
 
 Rejestrowanie żądań w czasie rzeczywistym z filtrowaniem według dostawcy, modelu, konta i klucza API. Wyświetla kody stanu, użycie tokenów, opóźnienia i szczegóły odpowiedzi.
 
-![Dzienniki użycia](../screenshots/08-usage.png)
+![Dzienniki użycia](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Rejestrowanie żądań w czasie rzeczywistym z filtrowaniem według dostawcy, mo
 
 Ujednolicony punkt końcowy API z podziałem na obsługiwane funkcje: uzupełnianie czatu, Responses API, osadzanie, generowanie obrazów, ponowne ustalanie rankingu, transkrypcja dźwięku, zamiana tekstu na mowę, moderowanie oraz zarejestrowane klucze API. Do zdalnego dostępu dostępna jest obsługa Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel i serwera proxy w chmurze.
 
-![Panel punktu końcowego](../screenshots/09-endpoint.png)
+![Panel punktu końcowego](../../../../screenshots/09-endpoint.png)
 
 ---
 

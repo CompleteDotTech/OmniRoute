@@ -6,7 +6,7 @@
 
 OmniRoute nwere usoro nkwụghachi azụ atọ dị iche iche. Nke ọ bụla nwere oke na ebumnuche dị iche. Debe ha iche mgbe ị na-emezigharị omume ntụgharị.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Isi mmalite: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -866,7 +866,7 @@ IP` a nyochabeghị mbụ) ma ọ bụ enweghị ahịrị → a ka na-eme ka nj
 
 OmniRoute nwere usoro atọ metụtara ibe ha ma dị iche maka ọdịda nwa oge. Kwe ka
 oke ha dị iche mgbe ị na-achọpụta mmejọ omume routing. Lee
-[diagram resilience 3-ọkwa](../diagrams/exported/resilience-3layers.svg)
+[diagram resilience 3-ọkwa](../../../../diagrams/exported/resilience-3layers.svg)
 (isi: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 maka maapụ nke a hụrụ n'anya ngwa ngwa.
 

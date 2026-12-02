@@ -6,7 +6,7 @@
 
 OmniRoute har tre distinkte, men relaterte motstandsmekanismer. Hver har et annet omfang og formål. Hold dem atskilt når du feilsøker rutingatferd.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Kilde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -856,7 +856,7 @@ begrensninger:
 
 OmniRoute har tre beslektede, men distinkte mekanismer for midlertidige feil. Hold
 omfanget deres adskilt ved feilsøking av rutingsatferd. Se
-[diagram over 3-lags feiltoleranse](../diagrams/exported/resilience-3layers.svg)
+[diagram over 3-lags feiltoleranse](../../../../diagrams/exported/resilience-3layers.svg)
 (kilde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 for et oversiktskart.
 

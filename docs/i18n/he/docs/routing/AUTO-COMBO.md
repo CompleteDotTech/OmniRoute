@@ -208,7 +208,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 מנוע האוטו-קומבו בוחר באופן דינמי את ה- provider/model הטוב ביותר עבור כל בקשה באמצעות a** פונקציית ניקוד של 16 גורמים** (מוגדר ב- `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). משקלי ברירת המחדל סכום ל- `1.0`; משקלים מותאמים אישית עוברים נורמליזציה מחדש על ידי `normalizeScoringWeights()`. שניים מתוך שישה עשר — `cacheAffinity` ו- `resetWindowAffinity` — נושאים משקל ברירת מחדל של `0`; `reliability` נושא `0` ב- `DEFAULT_WEIGHTS` אבל `0.03` בחבילות גנריות ו- `0.04` ב- `reliability-first`, ו- `quality` נושא `0.02` בחבילות (`0.03` in `quality-first`): הם עדיין מחושבים עבור כל מועמד, ו- `cacheAffinity` שערי ביטול הכפילות של המטמון מחוץ לניקוד, כך שגורמי ברירת המחדל של האפס, בעוד החבילה פשוט לא עושה את ההצבעה.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > מקור: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (התחדש באמצעות `npm run docs:render-diagrams`). שם הקובץ הוא היסטורי; המקור והתרשים המעובד מראים את כל 16 הגורמים המוצהרים ב- `DEFAULT_WEIGHTS`.
 

@@ -6,7 +6,7 @@
 
 OmniRoute mempunyai tiga mekanisme ketahanan yang berbeza tetapi berkaitan. Masing-masing mempunyai skop dan tujuan yang berbeza. Pastikan mereka berasingan apabila menyahpepijat gelagat penghalaan.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sumber: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -767,7 +767,7 @@ IP` tidak pernah diproba) atau tiada baris → sambungan yang gagal masih diseju
 
 OmniRoute mempunyai tiga mekanisme kegagalan sementara yang berkaitan tetapi berbeza. Kekalkan
 skopnya berasingan semasa menyahpepijat tingkah laku penghalaan. Lihat
-[gambar rajah daya tahan 3 lapisan](../diagrams/exported/resilience-3layers.svg)
+[gambar rajah daya tahan 3 lapisan](../../../../diagrams/exported/resilience-3layers.svg)
 (sumber: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 untuk peta sepintas lalu.
 

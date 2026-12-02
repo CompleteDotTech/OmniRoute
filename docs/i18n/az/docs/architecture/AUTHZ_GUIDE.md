@@ -9,7 +9,7 @@
 
 OmniRoute hər bir API sorğusunu yoxlayan, marşrutdan xəbərdar avtorizasiya konveyerinə malikdir. Təsnifat **deterministikdir** və **uğursuzluq zamanı girişi rədd edir** — təsnif edilə bilməyən hər bir sorğu `MANAGEMENT` kateqoriyasına düşür və sessiya və ya idarəetmə səviyyəli token tələb edir. Bu səhifə marşrutları idarə edən və ya yeni son nöqtələr layihələndirən mühəndislər üçün modeli izah edir.
 
-![AuthZ konveyeri (3 marşrut sinfi + siyasətin qiymətləndirilməsi)](../diagrams/exported/authz-pipeline.svg)
+![AuthZ konveyeri (3 marşrut sinfi + siyasətin qiymətləndirilməsi)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Mənbə: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

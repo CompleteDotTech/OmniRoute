@@ -6,7 +6,7 @@
 
 Az OmniRoute három különálló, de egymással összefüggő reziliencia-mechanizmussal rendelkezik. Mindegyiknek eltérő hatóköre és célja van. Az útválasztási viselkedés hibakeresésekor tartsa őket külön.
 
-![3 rétegű reziliencia-modell](../diagrams/exported/resilience-3layers.svg)
+![3 rétegű reziliencia-modell](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Forrás: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -764,7 +764,7 @@ Valós korlátok:
 
 > Szó szerint áthelyezve az `AGENTS.md` fájlból → "Resilience Runtime State" (PR #12743), hogy az ügynök-útmutató a 40k kontextuskeret alatt maradjon. Ez a fenti szakaszok sűrített, ügynököknek szóló nézete; a számozott szakaszok maradnak a teljes referencia.
 
-Az OmniRoute három rokon, de eltérő ideigleneshiba-kezelési mechanizmussal rendelkezik. Az útválasztási viselkedés hibakeresésekor tartsa külön a hatókörüket. Tekintse meg a [3 rétegű hibatűrési diagramot](../diagrams/exported/resilience-3layers.svg)
+Az OmniRoute három rokon, de eltérő ideigleneshiba-kezelési mechanizmussal rendelkezik. Az útválasztási viselkedés hibakeresésekor tartsa külön a hatókörüket. Tekintse meg a [3 rétegű hibatűrési diagramot](../../../../diagrams/exported/resilience-3layers.svg)
 (forrás: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 az egy pillantással áttekinthető térképért.
 

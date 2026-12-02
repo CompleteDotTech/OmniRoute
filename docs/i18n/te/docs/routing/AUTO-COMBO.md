@@ -192,7 +192,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine ప్రతి అభ్యర్థనకు ఉత్తమ provider/modelను **16-కారకాల స్కోరింగ్ ఫంక్షన్**ను ఉపయోగించి డైనమిక్గా ఎంచుకుంటుంది (`open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`లో నిర్వచించబడింది). డిఫాల్ట్ weights మొత్తం `1.0`కి సమానం; అనుకూల weightsను `normalizeScoringWeights()` ద్వారా మళ్లీ సాధారణీకరిస్తారు. పదహారు కారకాలలో రెండు — `cacheAffinity` మరియు `resetWindowAffinity` — డిఫాల్ట్ weight `0`ను కలిగి ఉంటాయి; `reliability`కి `DEFAULT_WEIGHTS`లో `0`, generic packsలో `0.03`, `reliability-first`లో `0.04` ఉంటాయి; అలాగే packsలో `quality`కి `0.02` (`quality-first`లో `0.03`) ఉంటుంది: ప్రతి candidate కోసం ఇవన్నీ లెక్కించబడుతూనే ఉంటాయి, మరియు `cacheAffinity` స్కోర్కు వెలుపల prompt-cache deduplicationను నియంత్రిస్తుంది. అందువల్ల సున్నా-డిఫాల్ట్ కారకాలు డిఫాల్ట్గా ఓటు వేయవు, అయితే packs వాటిని ఉపయోగిస్తాయి.
 
-![Auto-Combo 16-కారకాల స్కోరింగ్](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-కారకాల స్కోరింగ్](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > మూలం: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (`npm run docs:render-diagrams` ద్వారా మళ్లీ రూపొందించండి). ఫైల్ పేరు చారిత్రక కారణాల వల్ల అలాగే ఉంది; source మరియు rendered diagram రెండూ `DEFAULT_WEIGHTS`లో ప్రకటించిన మొత్తం 16 కారకాలను చూపిస్తాయి.
 

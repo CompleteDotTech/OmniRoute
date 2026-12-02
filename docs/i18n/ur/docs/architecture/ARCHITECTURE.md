@@ -87,11 +87,11 @@ v3.8.0 پلیٹ فارم کے لیے مستند، ورژن کنٹرول شدہ M
 [`docs/diagrams/`](../diagrams/README.md) میں موجود ہیں۔ رہنمائی کے لیے ان میں سے دو ذیل میں دوبارہ پیش کیے گئے ہیں؛
 باقی خاکوں کے روابط ان کی ڈومین سے مخصوص رہنما دستاویزات میں موجود ہیں۔
 
-![درخواست کی پائپ لائن (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![درخواست کی پائپ لائن (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ماخذ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-سطحی لچک پذیری کا ماڈل](../diagrams/exported/resilience-3layers.svg)
+![3-سطحی لچک پذیری کا ماڈل](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ماخذ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — اس کا ربط
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) اور `CLAUDE.md` کے لچک پذیری کے حوالے میں بھی موجود ہے۔

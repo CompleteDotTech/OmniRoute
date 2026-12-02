@@ -15,7 +15,7 @@ Cloud Agent ٹاسک کوئی معمول کا چیٹ کمپلیشن **نہیں**
 اکائی ہے جس میں چند منٹ سے کئی گھنٹے لگ سکتے ہیں، جو اپنے
 آرٹیفیکٹ کے طور پر Pull Request تیار کر سکتی ہے، اور فالو اَپ پیغامات نیز (بعض فراہم کنندگان میں) پلان کی منظوری کے مراحل کی معاونت کرتی ہے۔
 
-![Cloud Agent ٹاسک کا لائف سائیکل](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent ٹاسک کا لائف سائیکل](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ماخذ: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

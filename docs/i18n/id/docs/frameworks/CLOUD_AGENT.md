@@ -17,7 +17,7 @@ unit kerja persisten dengan beberapa langkah yang dapat memerlukan waktu beberap
 dapat menghasilkan Pull Request sebagai artefaknya, serta mendukung pesan tindak lanjut dan
 (pada beberapa penyedia) gerbang persetujuan rencana.
 
-![Siklus hidup tugas Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Siklus hidup tugas Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Sumber: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

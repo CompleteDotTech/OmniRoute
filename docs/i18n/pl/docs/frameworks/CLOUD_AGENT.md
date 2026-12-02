@@ -23,7 +23,7 @@ Task Cloud Agenta to **nie** zwykłe chat completion. To trwały, wieloetapowy
 element pracy, który może trwać od minut do godzin, może wygenerować Pull Request jako
 artefakt i obsługuje wiadomości follow-up oraz (u części providerów) bramki zatwierdzania planu.
 
-![Cloud Agent task lifecycle](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent task lifecycle](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Source: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

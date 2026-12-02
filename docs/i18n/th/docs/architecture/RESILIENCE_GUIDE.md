@@ -6,7 +6,7 @@
 
 OmniRoute มีกลไกความยืดหยุ่นที่แตกต่างกันสามประการแต่เกี่ยวข้องกัน แต่ละคนมีขอบเขตและวัตถุประสงค์ที่แตกต่างกัน แยกพวกมันออกจากกันเมื่อทำการดีบักพฤติกรรมการกำหนดเส้นทาง
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ที่มา: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -773,7 +773,7 @@ allowlist การจำกัดอัตราตาม IP ให้สัญ
 
 OmniRoute มีกลไจความล้มเหลวชั่วคราวสามแบบที่เกี่ยวข้องแต่แตกต่างกัน โปรดแยก
 ขอบเขตของแต่ละกลไจออกจากกันเมื่อดีบักพฤติกรรมการกำหนดเส้นทาง ดู
-[ไดอะแกรม resilience 3 ชั้น](../diagrams/exported/resilience-3layers.svg)
+[ไดอะแกรม resilience 3 ชั้น](../../../../diagrams/exported/resilience-3layers.svg)
 (ต้นฉบับ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 สำหรับแผนที่ภาพรวม
 

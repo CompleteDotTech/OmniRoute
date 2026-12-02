@@ -6,7 +6,7 @@
 
 OmniRouteは、3 つの異なる、しかし関連した復元メカニズムがあります。それぞれに異なる範囲と目的があります。ルーティング動作をデバッグするときは、それらを分離してください。
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > 出典: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -593,7 +593,7 @@ connectionId)`） — 通常のモデルリスト型コンボでは、兄弟タ�
 
 OmniRoute には、関連しつつも明確に異なる 3 つの一時的障害メカニズムがあります。ルーティング動作を
 デバッグする際は、それらのスコープを区別してください。一目でわかるマップについては
-[3 層レジリエンス図](../diagrams/exported/resilience-3layers.svg)
+[3 層レジリエンス図](../../../../diagrams/exported/resilience-3layers.svg)
 (ソース: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 を参照してください。
 

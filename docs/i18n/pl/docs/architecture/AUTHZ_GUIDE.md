@@ -9,7 +9,7 @@
 
 OmniRoute posiada potok autoryzacji świadomy tras, który kontroluje każde żądanie API. Klasyfikacja jest **deterministyczna** i **zamknięta w przypadku awarii** — wszystko, co nie może zostać sklasyfikowane, trafia jako `MANAGEMENT` i wymaga sesji lub tokenu o uprawnieniach zarządzania. Ta strona wyjaśnia model dla inżynierów utrzymujących trasy lub projektujących nowe punkty końcowe.
 
-![Potok AuthZ (3 klasy tras + ocena polityki)](../diagrams/exported/authz-pipeline.svg)
+![Potok AuthZ (3 klasy tras + ocena polityki)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Źródło: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

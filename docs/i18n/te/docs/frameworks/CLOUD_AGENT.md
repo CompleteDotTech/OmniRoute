@@ -15,7 +15,7 @@ Cloud Agent టాస్క్ సాధారణ చాట్ కంప్ల�
 Pull Requestను తన ఆర్టిఫాక్ట్గా రూపొందించగల, తదుపరి సందేశాలకు మరియు (కొన్ని ప్రొవైడర్లలో)
 ప్లాన్ ఆమోద దశలకు మద్దతిచ్చే, నిలకడైన బహుళ-దశల పని యూనిట్.
 
-![Cloud Agent టాస్క్ జీవితచక్రం](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent టాస్క్ జీవితచక్రం](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > మూలం: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

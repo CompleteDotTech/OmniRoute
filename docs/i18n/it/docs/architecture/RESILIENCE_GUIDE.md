@@ -6,7 +6,7 @@
 
 OmniRoute ha tre meccanismi di resilienza distinti ma correlati. Ognuno ha una portata e uno scopo diversi. Mantienili separati durante il debug del comportamento del routing.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -878,7 +878,7 @@ costituisce lo stesso segnale di una quota esaurita. Limiti effettivi:
 OmniRoute ha tre meccanismi di gestione dei fallimenti temporanei correlati ma
 distinti. Mantieni separati i loro ambiti durante il debug del comportamento di
 routing. Consulta il
-[diagramma della resilienza a 3 livelli](../diagrams/exported/resilience-3layers.svg)
+[diagramma della resilienza a 3 livelli](../../../../diagrams/exported/resilience-3layers.svg)
 (sorgente: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 per una mappa a colpo d'occhio.
 

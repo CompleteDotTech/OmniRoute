@@ -6,7 +6,7 @@
 
 OmniRoute a trois mécanismes de résilience distincts mais liés. Chacun a une portée et un objectif différents. Gardez-les séparés lors du débogage du comportement de routage.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Source : [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -751,7 +751,7 @@ débit compartimentée par IP constitue le même signal qu'un quota épuisé. Li
 
 OmniRoute dispose de trois mécanismes de défaillance temporaire liés mais distincts. Gardez leur
 portée séparée lors du débogage du comportement de routage. Voir le
-[diagramme de résilience à 3 couches](../diagrams/exported/resilience-3layers.svg)
+[diagramme de résilience à 3 couches](../../../../diagrams/exported/resilience-3layers.svg)
 (source : [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 pour une vue d'ensemble.
 

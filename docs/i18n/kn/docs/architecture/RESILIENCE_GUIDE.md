@@ -6,7 +6,7 @@
 
 OmniRoute ಮೂರು ವಿಭಿನ್ನ ಆದರೆ ಸಂಬಂಧಿತ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ ಕಾರ್ಯವಿಧಾನಗಳನ್ನು ಹೊಂದಿದೆ. ಪ್ರತಿಯೊಂದಕ್ಕೂ ವಿಭಿನ್ನ ವ್ಯಾಪ್ತಿ ಮತ್ತು ಉದ್ದೇಶವಿದೆ. ರೂಟಿಂಗ್ ನಡವಳಿಕೆಯನ್ನು ಡೀಬಗ್ ಮಾಡುವಾಗ ಅವುಗಳನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಇರಿಸಿ.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ಮೂಲ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -680,7 +680,7 @@ match ಮಾಡುತ್ತದೆ, ಆದ್ದರಿಂದ `{match: "insufficie
 OmniRoute ಮೂರು ಪರಸ್ಪರ ಸಂಬಂಧಿತ ಆದರೆ ಭಿನ್ನವಾದ ತಾತ್ಕಾಲಿಕ-ವಿಫಲತೆ ಕ್ರಮಗಳನ್ನು ಹೊಂದಿದೆ. ರೌಟಿಂಗ್
 ನಡವಳಿಕೆಯನ್ನು ಡೀಬಗ್ ಮಾಡುವಾಗ ಅವುಗಳ ವ್ಯಾಪ್ತಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿಡಿ. ಒಟ್ಟುನೋಟದ
 ನಕ್ಷೆಗಾಗಿ
-[3-ಪದರ ಸ್ಥೈರ್ಯ ರೇಖಾಚಿತ್ರ](../diagrams/exported/resilience-3layers.svg)
+[3-ಪದರ ಸ್ಥೈರ್ಯ ರೇಖಾಚಿತ್ರ](../../../../diagrams/exported/resilience-3layers.svg)
 (ಮೂಲ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 ನೋಡಿ.
 

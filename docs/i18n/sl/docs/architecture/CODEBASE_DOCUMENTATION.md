@@ -317,7 +317,7 @@ Datoteke najvišje ravni v `src/lib/`:
 
 Zbirka podatkov Singleton SQLite (`getDbInstance()` in `core.ts`, vodenje dnevnika WAL ).** Nikoli ne pišite neobdelanega SQL v poti ali obdelovalnike** — skozi te module.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Vir: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Organizirano v 6 podmap glede na namen.
 
 ## 9. Cevovod zahtev (povzetek)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Vir: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -87,11 +87,11 @@ v3.8.0-alustan kanoniset, versionhallinnassa olevat Mermaid-lähteet sijaitsevat
 [`docs/diagrams/`](../diagrams/README.md). Niistä kaksi on esitetty alla yleiskuvan saamiseksi;
 muihin on linkit niiden aihekohtaisissa oppaissa.
 
-![Pyyntöputki (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pyyntöputki (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Lähde: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Kolmikerroksinen vikasietoisuusmalli](../diagrams/exported/resilience-3layers.svg)
+![Kolmikerroksinen vikasietoisuusmalli](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Lähde: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — linkitetty myös
 > oppaasta [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ja `CLAUDE.md`-tiedoston vikasietoisuutta käsittelevästä viitteestä.

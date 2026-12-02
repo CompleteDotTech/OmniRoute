@@ -208,7 +208,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 አውቶ-ኮምቦ ሞተር በተለዋዋጭ መንገድ ለእያንዳንዱ ጥያቄ ምርጡን provider/model ይመርጣል ሀ** 16-ደረጃ የውጤት ተግባር** (በ `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` የተገለጸ)። ነባሪ ክብደቶች ድምር ወደ `1.0`; ብጁ ክብደቶች በ `normalizeScoringWeights()` ተስተካክለዋል። ከአስራ ስድስቱ — `cacheAffinity` እና `resetWindowAffinity` — ሁለቱ ነባሪ `0` ክብደት ይይዛሉ። `reliability` `0` በ `DEFAULT_WEIGHTS` ነገር ግን `0.03` በጥቅል ጥቅሎች እና `0.04` በ `reliability-first`፣ እና `quality` `0.02` ይይዛል (`0.03` in `quality-first`)፡ አሁንም ለእያንዳንዱ እጩ ይሰላሉ፣ እና `cacheAffinity` ጌትስ የፈጣን መሸጎጫ ቅነሳ ከነጥቡ ውጭ ነው፣ ስለዚህ የዜሮ ነባሪ ምክንያቶች ጥቅሎች በሚሰሩበት ጊዜ በነባሪነት ድምጽ አይሰጡም።
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ምንጭ [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (በ `npm run docs:render-diagrams` በኩል እንደገና ማመንጨት)። የፋይል ስም ታሪካዊ ነው; ምንጩ እና የተሰራው ሥዕላዊ መግለጫ በ `DEFAULT_WEIGHTS` ውስጥ የተገለጹትን ሁሉንም 16 ምክንያቶች ያሳያል።
 

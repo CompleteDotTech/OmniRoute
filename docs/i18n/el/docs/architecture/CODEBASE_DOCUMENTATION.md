@@ -331,7 +331,7 @@ v1/
 Singleton βάση δεδομένων SQLite (`getDbInstance()` στο `core.ts`, καταγραφή WAL).
 **Μην γράφετε ποτέ ακατέργαστο SQL σε routes ή handlers** — χρησιμοποιήστε αυτά τα modules.
 
-![Επισκόπηση σχήματος βάσης δεδομένων (επιλεγμένοι βασικοί πίνακες)](../diagrams/exported/db-schema-overview.svg)
+![Επισκόπηση σχήματος βάσης δεδομένων (επιλεγμένοι βασικοί πίνακες)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Πηγή: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -713,7 +713,7 @@ bin/
 
 ## 9. Αγωγός αιτήματος (Σύνοψη)
 
-![Αγωγός αιτήματος (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Αγωγός αιτήματος (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Πηγή: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

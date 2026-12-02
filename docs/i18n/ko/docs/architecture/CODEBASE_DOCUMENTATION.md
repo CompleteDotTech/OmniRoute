@@ -330,7 +330,7 @@ v1/
 싱글턴 SQLite 데이터베이스(`core.ts`의 `getDbInstance()` 및 WAL 저널링).
 **라우트나 핸들러에 원시 SQL을 직접 작성하지 마세요** — 이 모듈들을 통해 처리해야 합니다.
 
-![데이터베이스 스키마 개요(선택된 핵심 테이블)](../diagrams/exported/db-schema-overview.svg)
+![데이터베이스 스키마 개요(선택된 핵심 테이블)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > 출처: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -709,7 +709,7 @@ bin/
 
 ## 9. 요청 파이프라인 (요약)
 
-![요청 파이프라인 (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![요청 파이프라인 (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > 출처: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

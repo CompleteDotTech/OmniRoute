@@ -16,7 +16,7 @@ Ang isang Cloud Agent task ay **hindi** karaniwang chat completion. Isa itong ma
 yunit ng trabaho na maaaring tumagal mula ilang minuto hanggang ilang oras, maaaring gumawa ng Pull Request bilang
 artifact nito, at sumusuporta sa mga follow-up na mensahe at (sa ilang provider) mga hakbang na nangangailangan ng pag-apruba sa plano.
 
-![Siklo ng Cloud Agent task](../diagrams/exported/cloud-agent-flow.svg)
+![Siklo ng Cloud Agent task](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Pinagmulan: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

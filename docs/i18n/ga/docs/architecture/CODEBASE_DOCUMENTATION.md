@@ -331,7 +331,7 @@ Comhaid barrleibhéil in `src/lib/`:
 Bunachar sonraí SQLite aonair (`getDbInstance()` in `core.ts`, le dialannú WAL).
 **Ná scríobh SQL amh i mbealaí nó i láimhseálaithe** — téigh trí na modúil seo.
 
-![Forbhreathnú ar scéimre an bhunachair sonraí (croítháblaí roghnaithe)](../diagrams/exported/db-schema-overview.svg)
+![Forbhreathnú ar scéimre an bhunachair sonraí (croítháblaí roghnaithe)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Foinse: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -713,7 +713,7 @@ Eagraithe i 6 fhofhillteán de réir cuspóra.
 
 ## 9. Píblíne Iarratais (Achoimre)
 
-![Píblíne iarratais (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Píblíne iarratais (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Foinse: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -87,11 +87,11 @@ OmniRoute — это локальный шлюз маршрутизации AI �
 [`docs/diagrams/`](../diagrams/README.md). Две из них приведены ниже для ознакомления;
 ссылки на остальные доступны в руководствах по соответствующим областям.
 
-![Конвейер запросов (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Конвейер запросов (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Источник: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Трёхуровневая модель отказоустойчивости](../diagrams/exported/resilience-3layers.svg)
+![Трёхуровневая модель отказоустойчивости](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Источник: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ссылка также приведена в
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) и справочном разделе `CLAUDE.md` по отказоустойчивости.

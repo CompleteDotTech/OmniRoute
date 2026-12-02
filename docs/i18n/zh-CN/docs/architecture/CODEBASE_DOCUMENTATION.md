@@ -327,7 +327,7 @@ v1/
 单例 SQLite 数据库（`core.ts` 中的 `getDbInstance()`，使用 WAL 日志记录）。
 **切勿在路由或处理程序中直接编写原始 SQL** — 应通过这些模块操作。
 
-![数据库架构概览（选定的核心表）](../diagrams/exported/db-schema-overview.svg)
+![数据库架构概览（选定的核心表）](../../../../diagrams/exported/db-schema-overview.svg)
 
 > 来源：[diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -681,7 +681,7 @@ bin/
 
 ## 9. 请求管道（摘要）
 
-![请求管道（/v1/chat/completions）](../diagrams/exported/request-pipeline.svg)
+![请求管道（/v1/chat/completions）](../../../../diagrams/exported/request-pipeline.svg)
 
 > 来源：[diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -16,7 +16,7 @@ Una tarea de Cloud Agent **no** es una finalización de chat convencional. Es un
 duradera y de varios pasos que puede tardar de minutos a horas, puede generar una Pull Request como
 artefacto y admite mensajes de seguimiento y (en algunos proveedores) controles de aprobación del plan.
 
-![Ciclo de vida de una tarea de Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Ciclo de vida de una tarea de Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Fuente: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

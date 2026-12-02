@@ -211,7 +211,7 @@ Za prvotno zmedo, ki jo ta dokumentacija pojasnjuje, glejte [#7992](https://gith
 
 Auto-Combo Engine dinamično izbere najboljši provider/model za vsako zahtevo z uporabo a** 16-faktorska funkcija točkovanja** (definirano v `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Privzeta vsota uteži je `1.0`; uteži po meri ponovno normalizira `normalizeScoringWeights()`. Dva od šestnajstih — `cacheAffinity` in `resetWindowAffinity` — imata privzeto utež `0`; `reliability` prenaša `0` v `DEFAULT_WEIGHTS`, vendar `0.03` v generičnih paketih in `0.04` v `reliability-first`, `quality` pa prenaša `0.02` v paketih (`0.03` in `quality-first`): še vedno se izračunajo za vsakega kandidata in `cacheAffinity` prepreči deduplikacijo predpomnilnika pozivov zunaj rezultata, tako da faktorji z ničelno privzeto preprosto ne glasujejo privzeto, medtem ko paketi glasujejo.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Vir: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regeneriraj prek `npm run docs:render-diagrams`). Ime datoteke je zgodovinsko; izvorni in upodobljeni diagram prikazujeta vseh 16 faktorjev, navedenih v `DEFAULT_WEIGHTS`.
 

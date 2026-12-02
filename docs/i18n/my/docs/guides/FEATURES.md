@@ -53,7 +53,7 @@ AI ပံ့ပိုးသူ ချိတ်ဆက်မှုများက�
 
 OpenRouter ချိတ်ဆက်မှုများသည် Advanced Settings တွင် ချိတ်ဆက်မှုတစ်ခုချင်းစီအလိုက် `preset` တစ်ခုကို သိမ်းဆည်းနိုင်သည်။ သတ်မှတ်ထားပါက client တောင်းဆိုချက်တွင် ၎င်း၏ကိုယ်ပိုင် `preset` ပါရှိပြီးသား မဟုတ်သရွေ့ OmniRoute သည် ဥပမာ `"preset": "email-copywriter"` ကဲ့သို့ OpenRouter ၏ ထိပ်ပိုင်းတောင်းဆိုချက် field အဖြစ် ပေးပို့သည်။
 
-![ပံ့ပိုးသူများ Dashboard](../screenshots/01-providers.png)
+![ပံ့ပိုးသူများ Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter ချိတ်ဆက်မှုများသည် Advanced Setti
 - **ပေါင်းစပ်အဆင့် အော်ဒါမှာသည်။** — `defaultTier -> fallbackTier` ထိပ်တန်းအဆင့် ပေါင်းစပ်အဆင့်များအတွက် ယခု runtime execution/fallback အစီအစဉ်ကို လွှမ်းမိုးထားသည်။
 - **စနစ်ပုံစံ နမူနာများ** — combo `system_message` server-side `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` နှင့် `{{FINGERPRINT}}` placeholder များကို ပံ့ပိုးပေးသည်၊ ခွင့်ပြုထားသောစာရင်းနှင့် ထပ်တူမကျသော၊ အမည်မသိနေရာကိုင်ဆောင်သူများသည် ပကတိအတိုင်းတည်ရှိနေပါသည်။ ဗလာတန်ဖိုးများကို ဗလာအဖြစ် ချဲ့ထွင်သည်။ client system prompts တွေကို ဘယ်တော့မှ ပြန်မရေးပါဘူး။ `{{FINGERPRINT}}` — ထိုးထားသော သို့မဟုတ် အလိုအလျောက်လှည့်ထားသော လက်ဗွေဖြင့် လက်ဗွေအခြေခံ အခမဲ့ဝန်ဆောင်မှုပေးသူများအတွက်သာ ဖြေရှင်းပေးသည် (ဥပမာ- လက်ဗွေတစ်ခုတည်းချိတ်ဆက်မှုများ၊ fp မဟုတ်သောဝန်ဆောင်မှုပေးသူများ)။ ချဲ့ထွင်မှုသည် စံ dispatch loop၊ round-robin နှင့် pinned context-cache sessions များကို အကျုံးဝင်ပါသည်။ ပေါင်းစပ်မှု၊ ပရမ်းပတာမှု၊ ပိုက်လိုင်းနှင့် nested-execute မဟာဗျူဟာများသည် နေရာချထားသူများကို မချဲ့ထွင်သေးပါ။
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter ချိတ်ဆက်မှုများသည် Advanced Setti
 
 Token သုံးစွဲမှု၊ ခန့်မှန်းကုန်ကျစရိတ်များ၊ လှုပ်ရှားမှု heatmap များ၊ အပတ်စဉ် ဖြန့်ဝေမှုဇယားများနှင့် ပံ့ပိုးသူတစ်ဦးချင်းအလိုက် ခွဲခြမ်းဖော်ပြမှုများ ပါဝင်သော ပြည့်စုံသည့် အသုံးပြုမှု ခွဲခြမ်းစိတ်ဖြာချက်များ။
 
-![ခွဲခြမ်းစိတ်ဖြာမှု Dashboard](../screenshots/03-analytics.png)
+![ခွဲခြမ်းစိတ်ဖြာမှု Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Token သုံးစွဲမှု၊ ခန့်မှန်းကုန်�
 
 အချိန်နှင့်တစ်ပြေးညီ စောင့်ကြည့်ခြင်း- uptime၊ memory၊ version၊ latency percentile များ (p50/p95/p99)၊ cache ကိန်းဂဏန်းများ၊ ပံ့ပိုးသူ circuit breaker အခြေအနေများ၊ လက်ရှိအသုံးပြုနေသော quota စောင့်ကြည့် session များနှင့် ပေါင်းစပ်မှု ပစ်မှတ်အခြေအနေ။
 
-![စနစ်အခြေအနေ Dashboard](../screenshots/04-health.png)
+![စနစ်အခြေအနေ Dashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Token သုံးစွဲမှု၊ ခန့်မှန်းကုန်�
 
 API ဘာသာပြန်ခြင်းများကို အမှားရှာဖွေရန် mode လေးမျိုး- **Playground** (format ပြောင်းလဲကိရိယာ), **Chat Tester** (တိုက်ရိုက် request များ), **Test Bench** (အစုလိုက် စမ်းသပ်မှုများ) နှင့် **Live Monitor** (အချိန်နှင့်တစ်ပြေးညီ stream)။
 
-![ဘာသာပြန် Playground](../screenshots/05-translator.png)
+![ဘာသာပြန် Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Dashboard တစ်ခုလုံးအတွက် စိတ်ကြိုက
 - **ခံနိုင်ရည်** — Rate limit အမြဲတမ်းထိန်းသိမ်းမှု၊ circuit breaker ချိန်ညှိမှု၊ ပိတ်ပင်ခံထားရသော account များကို အလိုအလျောက်ပိတ်ခြင်း၊ provider သက်တမ်းကုန်ဆုံးမှု စောင့်ကြည့်ခြင်း၊ **Context Relay** လွှဲပြောင်းမှု threshold နှင့် summary model ဖွဲ့စည်းသတ်မှတ်မှု၊ provider တစ်ခုချင်းစီအလိုက် 429 အမျိုးအစားခွဲခြားမှုနှင့် `useUpstream429BreakerHints` အဖွင့်အပိတ်၊ model cooldown များ
 - **အဆင့်မြင့်** — Configuration override များ၊ configuration စစ်ဆေးမှတ်တမ်း၊ fallback အဆင့်လျှော့ချမှု mode၊ Responses API အတွက် နောက်ခံ mode အဆင့်လျှော့ချမှု
 
-![ဆက်တင် Dashboard](../screenshots/06-settings.png)
+![ဆက်တင် Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Dashboard တစ်ခုလုံးအတွက် စိတ်ကြိုက
 
 AI coding ကိရိယာများအတွက် တစ်ချက်နှိပ် configuration- Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor နှင့် Factory Droid။ အလိုအလျောက် config အသုံးချခြင်း/ပြန်လည်သတ်မှတ်ခြင်း၊ ချိတ်ဆက်မှု profile များနှင့် model mapping တို့ ပါဝင်သည်။
 
-![CLI ကိရိယာ Dashboard](../screenshots/07-cli-tools.png)
+![CLI ကိရိယာ Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Dashboard မှ ပုံများ၊ ဗီဒီယိုများန�
 
 Provider၊ model၊ account နှင့် API key အလိုက် စစ်ထုတ်နိုင်သည့် အချိန်နှင့်တစ်ပြေးညီ request မှတ်တမ်းတင်ခြင်း။ Status code များ၊ token အသုံးပြုမှု၊ latency နှင့် response အသေးစိတ်အချက်အလက်များကို ပြသသည်။
 
-![အသုံးပြုမှုမှတ်တမ်းများ](../screenshots/08-usage.png)
+![အသုံးပြုမှုမှတ်တမ်းများ](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Provider၊ model၊ account နှင့် API key အလိုက် စစ�
 
 စွမ်းဆောင်ရည်အလိုက် အသေးစိတ်ခွဲခြားပြသထားသော သင့် unified API endpoint- Chat Completions၊ Responses API၊ Embeddings၊ Image Generation၊ Reranking၊ Audio Transcription၊ Text-to-Speech၊ Moderations နှင့် မှတ်ပုံတင်ထားသော API key များ။ အဝေးမှ ဝင်ရောက်အသုံးပြုရန် Cloudflare Quick Tunnel၊ Tailscale Funnel၊ ngrok Tunnel နှင့် cloud proxy ပံ့ပိုးမှုတို့ကို ရရှိနိုင်သည်။
 
-![Endpoint Dashboard](../screenshots/09-endpoint.png)
+![Endpoint Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -6,7 +6,7 @@
 
 لدى OmniRoute ثلاث آليات مرونة متميزة ولكنها مرتبطة ببعضها البعض. ولكل منها نطاق وغرض مختلف. احتفظ بها منفصلة عند تصحيح سلوك التوجيه.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > المصدر: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -749,7 +749,7 @@ AND؛ أما الحقل المحذوف فيطابق أي قيمة، ولذلك �
 
 تملك OmniRoute ثلاث آليات متقاربة لكنها متميزة للفشل المؤقت. حافظ على فصل
 نطاقاتها عند تصحيح سلوك التوجيه. اطلع على
-[مخطط المرونة ثلاثي الطبقات](../diagrams/exported/resilience-3layers.svg)
+[مخطط المرونة ثلاثي الطبقات](../../../../diagrams/exported/resilience-3layers.svg)
 (المصدر: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 للحصول على خريطة شاملة بنظرة واحدة.
 

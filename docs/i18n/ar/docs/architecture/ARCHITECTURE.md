@@ -87,11 +87,11 @@ OmniRoute عبارة عن بوابة توجيه AI محلية ولوحة معل�
 [`docs/diagrams/`](../diagrams/README.md). أُعيد عرض اثنين منها أدناه لتوفير نظرة عامة؛
 أما البقية فتوجد روابط إليها في الأدلة الخاصة بنطاقاتها.
 
-![مسار معالجة الطلبات (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![مسار معالجة الطلبات (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > المصدر: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![نموذج المرونة ثلاثي الطبقات](../diagrams/exported/resilience-3layers.svg)
+![نموذج المرونة ثلاثي الطبقات](../../../../diagrams/exported/resilience-3layers.svg)
 
 > المصدر: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — مرتبط أيضًا من
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ومرجع المرونة في `CLAUDE.md`.

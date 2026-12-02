@@ -6,7 +6,7 @@
 
 OmniRoute دارای سه مکانیسم انعطاف پذیری متمایز اما مرتبط است. هر کدام دامنه و هدف متفاوتی دارند. هنگام اشکال زدایی رفتار مسیریابی، آنها را از هم جدا نگه دارید.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > منبع: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -842,7 +842,7 @@ reached») را دارد، پیش از رسیدن به قانون `status_429`،
 
 OmniRoute سه مکانیزم مرتبط اما متمایز برای خطاهای موقت دارد. هنگام اشکالزدایی رفتار مسیریابی،
 دامنهی آنها را از یکدیگر جدا نگه دارید. برای نقشهی یکنگر،
-[نمودار تابآوری ۳ لایه](../diagrams/exported/resilience-3layers.svg)
+[نمودار تابآوری ۳ لایه](../../../../diagrams/exported/resilience-3layers.svg)
 (منبع: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 را ببینید.
 

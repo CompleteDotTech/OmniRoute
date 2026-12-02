@@ -16,7 +16,7 @@ API συγκεκριμένων παρόχων.
 μονάδα εργασίας που μπορεί να διαρκέσει από λεπτά έως ώρες, να δημιουργήσει ένα Pull Request ως
 τεχνούργημά της και να υποστηρίζει μηνύματα παρακολούθησης και (σε ορισμένους παρόχους) πύλες έγκρισης σχεδίου.
 
-![Κύκλος ζωής εργασίας Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Κύκλος ζωής εργασίας Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Πηγή: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

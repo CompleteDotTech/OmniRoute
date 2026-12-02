@@ -87,11 +87,11 @@ OmniRoute הוא שער ניתוב ולוח מחוונים מקומי AI הבנ�
 [`docs/diagrams/`](../diagrams/README.md). שניים מהם מוצגים שוב להלן לצורך התמצאות;
 השאר מקושרים מהמדריכים הייעודיים לתחומים שלהם.
 
-![צינור עיבוד הבקשות (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![צינור עיבוד הבקשות (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > מקור: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![מודל חוסן בן 3 שכבות](../diagrams/exported/resilience-3layers.svg)
+![מודל חוסן בן 3 שכבות](../../../../diagrams/exported/resilience-3layers.svg)
 
 > מקור: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — מקושר גם מתוך
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ומסמך העזר בנושא חוסן `CLAUDE.md`.

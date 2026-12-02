@@ -13,7 +13,7 @@ OmniRoute orkestrira cloud-hostovane kodirajuće agente trećih strana (Codex Cl
 
 Zadatak Cloud agenta **nije** obično dovršavanje chata. To je trajna, višestepena jedinica rada koja može trajati od nekoliko minuta do nekoliko sati, može proizvesti Pull Request kao svoj artefakt, i podržava naknadne poruke i (kod nekih provajdera) kapije za odobrenje plana.
 
-![Životni ciklus zadatka Cloud agenta](../diagrams/exported/cloud-agent-flow.svg)
+![Životni ciklus zadatka Cloud agenta](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Izvor: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

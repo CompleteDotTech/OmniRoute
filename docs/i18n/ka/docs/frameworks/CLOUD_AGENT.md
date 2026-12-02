@@ -16,7 +16,7 @@ Cloud Agent-ის ამოცანა **არ არის** ჩვეულ
 სამუშაო ერთეული, რომლის შესრულებასაც შეიძლება წუთებიდან საათებამდე დასჭირდეს, რომელსაც შეუძლია არტეფაქტის
 სახით Pull Request-ის შექმნა და რომელიც მხარს უჭერს შემდგომ შეტყობინებებსა და (ზოგიერთ პროვაიდერთან) გეგმის დამტკიცების ეტაპებს.
 
-![Cloud Agent-ის ამოცანის სასიცოცხლო ციკლი](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent-ის ამოცანის სასიცოცხლო ციკლი](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > წყარო: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

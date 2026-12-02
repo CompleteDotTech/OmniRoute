@@ -6,7 +6,7 @@
 
 OmniRoute turi tris skirtingus, bet susijusius atsparumo mechanizmus. Kiekvienas iš jų turi skirtingą taikymo sritį ir tikslą. Derindami maršruto elgesį laikykite juos atskirai.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Šaltinis: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -801,7 +801,7 @@ kaip išeikvota kvota. Sąžiningi apribojimai:
 OmniRoute turi tris susijusius, bet skirtingus laikinų gedimų mechanizmus. Derindami
 maršrutų parinkimo elgseną laikykite jų taikymo sritis atskirai. Greitosios apžvalgos
 žemėlapiui žr.
-[3 sluoksnių atsparumo diagramą](../diagrams/exported/resilience-3layers.svg)
+[3 sluoksnių atsparumo diagramą](../../../../diagrams/exported/resilience-3layers.svg)
 (šaltinis: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)).
 
 ### Teikėjo grandinės pertraukiklis

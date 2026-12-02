@@ -187,7 +187,7 @@ Féach [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) agus [#711
 
 Roghnaíonn an tInneall Uath-Teaglaim go dinimiciúil an provider/model is fearr do gach iarratas ag baint úsáide as a** Feidhm scórála 16-fachtóir** (arna shainmhíniú i `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Suim na meáchain réamhshocraithe go `1.0`; déantar meáchain saincheaptha a athnormalú le `normalizeScoringWeights()`. Tá meáchan réamhshocraithe `0` ag dhá cheann de na sé cinn déag — `cacheAffinity` agus `resetWindowAffinity` — ; iompraíonn `reliability` `0` i `DEFAULT_WEIGHTS` ach `0.03` i bpacáistí cineálacha agus `0.04` i `reliability-first`, agus iompraíonn `quality` `0.02` i bpacáistí (`0.03` in `quality-first`): tá siad fós á ríomh do gach iarrthóir, agus geataí `cacheAffinity` díshealbhú pras-taisce lasmuigh den scór, mar sin ní dhéanann na fachtóirí réamhshocraithe vótáil trí réamhshocrú agus pacáistí.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Foinse: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (athghin trí `npm run docs:render-diagrams`). Tá ainm an chomhaid stairiúil; Taispeánann an fhoinse agus an léaráid rindreáilte na 16 thoisc go léir a dearbhaíodh in `DEFAULT_WEIGHTS`.
 

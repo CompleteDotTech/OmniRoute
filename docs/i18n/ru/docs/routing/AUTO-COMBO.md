@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Механизм Auto-Combo динамически выбирает лучший provider/model для каждого запроса, используя** 16-факторная функция оценки** (определено в `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Сумма весов по умолчанию равна `1.0`; пользовательские веса перенормируются с помощью `normalizeScoringWeights()`. Два из шестнадцати — `cacheAffinity` и `resetWindowAffinity` — имеют вес по умолчанию `0`; `reliability` переносит `0` в `DEFAULT_WEIGHTS`, но `0.03` в универсальных пакетах и `0.04` в `reliability-first`, а `quality` переносит `0.02` в пакетах (`0.03` в `quality-first`): они по-прежнему вычисляются для каждого кандидата, а `cacheAffinity` обеспечивает дедупликацию кэша подсказок вне оценки, поэтому коэффициенты с нулевым значением по умолчанию просто не голосуют по умолчанию, в то время как пакеты это делают.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Источник: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (восстановить через `npm run docs:render-diagrams`). Имя файла является историческим; исходная и визуализированная диаграмма показывают все 16 факторов, объявленных в `DEFAULT_WEIGHTS`.
 

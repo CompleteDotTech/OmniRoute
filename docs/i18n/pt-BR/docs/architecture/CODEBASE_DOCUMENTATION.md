@@ -317,7 +317,7 @@ Arquivos de nível superior em `src/lib/`:
 
 Banco de dados singleton SQLite (`getDbInstance()` em `core.ts`, WAL journaling).** Nunca escreva SQL bruto em rotas ou manipuladores** — passa por esses módulos.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Fonte: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Organizado em 6 subpastas por finalidade.
 
 ## 9. Pipeline de solicitação (resumo)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Fonte: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

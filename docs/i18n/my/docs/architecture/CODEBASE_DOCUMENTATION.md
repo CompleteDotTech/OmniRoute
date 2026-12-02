@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 Singleton SQLite ဒေတာဘေ့စ (`getDbInstance()` in `core.ts`၊ WAL ဂျာနယ်ထုတ်ခြင်း)။** လမ်းကြောင်းများ သို့မဟုတ် ကိုင်တွယ်ကိရိယာများတွင် အကြမ်းဖျင်း SQL မရေးပါနှင့်** — ဤ modules များမှတဆင့်သွားပါ။
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > အရင်းအမြစ်: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. ပိုက်လိုင်းတောင်းဆိုမှု (အကျဉ်းချုပ်)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > အရင်းအမြစ်: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

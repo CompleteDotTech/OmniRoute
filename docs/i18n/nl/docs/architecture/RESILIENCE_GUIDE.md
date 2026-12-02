@@ -6,7 +6,7 @@
 
 OmniRoute heeft drie verschillende, maar gerelateerde veerkrachtmechanismen. Elk heeft een ander bereik en doel. Houd ze gescheiden bij het opsporen van fouten in het routeringsgedrag.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Bron: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -856,7 +856,7 @@ rate limit hetzelfde signaal als een uitgeput quota. Eerlijke limieten:
 
 OmniRoute heeft drie verwante maar distincte mechanismen voor tijdelijke fouten. Houd hun
 scope gescheiden bij het debuggen van routeringsgedrag. Zie het
-[3-lagen-resilientiediagram](../diagrams/exported/resilience-3layers.svg)
+[3-lagen-resilientiediagram](../../../../diagrams/exported/resilience-3layers.svg)
 (bron: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 voor een overzicht in één oogopslag.
 

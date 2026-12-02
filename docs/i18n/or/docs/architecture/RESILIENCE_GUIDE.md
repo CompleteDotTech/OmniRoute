@@ -6,7 +6,7 @@
 
 OmniRoute ର ତିନୋଟି ପୃଥକ କିନ୍ତୁ ସମ୍ବନ୍ଧୀୟ ସ୍ଥିରତା ପ୍ରଣାଳୀ ଅଛି \| ପ୍ରତ୍ୟେକର ଭିନ୍ନ ପରିସର ଏବଂ ଉଦ୍ଦେଶ୍ୟ ଅଛି \| ରାଉଟିଙ୍ଗ ଆଚରଣ ତ୍ରୁଟି ନିବାରଣ କରିବା ସମୟରେ ସେମାନଙ୍କୁ ଅଲଗା ରଖନ୍ତୁ \|
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ଉତ୍ସ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -764,7 +764,7 @@ reached") ବହନ କରୁଥିବା 429 ର body କୁ quota-text fallbac
 
 OmniRouteରେ ତିନୋଟି ସମ୍ପର୍କିତ କିନ୍ତୁ ପୃଥକ temporary-failure mechanism ଅଛି। Routing behavior debug କରିବାବେଳେ ସେମାନଙ୍କର
 scopeକୁ ପୃଥକ ରଖନ୍ତୁ। ଏକ ନଜରରେ ମାନଚିତ୍ର ପାଇଁ
-[3-layer resilience diagram](../diagrams/exported/resilience-3layers.svg)
+[3-layer resilience diagram](../../../../diagrams/exported/resilience-3layers.svg)
 (source: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 ଦେଖନ୍ତୁ।
 

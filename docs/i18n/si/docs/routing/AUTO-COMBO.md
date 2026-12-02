@@ -192,7 +192,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ස්වයංක්‍රීය සංයුක්ත එන්ජිම ගතිකව එක් එක් ඉල්ලීම සඳහා හොඳම provider/model තෝරා ගනී** 16-සාධක ලකුණු කිරීමේ කාර්යය** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` හි අර්ථ දක්වා ඇත). පෙරනිමි බර එකතුව `1.0`; අභිරුචි බර `normalizeScoringWeights()` මගින් නැවත යථා තත්ත්වයට පත් කෙරේ. — `cacheAffinity` සහ `resetWindowAffinity` — දහසයෙන් දෙකක් `0` හි පෙරනිමි බරක් දරයි; `reliability` `DEFAULT_WEIGHTS` හි `0` ද, සාමාන්‍ය ඇසුරුම්වල `0.03`, `reliability-first` හි `0.04`, සහ `quality` ඇසුරුම්වල `0.02` ගෙන යයි (`0.03` හි `quality-first`): ඒවා තවමත් සෑම අපේක්ෂකයෙකු සඳහාම ගණනය කරනු ලැබේ, සහ `cacheAffinity` ගේට්ටු ප්‍රමාදයෙන් ඡන්දය ප්‍රකාශ කරයි - හැඹිලිය අඩු කරන්නේ ලකුණු වලින් බැහැර සාධක මගිනි. කරන්න.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > මූලාශ්රය: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` හරහා නැවත උත්පාදනය කරන්න). ගොනු නාමය ඓතිහාසික ය; මූලාශ්රය සහ විදැහුම් කරන ලද රූප සටහන `DEFAULT_WEIGHTS` හි ප්රකාශිත සාධක 16 පෙන්වයි.
 

@@ -6,7 +6,7 @@
 
 OmniRoute有三種不同但相關的彈性機制。每個都有不同的範圍和目的。調試路由行為時將它們分開。
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > 來源： [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -579,7 +579,7 @@ excludeMarkers, defaultRetryAfterMs}`），透過 `applyStatusRestatement()` 進
 
 OmniRoute 有三種相關但各自不同的暫時性失敗機制。除錯路由行為時，
 請務必區分它們的適用範圍。請參閱
-[三層韌性架構圖](../diagrams/exported/resilience-3layers.svg)
+[三層韌性架構圖](../../../../diagrams/exported/resilience-3layers.svg)
 （來源：[diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)）
 以快速掌握全貌。
 

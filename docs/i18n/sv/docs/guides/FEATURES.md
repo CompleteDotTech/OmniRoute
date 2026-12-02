@@ -53,7 +53,7 @@ Hantera anslutningar till AI-leverantörer: OAuth-leverantörer (Claude Code, Co
 
 OpenRouter-anslutningar kan lagra ett `preset` per anslutning i Advanced Settings. När det har angetts skickar OmniRoute det som OpenRouters toppnivåfält i begäran, till exempel `"preset": "email-copywriter"`, såvida inte klientbegäran redan innehåller ett eget `preset`.
 
-![Instrumentpanel för leverantörer](../screenshots/01-providers.png)
+![Instrumentpanel för leverantörer](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Senaste kombinationsförbättringar:
 - **Beställning av sammansatt nivå** — `defaultTier -> fallbackTier` påverkar nu körtidens execution/fallback ordning för kombinationssteg på toppnivå
 - **Systempromptmallar** — combo `system_message` stöder platshållare för `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` och `{{FINGERPRINT}}` på serversidan, utökade från det faktiskt dirigerade målet precis före avsändning. Tillåten och icke-rekursiv; okända platshållare förblir bokstavliga; tomma värden expanderar till tomma; klientsystemuppmaningar skrivs aldrig om. `{{FINGERPRINT}}` löser sig endast för fingeravtrycksbaserade gratisleverantörer med ett fäst eller automatiskt roterat fingeravtryck — det expanderar till tomt någon annanstans (t.ex. enkelfingeravtrycksanslutningar, icke-fp-leverantörer). Expansionen täcker standardsändningsslingan, round-robin och fästa kontextcache-sessioner; fusion, kaos, pipeline och nästlade-exekveringsstrategier utökar inte platshållare ännu.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Senaste kombinationsförbättringar:
 
 Omfattande användningsanalys med tokenförbrukning, kostnadsuppskattningar, aktivitetsvärmekartor, diagram över veckovis fördelning och uppdelningar per leverantör.
 
-![Instrumentpanel för analys](../screenshots/03-analytics.png)
+![Instrumentpanel för analys](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Omfattande användningsanalys med tokenförbrukning, kostnadsuppskattningar, akt
 
 Övervakning i realtid: drifttid, minne, version, latenspercentiler (p50/p95/p99), cachestatistik, status för leverantörernas kretsbrytare, aktiva kvotövervakade sessioner och hälsa för kombinationsmål.
 
-![Instrumentpanel för systemhälsa](../screenshots/04-health.png)
+![Instrumentpanel för systemhälsa](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Omfattande användningsanalys med tokenförbrukning, kostnadsuppskattningar, akt
 
 Fyra lägen för felsökning av API-översättningar: **Playground** (formatkonverterare), **Chat Tester** (liveförfrågningar), **Test Bench** (batchtester) och **Live Monitor** (realtidsström).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Omfattande inställningspanel med **7 flikar**:
 - **Motståndskraft** — Beständighet för hastighetsbegränsningar, finjustering av kretsbrytare, automatisk inaktivering av blockerade konton, övervakning av leverantörers giltighetstid, tröskelvärde för överlämning via **Context Relay** och konfiguration av sammanfattningsmodell, leverantörsspecifik 429-klassificering och reglaget `useUpstream429BreakerHints`, nedkylningsperioder för modeller
 - **Avancerat** — Konfigurationsåsidosättningar, granskningslogg för konfiguration, degraderingsläge för reservlösningar, degradering av bakgrundsläge för Responses API
 
-![Inställningspanelen](../screenshots/06-settings.png)
+![Inställningspanelen](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Omfattande inställningspanel med **7 flikar**:
 
 Konfiguration med ett klick för AI-kodningsverktyg: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor och Factory Droid. Omfattar automatisk tillämpning/återställning av konfiguration, anslutningsprofiler och modellmappning.
 
-![Kontrollpanel för CLI-verktyg](../screenshots/07-cli-tools.png)
+![Kontrollpanel för CLI-verktyg](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generera bilder, videor och musik från instrumentpanelen. Stöder OpenAI, xAI, 
 
 Loggning av förfrågningar i realtid med filtrering efter leverantör, modell, konto och API-nyckel. Visar statuskoder, tokenanvändning, latens och svarsinformation.
 
-![Användningsloggar](../screenshots/08-usage.png)
+![Användningsloggar](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Loggning av förfrågningar i realtid med filtrering efter leverantör, modell, 
 
 Din enhetliga API-slutpunkt med funktionsöversikt: chattkompletteringar, Responses API, inbäddningar, bildgenerering, omrankning, ljudtranskribering, text-till-tal, moderering och registrerade API-nycklar. Stöd för Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel och molnproxy är tillgängligt för fjärråtkomst.
 
-![Slutpunktsinstrumentpanel](../screenshots/09-endpoint.png)
+![Slutpunktsinstrumentpanel](../../../../screenshots/09-endpoint.png)
 
 ---
 

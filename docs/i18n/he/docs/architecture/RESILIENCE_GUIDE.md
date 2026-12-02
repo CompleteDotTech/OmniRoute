@@ -6,7 +6,7 @@
 
 OmniRoute יש שלושה מנגנוני חוסן ברורים אך קשורים. לכל אחד יש היקף ומטרה אחרת. שמור אותם בנפרד בעת ניפוי באגים בהתנהגות ניתוב.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > מקור: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -716,7 +716,7 @@ connectionId)` לפני החיפוש ב-`exhaustedConnections`) — צירוף �
 
 ל-OmniRoute שלושה מנגנוני כשל-זמני קשורים אך נפרדים. שמרו על הפרדת ההיקפים שלהם
 בעת ניפוי שגיאות של התנהגות הניתוב. ראו את
-[דיאגרמת השרידות בת 3 השכבות](../diagrams/exported/resilience-3layers.svg)
+[דיאגרמת השרידות בת 3 השכבות](../../../../diagrams/exported/resilience-3layers.svg)
 (מקור: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 למפה במבט-על.
 

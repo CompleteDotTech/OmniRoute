@@ -6,7 +6,7 @@
 
 OmniRoute έχει τρεις διακριτούς αλλά σχετικούς μηχανισμούς ανθεκτικότητας. Το καθένα έχει διαφορετικό σκοπό και σκοπό. Διατηρήστε τα ξεχωριστά κατά τον εντοπισμό σφαλμάτων στη συμπεριφορά δρομολόγησης.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Πηγή: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -1044,7 +1044,7 @@ reached") ταξινομείται ως `quota_exhausted` από το fallback �
 
 Το OmniRoute διαθέτει τρεις συσχετιζόμενους αλλά διακριτούς μηχανισμούς προσωρινής αστοχίας. Κρατήστε
 το πεδίο εφαρμογής τους ξεχωριστό κατά τον εντοπισμό σφαλμάτων στη συμπεριφορά δρομολόγησης. Δείτε το
-[διάγραμμα ανθεκτικότητας 3 επιπέδων](../diagrams/exported/resilience-3layers.svg)
+[διάγραμμα ανθεκτικότητας 3 επιπέδων](../../../../diagrams/exported/resilience-3layers.svg)
 (πηγή: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 για μια συνοπτική απεικόνιση.
 

@@ -53,7 +53,7 @@ Administrer forbindelser til AI-udbydere: OAuth-udbydere (Claude Code, Codex), A
 
 OpenRouter-forbindelser kan gemme en `preset` pr. forbindelse under Avancerede indstillinger. Når den er angivet, sender OmniRoute den som et OpenRouter-felt på øverste niveau i anmodningen, f.eks. `"preset": "email-copywriter"`, medmindre klientanmodningen allerede har angivet sin egen `preset`.
 
-![Udbyderdashboard](../screenshots/01-providers.png)
+![Udbyderdashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Seneste kombinationsforbedringer:
 - **Komposit tier bestilling** — `defaultTier -> fallbackTier` påvirker nu runtime execution/fallback rækkefølgen for kombinationstrin på øverste niveau
 - **Systempromptskabeloner** — combo `system_message` understøtter server-side `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` og `{{FINGERPRINT}}` pladsholdere, udvidet fra det faktisk rutede mål lige før afsendelse. Tilladt og ikke-rekursiv; ukendte pladsholdere forbliver bogstavelige; tomme værdier udvides til tomme; klientsystemprompter bliver aldrig omskrevet. `{{FINGERPRINT}}` løser kun for fingeraftryksbaserede gratis udbydere med et fastgjort eller autoroteret fingeraftryk — det udvides til at blive tomt andre steder (f.eks. enkeltfingeraftryksforbindelser, ikke-fp-udbydere). Udvidelse dækker standard afsendelsesløkke, round-robin og fastgjorte kontekstcache-sessioner; fusion, kaos, pipeline og nested-execute-strategier udvider ikke pladsholdere endnu.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Seneste kombinationsforbedringer:
 
 Omfattende brugsanalyse med tokenforbrug, omkostningsestimater, aktivitets-heatmaps, diagrammer over ugentlig fordeling og opdelinger pr. udbyder.
 
-![Analysedashboard](../screenshots/03-analytics.png)
+![Analysedashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Omfattende brugsanalyse med tokenforbrug, omkostningsestimater, aktivitets-heatm
 
 Overvågning i realtid: oppetid, hukommelse, version, latenstidspercentiler (p50/p95/p99), cachestatistik, tilstande for udbydernes circuit breakers, aktive kvoteovervågede sessioner og tilstand for kombinationsmål.
 
-![Systemtilstandsdashboard](../screenshots/04-health.png)
+![Systemtilstandsdashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Overvågning i realtid: oppetid, hukommelse, version, latenstidspercentiler (p50
 
 Fire tilstande til fejlfinding af API-oversættelser: **Playground** (formatkonvertering), **Chat Tester** (liveanmodninger), **Test Bench** (batchtests) og **Live Monitor** (realtidsstream).
 
-![Oversætter-playground](../screenshots/05-translator.png)
+![Oversætter-playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Omfattende indstillingspanel med **7 faner**:
 - **Robusthed** — Bevarelse af hastighedsgrænser, finjustering af circuit breaker, automatisk deaktivering af blokerede konti, overvågning af udløb hos udbydere, **Context Relay**-overdragelsestærskel og konfiguration af opsummeringsmodel, klassificering af 429-fejl pr. udbyder og indstillingen `useUpstream429BreakerHints`, modelafkølingsperioder
 - **Avanceret** — Konfigurationstilsidesættelser, revisionsspor for konfiguration, degraderingstilstand for fallback, degradering af baggrundstilstand for Responses API
 
-![Dashboard for indstillinger](../screenshots/06-settings.png)
+![Dashboard for indstillinger](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Omfattende indstillingspanel med **7 faner**:
 
 Konfiguration med ét klik til AI-kodningsværktøjer: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor og Factory Droid. Omfatter automatisk anvendelse/nulstilling af konfiguration, forbindelsesprofiler og modeltilknytning.
 
-![Dashboard for CLI-værktøjer](../screenshots/07-cli-tools.png)
+![Dashboard for CLI-værktøjer](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generér billeder, videoer og musik fra dashboardet. Understøtter OpenAI, xAI, 
 
 Logføring af anmodninger i realtid med filtrering efter udbyder, model, konto og API-nøgle. Viser statuskoder, tokenforbrug, latenstid og svardetaljer.
 
-![Brugslogfiler](../screenshots/08-usage.png)
+![Brugslogfiler](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Logføring af anmodninger i realtid med filtrering efter udbyder, model, konto o
 
 Dit samlede API-endpoint med oversigt over funktioner: Chat Completions, Responses API, Embeddings, billedgenerering, omrangering, lydtransskription, tekst-til-tale, moderering og registrerede API-nøgler. Understøttelse af Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel og cloudproxy er tilgængelig til fjernadgang.
 
-![Endpoint-dashboard](../screenshots/09-endpoint.png)
+![Endpoint-dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

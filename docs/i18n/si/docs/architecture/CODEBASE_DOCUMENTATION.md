@@ -315,7 +315,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 Singleton SQLite දත්ත සමුදාය ( `core.ts` හි`getDbInstance()`, WAL සඟරාව).** කිසිවිටක raw SQL මාර්ගවල හෝ හසුරුවන්නෙහි ලියන්න එපා** — මෙම මොඩියුල හරහා යන්න.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > මූලාශ්රය: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -598,7 +598,7 @@ bin/
 
 ## 9. ඉල්ලීම් නල මාර්ගය (සාරාංශය)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > මූලාශ්රය: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

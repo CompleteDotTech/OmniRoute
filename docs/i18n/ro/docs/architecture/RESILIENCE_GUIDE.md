@@ -6,7 +6,7 @@
 
 OmniRoute are trei mecanisme de reziliență distincte, dar legate. Fiecare are un scop și un scop diferit. Păstrați-le separate atunci când depanați comportamentul de rutare.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sursa: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -745,7 +745,7 @@ IP` nu a fost niciodată testat) sau nicio înregistrare → conexiunea care a e
 
 OmniRoute are trei mecanisme de eșec temporar înrudite, dar distincte. Păstrați-le
 sferele de aplicare separate atunci când depanați comportamentul de rutare. Consultați
-[diagrama de reziliență pe 3 niveluri](../diagrams/exported/resilience-3layers.svg)
+[diagrama de reziliență pe 3 niveluri](../../../../diagrams/exported/resilience-3layers.svg)
 (sursă: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 pentru o privire de ansamblu.
 

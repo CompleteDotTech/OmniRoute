@@ -87,11 +87,11 @@ v3.8.0 ಪ್ಲಾಟ್ಫಾರ್ಮ್ಗಾಗಿ ಅಧಿಕೃತ, ಆ�
 [`docs/diagrams/`](../diagrams/README.md) ನಲ್ಲಿ ಲಭ್ಯವಿವೆ. ಪರಿಚಯಕ್ಕಾಗಿ ಅವುಗಳಲ್ಲಿ ಎರಡನ್ನು ಕೆಳಗೆ ಮರುಪ್ರಸ್ತುತಪಡಿಸಲಾಗಿದೆ;
 ಉಳಿದವುಗಳನ್ನು ಅವುಗಳ ಕ್ಷೇತ್ರ-ನಿರ್ದಿಷ್ಟ ಮಾರ್ಗದರ್ಶಿಗಳಿಂದ ಲಿಂಕ್ ಮಾಡಲಾಗಿದೆ.
 
-![ವಿನಂತಿ ಪೈಪ್ಲೈನ್ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![ವಿನಂತಿ ಪೈಪ್ಲೈನ್ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ಮೂಲ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-ಪದರಗಳ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ ಮಾದರಿ](../diagrams/exported/resilience-3layers.svg)
+![3-ಪದರಗಳ ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ ಮಾದರಿ](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ಮೂಲ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ಇದನ್ನು
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ಮತ್ತು `CLAUDE.md` ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ ಉಲ್ಲೇಖದಿಂದಲೂ ಲಿಂಕ್ ಮಾಡಲಾಗಿದೆ.

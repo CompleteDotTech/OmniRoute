@@ -203,7 +203,7 @@ Ara [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) u [#7111](htt
 
 Il-Magna Auto-Combo tagħżel dinamikament l-aħjar provider/model għal kull talba billi tuża a** Funzjoni ta 'punteġġ ta' 16-il fattur** (definit fi `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Il-piżijiet default jammontaw għal `1.0`; piżijiet tad-dwana huma renormalizzati minn `normalizeScoringWeights()`. Tnejn mis-sittax-il — `cacheAffinity` u `resetWindowAffinity` — iġorru piż default ta' `0`; `reliability` iġorr `0` `DEFAULT_WEIGHTS` iżda `0.03` f'pakketti ġeneriċi u `0.04` `reliability-first`, u `quality` iġorr `0.02` f'pakketti (`0.03` `quality-first`): għadhom ikkalkulati għal kull kandidat, u `cacheAffinity` gates prompt-cache deduplication barra l-punteġġ, sabiex il-pakketti sempliċement ma jivvutawx b'mod awtomatiku.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Sors: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (riġenera permezz ta `npm run docs:render-diagrams`). L-isem tal-fajl huwa storiku; is-sors u d-dijagramma mogħtija juru s-16-il fattur iddikjarat `DEFAULT_WEIGHTS`.
 

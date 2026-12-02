@@ -53,7 +53,7 @@ Spravujte pripojenia k poskytovateľom AI: poskytovateľov OAuth (Claude Code, C
 
 Pripojenia OpenRouter môžu v rozšírených nastaveniach ukladať `preset` pre jednotlivé pripojenia. Ak je nastavený, OmniRoute ho odošle ako pole požiadavky najvyššej úrovne OpenRouter, napríklad `"preset": "email-copywriter"`, pokiaľ už klientská požiadavka neposkytla vlastný `preset`.
 
-![Panel poskytovateľov](../screenshots/01-providers.png)
+![Panel poskytovateľov](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Nedávne vylepšenia komba:
 - **Zložené usporiadanie vrstiev** — `defaultTier -> fallbackTier` teraz ovplyvňuje poradie execution/fallback runtime pre kombinované kroky najvyššej úrovne
 - **Šablóny systémových výziev** — combo `system_message` podporuje zástupné symboly `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` a `{{FINGERPRINT}}` na strane servera, rozšírené zo skutočne smerovaného cieľa tesne pred odoslaním. Povolené a nerekurzívne; neznáme zástupné symboly zostávajú doslovné; prázdne hodnoty expandovať na prázdne; výzvy klientskeho systému sa nikdy neprepisujú. `{{FINGERPRINT}}` sa rieši iba pre bezplatných poskytovateľov založených na odtlačkoch prstov s pripnutým alebo automaticky otočeným odtlačkom prsta — sa rozbalí a vyprázdni sa inde (napr. pripojenia s jedným odtlačkom prsta, poskytovatelia bez fp). Rozšírenie pokrýva štandardnú odoslanú slučku, cyklickú obsluhu a pripnuté relácie kontextovej vyrovnávacej pamäte; fusion, chaos, pipeline a nested-execute stratégie zatiaľ nerozširujú zástupné symboly.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Nedávne vylepšenia komba:
 
 Komplexná analytika používania so spotrebou tokenov, odhadmi nákladov, tepelnými mapami aktivity, grafmi týždenného rozloženia a prehľadmi podľa jednotlivých poskytovateľov.
 
-![Panel analytiky](../screenshots/03-analytics.png)
+![Panel analytiky](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Komplexná analytika používania so spotrebou tokenov, odhadmi nákladov, tepel
 
 Monitorovanie v reálnom čase: dostupnosť, pamäť, verzia, percentily latencie (p50/p95/p99), štatistiky vyrovnávacej pamäte, stavy ističov poskytovateľov, aktívne relácie s monitorovaním kvót a stav cieľov kombinácií.
 
-![Panel stavu systému](../screenshots/04-health.png)
+![Panel stavu systému](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Monitorovanie v reálnom čase: dostupnosť, pamäť, verzia, percentily latenci
 
 Štyri režimy na ladenie prekladov API: **Testovacie prostredie** (konvertor formátov), **Tester chatu** (živé požiadavky), **Testovacia sada** (dávkové testy) a **Živý monitor** (prúd v reálnom čase).
 
-![Testovacie prostredie prekladača](../screenshots/05-translator.png)
+![Testovacie prostredie prekladača](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Komplexný panel nastavení so **7 kartami**:
 - **Odolnosť** — Zachovanie limitov frekvencie požiadaviek, ladenie ističa, automatické zakázanie zablokovaných účtov, monitorovanie vypršania platnosti poskytovateľov, prah odovzdania **Context Relay** a konfigurácia sumarizačného modelu, klasifikácia chyby 429 podľa poskytovateľa a prepínač `useUpstream429BreakerHints`, doby čakania modelov
 - **Pokročilé** — Prepísania konfigurácie, auditný záznam konfigurácie, režim degradácie záložného riešenia, degradácia režimu na pozadí pre Responses API
 
-![Ovládací panel nastavení](../screenshots/06-settings.png)
+![Ovládací panel nastavení](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Komplexný panel nastavení so **7 kartami**:
 
 Konfigurácia nástrojov na programovanie s AI jedným kliknutím: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor a Factory Droid. Zahŕňa automatizované použitie/resetovanie konfigurácie, profily pripojenia a mapovanie modelov.
 
-![Ovládací panel nástrojov CLI](../screenshots/07-cli-tools.png)
+![Ovládací panel nástrojov CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generujte obrázky, videá a hudbu z ovládacieho panela. Podporuje OpenAI, xAI,
 
 Zaznamenávanie požiadaviek v reálnom čase s filtrovaním podľa poskytovateľa, modelu, účtu a kľúča API. Zobrazuje stavové kódy, využitie tokenov, latenciu a podrobnosti odpovedí.
 
-![Záznamy používania](../screenshots/08-usage.png)
+![Záznamy používania](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Zaznamenávanie požiadaviek v reálnom čase s filtrovaním podľa poskytovate�
 
 Váš zjednotený koncový bod API s prehľadom funkcií: dokončovanie konverzácií, Responses API, vkladania, generovanie obrázkov, prehodnocovanie poradia, prepis zvuku, prevod textu na reč, moderovanie a registrované kľúče API. Na vzdialený prístup je k dispozícii podpora Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel a cloudového proxy servera.
 
-![Ovládací panel koncového bodu](../screenshots/09-endpoint.png)
+![Ovládací panel koncového bodu](../../../../screenshots/09-endpoint.png)
 
 ---
 

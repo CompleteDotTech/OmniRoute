@@ -210,7 +210,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 يقوم محرك التحرير والسرد التلقائي باختيار أفضل provider/model لكل طلب ديناميكيًا باستخدام ملف** وظيفة تسجيل 16 عامل** (محدد في `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). مجموع الأوزان الافتراضية هو `1.0`؛ تتم إعادة تطبيع الأوزان المخصصة بواسطة `normalizeScoringWeights()`. اثنان من الستة عشر — `cacheAffinity` و `resetWindowAffinity` — يحملان وزنًا افتراضيًا قدره `0`؛ يحمل `reliability` `0` في `DEFAULT_WEIGHTS` ولكن `0.03` في حزم عامة و `0.04` في `reliability-first`، ويحمل `quality` `0.02` في حزم (`0.03` في `quality-first`): لا يزال يتم حسابها لكل مرشح، وبوابات `cacheAffinity` تحث على إلغاء البيانات المكررة في ذاكرة التخزين المؤقت خارج النتيجة، لذا فإن العوامل الافتراضية الصفرية ببساطة لا تصوت بشكل افتراضي بينما تفعل الحزم ذلك.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > المصدر: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (تجديد عبر `npm run docs:render-diagrams`). اسم الملف تاريخي؛ يُظهر المصدر والمخطط المعروض جميع العوامل الستة عشر المعلنة في `DEFAULT_WEIGHTS`.
 

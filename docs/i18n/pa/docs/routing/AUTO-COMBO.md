@@ -202,7 +202,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ਆਟੋ-ਕੌਂਬੋ ਇੰਜਣ ਗਤੀਸ਼ੀਲ ਤੌਰ 'ਤੇ a ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ ਹਰੇਕ ਬੇਨਤੀ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ provider/model ਚੋਣ ਕਰਦਾ ਹੈ** 16-ਫੈਕਟਰ ਸਕੋਰਿੰਗ ਫੰਕਸ਼ਨ** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ਵਿੱਚ ਪਰਿਭਾਸ਼ਿਤ)। ਡਿਫਾਲਟ ਵਜ਼ਨ ਦਾ ਜੋੜ `1.0` ਹੈ; ਕਸਟਮ ਵਜ਼ਨ ਨੂੰ `normalizeScoringWeights()` ਦੁਆਰਾ ਪੁਨਰ-ਸਧਾਰਨ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਸੋਲਾਂ ਵਿੱਚੋਂ ਦੋ — `cacheAffinity` ਅਤੇ `resetWindowAffinity` — ਵਿੱਚ `0` ਦਾ ਇੱਕ ਮੂਲ ਭਾਰ ਹੁੰਦਾ ਹੈ; `reliability` `DEFAULT_WEIGHTS` ਵਿੱਚ `0` ਰੱਖਦਾ ਹੈ ਪਰ ਜੈਨਰਿਕ ਪੈਕ ਵਿੱਚ `0.03` ਅਤੇ `reliability-first` ਵਿੱਚ `0.04`, ਅਤੇ `quality` ਪੈਕਸ ਵਿੱਚ `0.02` ਰੱਖਦਾ ਹੈ (`0.03` ਵਿੱਚ `quality-first`): ਉਹਨਾਂ ਦੀ ਅਜੇ ਵੀ ਹਰ ਉਮੀਦਵਾਰ ਲਈ ਗਣਨਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਅਤੇ `cacheAffinity` ਗੇਟਸ ਪ੍ਰੋਂਪਟ-ਕੈਸ਼ ਕਟੌਤੀ ਕਰਦੇ ਹਨ ਜਦੋਂ ਕਿ ਅਸਲ ਵਿੱਚ ਅੰਕੜਿਆਂ ਤੋਂ ਬਾਹਰ ਨਹੀਂ ਹੁੰਦੇ, ਇਸ ਲਈ ਪੈਕ ਕਰਦੇ ਹਨ।
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ਸਰੋਤ: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` ਦੁਆਰਾ ਮੁੜ ਪੈਦਾ ਕਰੋ)। ਫਾਈਲ ਦਾ ਨਾਮ ਇਤਿਹਾਸਕ ਹੈ; ਸਰੋਤ ਅਤੇ ਰੈਂਡਰਡ ਡਾਇਗ੍ਰਾਮ `DEFAULT_WEIGHTS` ਵਿੱਚ ਘੋਸ਼ਿਤ ਸਾਰੇ 16 ਕਾਰਕਾਂ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।
 

@@ -53,7 +53,7 @@ Ciklus v3.7.x → v3.8.0 doneo je automatsko rutiranje bez konfiguracije, nove p
 
 OpenRouter везе могу да чувају `preset` по вези у Advanced Settings. Када је подешен, OmniRoute га шаље као поље врхунског нивоа OpenRouter захтева, на пример `"preset": "email-copywriter"`, осим ако клијентски захтев већ не садржи свој сопствени `preset`.
 
-![Providers Dashboard](../screenshots/01-providers.png)
+![Providers Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter везе могу да чувају `preset` по вези у Advance
 - **Композитни редослед нивоа** — `defaultTier -> fallbackTier` сада утиче на execution/fallback редослед извођења за комбиноване кораке највишег нивоа
 - **Шаблони системских упита** — цомбо `system_message` подржава `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` и `{{FINGERPRINT}}` чуваре места на страни сервера, проширене са стварно рутираног циља непосредно пре слања. Дозвољено и нерекурзивно; непознати чувари места остају буквални; празне вредности се проширују на празне; системски промпти клијента се никада не преписују. `{{FINGERPRINT}}` се решава само за бесплатне провајдере засноване на отиску прста са закаченим или аутоматски ротираним отиском прста — се проширује на празан другде (нпр. везе са једним отиском прста, добављачи који нису фп). Проширење покрива стандардну петљу за отпрему, кружне сесије и закачене сесије кеширања контекста; фузија, хаос, цевовод и стратегије угнежденог извршавања још увек не проширују чуваре места.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter везе могу да чувају `preset` по вези у Advance
 
 Свеобухватна аналитика коришћења са потрошњом токена, процењеним трошковима, топлотним мапама активности, графиконима недељне расподеле и прегледима по провајдерима.
 
-![Analytics Dashboard](../screenshots/03-analytics.png)
+![Analytics Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ OpenRouter везе могу да чувају `preset` по вези у Advance
 
 Праћење у реалном времену: време рада, меморија, верзија, перцентили латенције (p50/p95/p99), статистика кеша, стања circuit breaker-а провајдера, активне сесије под надзором квоте и здравље мета комбоа.
 
-![Health Dashboard](../screenshots/04-health.png)
+![Health Dashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ OpenRouter везе могу да чувају `preset` по вези у Advance
 
 Четири режима за дебагирање API превода: **Playground** (конвертор формата), **Chat Tester** (тестирање уживо), **Test Bench** (групно тестирање) и **Live Monitor** (праћење у реалном времену).
 
-![Playground преводиоца](../screenshots/05-translator.png)
+![Playground преводиоца](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ OpenRouter везе могу да чувају `preset` по вези у Advance
 - **Resilience** — Постојаност ограничења брзине, подешавање прекидача кола (circuit breaker), аутоматско онемогућавање забрањених налога, праћење истека добављача, праг предаје за **Context Relay** и конфигурација модела за резимирање, класификација 429 по добављачу и прекидач `useUpstream429BreakerHints`, хлађење модела
 - **Advanced** — Прескакања конфигурације, траг ревизије конфигурације, режим деградације резервних опција, деградација позадинског режима за Responses API
 
-![Контролна табла подешавања](../screenshots/06-settings.png)
+![Контролна табла подешавања](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ OpenRouter везе могу да чувају `preset` по вези у Advance
 
 Конфигурација једним кликом за AI алате за кодирање: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor и Factory Droid. Обухвата аутоматизовану примену/поништавање конфигурације, профиле веза и мапирање модела.
 
-![Контролна табла CLI алата](../screenshots/07-cli-tools.png)
+![Контролна табла CLI алата](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Generišite slike, video i muziku direktno iz dashboard-a. Podržava OpenAI, xAI
 
 Logovanje zahteva u realnom vremenu sa filtriranjem po provajderu, modelu, nalogu i API ključu. Prikazuje status kodove, potrošnju tokena, latenciju i detalje odgovora.
 
-![Usage Logs](../screenshots/08-usage.png)
+![Usage Logs](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Logovanje zahteva u realnom vremenu sa filtriranjem po provajderu, modelu, nalog
 
 Vaš unifikovani API endpoint sa raspodelom mogućnosti: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations, i registrovani API ključevi. Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel i cloud proxy podrška su dostupni za daljinski pristup.
 
-![Endpoint Dashboard](../screenshots/09-endpoint.png)
+![Endpoint Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

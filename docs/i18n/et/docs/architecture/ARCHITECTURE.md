@@ -89,7 +89,7 @@ Kanoonilised, versioonihaldusega Mermaid lähtekoodid v3.8.0 platvormi jaoks asu
 kaustas [`docs/diagrams/`](../diagrams/README.md). Allpool on toodud kaks näidet suunamiseks;
 ülejäänud on lingitud vastavatest valdkonnaspetsiifilistest juhenditest.
 
-![Päringu töövoog (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Päringu töövoog (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Allikas: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

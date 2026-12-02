@@ -87,11 +87,11 @@ Les sources Mermaid canoniques et versionnées de la plateforme v3.8.0 se trouve
 [`docs/diagrams/`](../diagrams/README.md). Deux d’entre elles sont reproduites ci-dessous à titre de repère ;
 les autres sont accessibles depuis les guides propres à leur domaine.
 
-![Pipeline de requête (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline de requête (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Source : [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Modèle de résilience à 3 couches](../diagrams/exported/resilience-3layers.svg)
+![Modèle de résilience à 3 couches](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Source : [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — également référencée depuis
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) et la référence sur la résilience de `CLAUDE.md`.

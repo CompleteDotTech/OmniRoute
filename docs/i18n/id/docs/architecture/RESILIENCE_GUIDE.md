@@ -6,7 +6,7 @@
 
 OmniRoute memiliki tiga mekanisme ketahanan yang berbeda namun terkait. Masing-masing mempunyai ruang lingkup dan tujuan yang berbeda. Pisahkan keduanya saat men-debug perilaku perutean.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sumber: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -868,7 +868,7 @@ habis. Batasan yang wajar:
 
 OmniRoute memiliki tiga mekanisme kegagalan sementara yang saling terkait tetapi berbeda.
 Jaga agar cakupannya tetap terpisah saat men-debug perilaku routing. Lihat
-[diagram ketahanan 3 lapis](../diagrams/exported/resilience-3layers.svg)
+[diagram ketahanan 3 lapis](../../../../diagrams/exported/resilience-3layers.svg)
 (sumber: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 untuk peta sekilas.
 

@@ -87,11 +87,11 @@ OmniRoute เป็นเกตเวย์การกำหนดเส้น�
 [`docs/diagrams/`](../diagrams/README.md) โดยนำมาจัดแสดงด้านล่างสองรายการเพื่อช่วยให้เห็นภาพรวม
 ส่วนรายการที่เหลือเชื่อมโยงจากคู่มือเฉพาะโดเมนที่เกี่ยวข้อง
 
-![ไปป์ไลน์คำขอ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![ไปป์ไลน์คำขอ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ซอร์ส: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![โมเดลความยืดหยุ่น 3 ชั้น](../diagrams/exported/resilience-3layers.svg)
+![โมเดลความยืดหยุ่น 3 ชั้น](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ซอร์ส: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — เชื่อมโยงจาก
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) และเอกสารอ้างอิงด้านความยืดหยุ่นใน `CLAUDE.md` ด้วย

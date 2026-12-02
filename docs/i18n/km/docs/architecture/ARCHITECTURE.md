@@ -87,11 +87,11 @@ OmniRoute គឺជាច្រកចេញដំណើរតាមទីតា�
 [`docs/diagrams/`](../diagrams/README.md)។ ដ្យាក្រាមចំនួនពីរត្រូវបានបង្ហាញឡើងវិញខាងក្រោម ដើម្បីផ្តល់ទិដ្ឋភាពទូទៅ;
 ដ្យាក្រាមដែលនៅសល់ត្រូវបានភ្ជាប់ពីមគ្គុទ្ទេសក៍ជាក់លាក់តាមផ្នែករបស់ពួកវា។
 
-![បំពង់ដំណើរការសំណើ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![បំពង់ដំណើរការសំណើ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ប្រភព៖ [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![គំរូភាពធន់ 3 ស្រទាប់](../diagrams/exported/resilience-3layers.svg)
+![គំរូភាពធន់ 3 ស្រទាប់](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ប្រភព៖ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ត្រូវបានភ្ជាប់ផងដែរពី
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) និងឯកសារយោងអំពីភាពធន់ក្នុង `CLAUDE.md`។

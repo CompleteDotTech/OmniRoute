@@ -15,7 +15,7 @@ Devin, Jules) ଦୀର୍ଘକାଳୀନ ଟାସ୍କ ଭାବେ ସଂ
 କାର୍ଯ୍ୟ ଏକକ, ଯାହାକୁ ସମ୍ପୂର୍ଣ୍ଣ ହେବାକୁ କିଛି ମିନିଟ୍ରୁ ଘଣ୍ଟା ପର୍ଯ୍ୟନ୍ତ ଲାଗିପାରେ, ଏହାର
 ଆର୍ଟିଫ୍ୟାକ୍ଟ ଭାବେ ଏକ Pull Request ସୃଷ୍ଟି ହୋଇପାରେ, ଏବଂ ଏହା ଅନୁସରଣକାରୀ ସନ୍ଦେଶ ସହିତ (କିଛି ପ୍ରଦାନକାରୀଙ୍କ କ୍ଷେତ୍ରରେ) ଯୋଜନା ଅନୁମୋଦନ ଗେଟ୍କୁ ସମର୍ଥନ କରେ।
 
-![Cloud Agent ଟାସ୍କର ଜୀବନଚକ୍ର](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent ଟାସ୍କର ଜୀବନଚକ୍ର](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ଉତ୍ସ: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

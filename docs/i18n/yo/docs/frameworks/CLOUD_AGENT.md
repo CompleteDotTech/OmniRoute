@@ -16,7 +16,7 @@ Iṣẹ́ Cloud Agent **kì í ṣe** ìparí chat déédéé. Ó jẹ́ ẹ̀ka
 tó lè gba láti ìṣẹ́jú dé wákàtí, tó lè ṣe Pull Request gẹ́gẹ́ bí
 artifact rẹ̀, tó sì ń ṣe àtìlẹ́yìn fún àwọn ìfiránṣẹ́ àfikún àti (nínú àwọn provider kan) àwọn ẹnu-ọ̀nà ìfọwọ́sí ètò.
 
-![Ìgbésí-ayé iṣẹ́ Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Ìgbésí-ayé iṣẹ́ Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Orísun: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

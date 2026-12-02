@@ -331,7 +331,7 @@ Faili za kiwango cha juu katika `src/lib/`:
 Hifadhidata ya SQLite ya singleton (`getDbInstance()` katika `core.ts`, uandishi wa WAL).
 **Usiwahi kuandika SQL ghafi katika routes au handlers** — pitia moduli hizi.
 
-![Muhtasari wa schema ya hifadhidata (majedwali makuu yaliyochaguliwa)](../diagrams/exported/db-schema-overview.svg)
+![Muhtasari wa schema ya hifadhidata (majedwali makuu yaliyochaguliwa)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Chanzo: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -712,7 +712,7 @@ Imepangwa katika folda ndogo 6 kulingana na madhumuni.
 
 ## 9. Bomba la Maombi (Muhtasari)
 
-![Bomba la maombi (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Bomba la maombi (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Chanzo: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

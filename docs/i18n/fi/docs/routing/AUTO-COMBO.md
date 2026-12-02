@@ -211,7 +211,7 @@ Alkuperäinen tässä dokumentoitu epäselvyys on kuvattu kohdissa [#7992](https
 
 Auto-Combo Engine valitsee dynaamisesti parhaan provider/model kullekin pyynnölle käyttämällä a** 16-tekijäinen pisteytystoiminto** (määritetty `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Oletuspainojen summa on `1.0`; mukautetut painot normalisoidaan uudelleen `normalizeScoringWeights()`:llä. Kahdella kuudestatoista — `cacheAffinity` ja `resetWindowAffinity` — on oletuspaino `0`; `reliability` sisältää `0` n `DEFAULT_WEIGHTS` :ssä, mutta `0.03` yleisissä paketeissa ja `0.04` `reliability-first`:ssa, ja `quality` kuljettaa `0.02` paketeissa (`0.03` `quality-first`:ssa): ne lasketaan silti jokaiselle ehdokkaalle, ja `cacheAffinity` portit oletusarvoisen paketin välimuistin deduplikoinnin pistemäärän ulkopuolella, kun taas s ei yksinkertaisesti äänestä, joten zer ei äänestä.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Lähde: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regeneroi `npm run docs:render-diagrams` kautta). Tiedostonimi on historiallinen; lähde ja renderöity kaavio näyttävät kaikki 16 `DEFAULT_WEIGHTS`:ssä ilmoitettua tekijää.
 

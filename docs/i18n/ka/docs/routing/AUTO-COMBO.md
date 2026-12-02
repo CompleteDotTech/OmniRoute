@@ -210,7 +210,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine დინამიურად ირჩევს საუკეთესო provider/model თითოეული მოთხოვნისთვის a** 16-ფაქტორიანი ქულის ფუნქცია** (განსაზღვრულია `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ში). ნაგულისხმევი წონები ჯამია `1.0`; საბაჟო წონები ხელახლა ნორმალიზდება `normalizeScoringWeights()` ით. თექვსმეტი — `cacheAffinity` და `resetWindowAffinity` — დან ორს აქვს ნაგულისხმევი წონა `0`; `reliability` ახორციელებს `0` `DEFAULT_WEIGHTS` ში, მაგრამ `0.03` ზოგად პაკეტებში და `0.04` ში `reliability-first` ში, და `quality` ატარებს `0.02` პაკეტებში (`0.03` in `quality-first`): ისინი მაინც გამოითვლება ყველა კანდიდატისთვის და `cacheAffinity` კარიბჭეებს ქეშის ამოღებას ქულის მიღმა, ასე რომ ნულოვანი ნაგულისხმევი ფაქტორები ნაგულისხმევად არ იღებენ ხმას.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > წყარო: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (regenerate via `npm run docs:render-diagrams`). ფაილის სახელი ისტორიულია; წყარო და გამოსახული დიაგრამა აჩვენებს `DEFAULT_WEIGHTS` ში გამოცხადებულ 16-ვე ფაქტორს.
 

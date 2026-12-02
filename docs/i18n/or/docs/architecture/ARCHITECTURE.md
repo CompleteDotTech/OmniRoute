@@ -87,11 +87,11 @@ v3.8.0 ପ୍ଲାଟଫର୍ମ ପାଇଁ ପ୍ରାମାଣିକ, ସ
 [`docs/diagrams/`](../diagrams/README.md)ରେ ରହିଛି। ଦିଗ୍ଦର୍ଶନ ପାଇଁ ତଳେ ଦୁଇଟି ପୁନଃପ୍ରଦର୍ଶିତ ହୋଇଛି;
 ଅନ୍ୟଗୁଡ଼ିକୁ ସେମାନଙ୍କ ଡୋମେନ୍-ନିର୍ଦ୍ଦିଷ୍ଟ ମାର୍ଗଦର୍ଶିକାରୁ ଲିଙ୍କ୍ କରାଯାଇଛି।
 
-![ଅନୁରୋଧ ପାଇପ୍ଲାଇନ୍ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![ଅନୁରୋଧ ପାଇପ୍ଲାଇନ୍ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ଉତ୍ସ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-ସ୍ତରୀୟ ସ୍ଥିତିସ୍ଥାପକତା ମଡେଲ୍](../diagrams/exported/resilience-3layers.svg)
+![3-ସ୍ତରୀୟ ସ୍ଥିତିସ୍ଥାପକତା ମଡେଲ୍](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ଉତ୍ସ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ଏହାକୁ
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) ଏବଂ `CLAUDE.md` ସ୍ଥିତିସ୍ଥାପକତା ସନ୍ଦର୍ଭରୁ ମଧ୍ୟ ଲିଙ୍କ୍ କରାଯାଇଛି।

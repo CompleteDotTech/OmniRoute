@@ -6,7 +6,7 @@
 
 OmniRoute üç farklı ancak birbiriyle ilişkili esneklik mekanizması vardır. Her birinin kapsamı ve amacı farklıdır. Yönlendirme davranışında hata ayıklarken bunları ayrı tutun.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Kaynak: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -737,7 +737,7 @@ toplamda en fazla 50 kural olabilir.
 OmniRoute'ta birbiriyle ilişkili ancak farklı üç geçici hata mekanizması vardır.
 Yönlendirme davranışında hata ayıklarken kapsamlarını ayrı tutun. Bir bakışta
 harita için
-[3 katmanlı dayanıklılık diyagramına](../diagrams/exported/resilience-3layers.svg)
+[3 katmanlı dayanıklılık diyagramına](../../../../diagrams/exported/resilience-3layers.svg)
 (kaynak: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 bakın.
 

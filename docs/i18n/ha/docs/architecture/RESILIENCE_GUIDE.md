@@ -6,7 +6,7 @@
 
 OmniRoute tana da hanyoyi daban-daban amma suna da alaƙa. Kowannensu yana da iyaka da manufa daban. Kiyaye su daban lokacin da za'a gyara halayen saɓo.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Source: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -744,7 +744,7 @@ ta rate alama ɗaya ce da quota da ta ƙare. Iyakokin gaskiya:
 
 OmniRoute yana da hanyoyi uku masu alaƙa amma daban-daban na magance gazawar wucin gadi. Riƙe
 fagen kowanne a daban lokacin warware halin tsara hanya. Duba
-[zane-zanen juriya na matakai 3](../diagrams/exported/resilience-3layers.svg)
+[zane-zanen juriya na matakai 3](../../../../diagrams/exported/resilience-3layers.svg)
 (tushe: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 don taswira da za a fahimta da wuri.
 

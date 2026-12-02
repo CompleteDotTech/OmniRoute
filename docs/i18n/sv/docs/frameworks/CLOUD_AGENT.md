@@ -16,7 +16,7 @@ En Cloud Agent-uppgift är **inte** en vanlig chattkomplettering. Det är en bes
 arbetsenhet i flera steg som kan ta allt från minuter till timmar, kan skapa en pull request som sin
 artefakt och stöder uppföljningsmeddelanden samt (hos vissa leverantörer) godkännandesteg för planer.
 
-![Livscykel för en Cloud Agent-uppgift](../diagrams/exported/cloud-agent-flow.svg)
+![Livscykel för en Cloud Agent-uppgift](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Källa: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

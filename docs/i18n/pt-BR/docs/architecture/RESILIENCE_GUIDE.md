@@ -6,7 +6,7 @@
 
 OmniRoute possui três mecanismos de resiliência distintos, mas relacionados. Cada um tem um escopo e propósito diferente. Mantenha-os separados ao depurar o comportamento de roteamento.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -866,7 +866,7 @@ sinal que uma cota esgotada. Limites honestos:
 
 A OmniRoute tem três mecanismos de falha temporária relacionados, porém distintos. Mantenha
 seus escopos separados ao depurar o comportamento de roteamento. Consulte o
-[diagrama de resiliência de 3 camadas](../diagrams/exported/resilience-3layers.svg)
+[diagrama de resiliência de 3 camadas](../../../../diagrams/exported/resilience-3layers.svg)
 (fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 para um mapa de visão rápida.
 

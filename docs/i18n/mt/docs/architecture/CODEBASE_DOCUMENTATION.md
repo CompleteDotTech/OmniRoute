@@ -317,7 +317,7 @@ Fajls tal-ogħla livell `src/lib/`:
 
 Singleton SQLite database (`getDbInstance()` in `core.ts`, WAL journaling).** Qatt tikteb SQL mhux maħdum fir-rotot jew handlers** — jgħaddu minn dawn il-moduli.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Sors: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Organizzati f’6 subfolders skont l-iskop.
 
 ## 9. Talba Pipeline (Sommarju)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sors: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

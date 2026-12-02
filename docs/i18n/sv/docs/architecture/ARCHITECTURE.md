@@ -87,11 +87,11 @@ Kanoniska, versionshanterade Mermaid-källor för v3.8.0-plattformen finns i
 [`docs/diagrams/`](../diagrams/README.md). Två återges nedan som orientering;
 resten länkas från sina domänspecifika guider.
 
-![Begärandepipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Begärandepipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Källa: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Resiliensmodell i tre lager](../diagrams/exported/resilience-3layers.svg)
+![Resiliensmodell i tre lager](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Källa: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — länkas även från
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) och resiliensreferensen i `CLAUDE.md`.

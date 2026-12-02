@@ -87,11 +87,11 @@ Ang mga kanonikal at kinokontrol ng bersyon na Mermaid source para sa platform n
 [`docs/diagrams/`](../diagrams/README.md). Dalawa ang muling ipinapakita sa ibaba bilang gabay;
 ang iba pa ay naka-link mula sa mga gabay na partikular sa kani-kanilang domain.
 
-![Pipeline ng request (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline ng request (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Source: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-layer na modelo ng resilience](../diagrams/exported/resilience-3layers.svg)
+![3-layer na modelo ng resilience](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Source: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — naka-link din mula sa
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) at sa reference ng resilience sa `CLAUDE.md`.

@@ -87,11 +87,11 @@ OmniRoute — це локальний шлюз маршрутизації та �
 [`docs/diagrams/`](../diagrams/README.md). Дві з них відтворено нижче для ознайомлення;
 решта доступні за посиланнями у відповідних тематичних посібниках.
 
-![Конвеєр запитів (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Конвеєр запитів (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Джерело: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Трирівнева модель відмовостійкості](../diagrams/exported/resilience-3layers.svg)
+![Трирівнева модель відмовостійкості](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Джерело: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — посилання також наведено в
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) і довіднику `CLAUDE.md` з відмовостійкості.

@@ -17,7 +17,7 @@ darba vienība, kuras izpilde var ilgt no dažām minūtēm līdz vairākām stu
 artefaktu var izveidot Pull Request un kura atbalsta turpmākus ziņojumus un (dažiem
 pakalpojumu sniedzējiem) plāna apstiprināšanas posmus.
 
-![Mākoņa aģenta uzdevuma dzīves cikls](../diagrams/exported/cloud-agent-flow.svg)
+![Mākoņa aģenta uzdevuma dzīves cikls](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Avots: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

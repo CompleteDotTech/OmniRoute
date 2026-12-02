@@ -87,11 +87,11 @@ Kanonični viri Mermaid z nadzorom različic za platformo v3.8.0 so v
 [`docs/diagrams/`](../diagrams/README.md). Spodaj sta za lažjo orientacijo prikazana dva;
 ostali so povezani iz vodnikov za posamezna področja.
 
-![Cevovod zahtev (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Cevovod zahtev (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Vir: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-slojni model odpornosti](../diagrams/exported/resilience-3layers.svg)
+![3-slojni model odpornosti](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Vir: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — povezava je na voljo tudi v
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) in referenci za odpornost v `CLAUDE.md`.

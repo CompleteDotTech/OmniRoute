@@ -87,11 +87,11 @@ Kanonické, verzované zdrojové soubory Mermaid pro platformu v3.8.0 se nacház
 [`docs/diagrams/`](../diagrams/README.md). Dva z nich jsou pro orientaci uvedeny níže;
 ostatní jsou odkazovány z příruček pro konkrétní oblasti.
 
-![Zpracování požadavku (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Zpracování požadavku (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Zdroj: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Třívrstvý model odolnosti](../diagrams/exported/resilience-3layers.svg)
+![Třívrstvý model odolnosti](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Zdroj: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — odkazuje na něj také
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) a referenční dokumentace k odolnosti v souboru `CLAUDE.md`.

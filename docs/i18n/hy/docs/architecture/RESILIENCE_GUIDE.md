@@ -6,7 +6,7 @@
 
 OmniRoute ունի երեք հստակ, բայց կապված ճկունության մեխանիզմներ: Յուրաքանչյուրն ունի տարբեր շրջանակ և նպատակ: Պահեք դրանք առանձին՝ երթուղային վարքագիծը վրիպազերծելիս:
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Աղբյուր՝ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -968,7 +968,7 @@ limiting) `status_429` կանոնի միջոցով դասակարգվում է �
 
 OmniRoute-ն ունի երեք փոխկապված, բայց տարբեր ժամանակավոր ձախողման մեխանիզմ։ Երթուղավորման
 պահվածքը վրիպազերծելիս պահեք դրանց շրջանակները առանձին։ Մի հայացքով ծանոթացման համար տես
-[3-շերտ կայունության դիագրամը](../diagrams/exported/resilience-3layers.svg)
+[3-շերտ կայունության դիագրամը](../../../../diagrams/exported/resilience-3layers.svg)
 (աղբյուր՝ [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))։
 
 ### Մատակարարի Circuit Breaker

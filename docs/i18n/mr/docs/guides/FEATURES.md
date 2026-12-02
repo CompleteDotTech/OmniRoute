@@ -53,7 +53,7 @@ AI प्रदाता कनेक्शन्स व्यवस्थाप
 
 OpenRouter कनेक्शन्स Advanced Settings मध्ये प्रत्येक कनेक्शनसाठी स्वतंत्र `preset` संग्रहित करू शकतात. तो सेट केलेला असल्यास, क्लायंटच्या विनंतीने स्वतःचा `preset` आधीच दिलेला नसेल तर OmniRoute तो OpenRouter च्या शीर्ष-स्तरीय विनंती फील्डच्या स्वरूपात पाठवते, उदाहरणार्थ `"preset": "email-copywriter"`.
 
-![प्रदाते डॅशबोर्ड](../screenshots/01-providers.png)
+![प्रदाते डॅशबोर्ड](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ OpenRouter कनेक्शन्स Advanced Settings मध्ये प्�
 - **संमिश्र स्तर क्रम** — `defaultTier -> fallbackTier` आता उच्च-स्तरीय कॉम्बो चरणांसाठी रनटाइम execution/fallback ऑर्डरवर प्रभाव टाकते
 - **सिस्टम प्रॉम्प्ट टेम्पलेट्स** — कॉम्बो `system_message` सर्व्हर-साइड `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` आणि `{{FINGERPRINT}}` प्लेसहोल्डर्सना समर्थन देते, पाठवण्याआधी प्रत्यक्ष-राउटेड लक्ष्यापासून विस्तारित. अनुमत आणि नॉन-रिकर्सिव्ह; अज्ञात प्लेसहोल्डर शाब्दिक राहतात; रिक्त मूल्ये रिक्त पर्यंत विस्तृत होतात; क्लायंट सिस्टम प्रॉम्प्ट्स कधीही पुन्हा लिहिल्या जात नाहीत. `{{FINGERPRINT}}` फिंगरप्रिंट-आधारित विनामूल्य प्रदात्यांसाठी पिन केलेले किंवा स्वयं-फिरवलेले फिंगरप्रिंट — सह निराकरण करते ते इतरत्र रिकामे करण्यासाठी विस्तारते (उदा. सिंगल-फिंगरप्रिंट कनेक्शन, नॉन-एफपी प्रदाते). विस्तारामध्ये मानक डिस्पॅच लूप, राउंड-रॉबिन आणि पिन केलेले संदर्भ-कॅशे सत्र समाविष्ट आहेत; फ्यूजन, अराजकता, पाइपलाइन आणि नेस्टेड-एक्झिक्युट स्ट्रॅटेजी अद्याप प्लेसहोल्डर्सचा विस्तार करत नाहीत.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ OpenRouter कनेक्शन्स Advanced Settings मध्ये प्�
 
 टोकन वापर, खर्चाचे अंदाज, क्रियाकलाप हीटमॅप्स, साप्ताहिक वितरण चार्ट्स आणि प्रत्येक प्रदात्यानुसार तपशीलवार विभागणीसह सर्वसमावेशक वापर विश्लेषण.
 
-![विश्लेषण डॅशबोर्ड](../screenshots/03-analytics.png)
+![विश्लेषण डॅशबोर्ड](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ OpenRouter कनेक्शन्स Advanced Settings मध्ये प्�
 
 रिअल-टाइम निरीक्षण: अपटाइम, मेमरी, आवृत्ती, लेटन्सी पर्सेंटाइल्स (p50/p95/p99), कॅशे आकडेवारी, प्रदाता सर्किट ब्रेकर स्थिती, सक्रिय कोटा-निरीक्षण केलेली सत्रे आणि कॉम्बो लक्ष्याचे आरोग्य.
 
-![आरोग्य डॅशबोर्ड](../screenshots/04-health.png)
+![आरोग्य डॅशबोर्ड](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ OpenRouter कनेक्शन्स Advanced Settings मध्ये प्�
 
 API भाषांतरांचे डीबगिंग करण्यासाठी चार मोड: **Playground** (स्वरूप परिवर्तक), **Chat Tester** (थेट विनंत्या), **Test Bench** (बॅच चाचण्या), आणि **Live Monitor** (रिअल-टाइम प्रवाह).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ API भाषांतरांचे डीबगिंग करण्या�
 - **लवचिकता** — दर-मर्यादा सातत्य, सर्किट ब्रेकर ट्यूनिंग, बंदी घातलेली खाती स्वयंचलितपणे अक्षम करणे, प्रदाता कालबाह्यता निरीक्षण, **Context Relay** हस्तांतरण मर्यादा आणि सारांश मॉडेल संरचना, प्रत्येक प्रदात्यासाठी 429 वर्गीकरण व `useUpstream429BreakerHints` टॉगल, मॉडेल कूलडाउन
 - **प्रगत** — संरचना अधिलिखित करणे, संरचना ऑडिट ट्रेल, फॉलबॅक अवनती मोड, Responses API साठी पार्श्वभूमी मोड अवनती
 
-![Settings Dashboard](../screenshots/06-settings.png)
+![Settings Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ API भाषांतरांचे डीबगिंग करण्या�
 
 AI कोडिंग साधनांसाठी एका क्लिकमध्ये संरचना: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor आणि Factory Droid. स्वयंचलित संरचना लागू करणे/रीसेट करणे, कनेक्शन प्रोफाइल्स आणि मॉडेल मॅपिंग यांचा समावेश आहे.
 
-![CLI Tools Dashboard](../screenshots/07-cli-tools.png)
+![CLI Tools Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ dashboard वरून images, videos आणि music तयार करा. Op
 
 provider, model, account आणि API key नुसार filtering सह रिअल-टाइम request logging. Status codes, token usage, latency आणि response तपशील दाखवते.
 
-![वापर नोंदी](../screenshots/08-usage.png)
+![वापर नोंदी](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ provider, model, account आणि API key नुसार filtering सह र�
 
 क्षमता-विभागणीसह तुमचा एकत्रित API endpoint: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations आणि नोंदणीकृत API keys. Remote access साठी Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel आणि cloud proxy समर्थन उपलब्ध आहे.
 
-![Endpoint Dashboard](../screenshots/09-endpoint.png)
+![Endpoint Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -332,7 +332,7 @@ v1/
 پایگاهدادهٔ SQLite تکنمونهای (`getDbInstance()` در `core.ts`، با ثبت وقایع WAL).
 **هرگز در routeها یا handlerها SQL خام ننویسید** — از این ماژولها استفاده کنید.
 
-![نمای کلی شِمای پایگاهداده (جدولهای اصلی منتخب)](../diagrams/exported/db-schema-overview.svg)
+![نمای کلی شِمای پایگاهداده (جدولهای اصلی منتخب)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > منبع: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -715,7 +715,7 @@ bin/
 
 ## ۹. خط لولهٔ درخواست (خلاصه)
 
-![خط لولهٔ درخواست (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![خط لولهٔ درخواست (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > منبع: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

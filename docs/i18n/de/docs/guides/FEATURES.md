@@ -53,7 +53,7 @@ Verwalte Verbindungen zu KI-Anbietern: OAuth-Anbieter (Claude Code, Codex), API-
 
 OpenRouter-Verbindungen können in den erweiterten Einstellungen pro Verbindung ein `preset` speichern. Wenn es festgelegt ist, sendet OmniRoute dieses als OpenRouter-Anforderungsfeld auf oberster Ebene, zum Beispiel `"preset": "email-copywriter"`, sofern die Client-Anfrage nicht bereits ein eigenes `preset` enthält.
 
-![Anbieter-Dashboard](../screenshots/01-providers.png)
+![Anbieter-Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Aktuelle Combo-Verbesserungen:
 - **Reihenfolge der zusammengesetzten Ebenen** — `defaultTier -> fallbackTier` beeinflusst jetzt die Laufzeit execution/fallback Reihenfolge für Kombinationsschritte der obersten Ebene
 - **Vorlagen für Systemaufforderungen** — Combo `system_message` unterstützt serverseitige Platzhalter `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` und `{{FINGERPRINT}}`, erweitert vom tatsächlich weitergeleiteten Ziel direkt vor dem Versand. Auf der Zulassungsliste und nicht rekursiv; unbekannte Platzhalter bleiben wörtlich; leere Werte werden zu leer erweitert; Client-Systemaufforderungen werden nie neu geschrieben. `{{FINGERPRINT}}` wird nur für fingerabdruckbasierte kostenlose Anbieter mit einem angehefteten oder automatisch gedrehten Fingerabdruck aufgelöst. — wird an anderer Stelle erweitert (z. B. Single-Fingerprint-Verbindungen, Nicht-FP-Anbieter). Die Erweiterung umfasst die Standard-Dispatch-Loop-, Round-Robin- und angehefteten Kontext-Cache-Sitzungen. Fusions-, Chaos-, Pipeline- und Nested-Execute-Strategien erweitern Platzhalter noch nicht.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Aktuelle Combo-Verbesserungen:
 
 Umfassende Nutzungsanalysen mit Token-Verbrauch, Kostenschätzungen, Aktivitäts-Heatmaps, Diagrammen zur wöchentlichen Verteilung und Aufschlüsselungen nach Anbieter.
 
-![Analyse-Dashboard](../screenshots/03-analytics.png)
+![Analyse-Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Umfassende Nutzungsanalysen mit Token-Verbrauch, Kostenschätzungen, Aktivitäts
 
 Echtzeitüberwachung: Betriebszeit, Arbeitsspeicher, Version, Latenzperzentile (p50/p95/p99), Cache-Statistiken, Zustände der Provider-Circuit-Breaker, aktive Sitzungen mit Kontingentüberwachung und Zustand der Kombinationsziele.
 
-![Systemzustands-Dashboard](../screenshots/04-health.png)
+![Systemzustands-Dashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Echtzeitüberwachung: Betriebszeit, Arbeitsspeicher, Version, Latenzperzentile (
 
 Vier Modi zum Debuggen von API-Übersetzungen: **Playground** (Formatkonverter), **Chat-Tester** (Live-Anfragen), **Testumgebung** (Batch-Tests) und **Live-Monitor** (Echtzeit-Stream).
 
-![Übersetzungs-Playground](../screenshots/05-translator.png)
+![Übersetzungs-Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Umfassender Einstellungsbereich mit **7 Registerkarten**:
 - **Ausfallsicherheit** — Persistenz von Ratenbegrenzungen, Feinabstimmung des Leistungsschalters, automatisches Deaktivieren gesperrter Konten, Überwachung des Ablaufdatums von Anbietern, Übergabeschwellenwert für **Context Relay** und Konfiguration des Zusammenfassungsmodells, anbieterspezifische 429-Klassifizierung und Schalter `useUpstream429BreakerHints`, Modell-Abklingzeiten
 - **Erweitert** — Konfigurationsüberschreibungen, Konfigurationsprüfpfad, Fallback-Herabstufungsmodus, Herabstufung des Hintergrundmodus für die Responses API
 
-![Einstellungs-Dashboard](../screenshots/06-settings.png)
+![Einstellungs-Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Umfassender Einstellungsbereich mit **7 Registerkarten**:
 
 Ein-Klick-Konfiguration für KI-Programmierwerkzeuge: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor und Factory Droid. Bietet automatisiertes Anwenden und Zurücksetzen der Konfiguration, Verbindungsprofile und Modellzuordnungen.
 
-![CLI-Werkzeug-Dashboard](../screenshots/07-cli-tools.png)
+![CLI-Werkzeug-Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Erzeugen Sie Bilder, Videos und Musik über das Dashboard. Unterstützt OpenAI, 
 
 Echtzeitprotokollierung von Anforderungen mit Filterung nach Anbieter, Modell, Konto und API-Schlüssel. Zeigt Statuscodes, Token-Nutzung, Latenz und Antwortdetails an.
 
-![Nutzungsprotokolle](../screenshots/08-usage.png)
+![Nutzungsprotokolle](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Echtzeitprotokollierung von Anforderungen mit Filterung nach Anbieter, Modell, K
 
 Ihr einheitlicher API-Endpunkt mit einer Aufschlüsselung der Funktionen: Chat Completions, Responses API, Embeddings, Bilderzeugung, Reranking, Audiotranskription, Text-to-Speech, Moderationen und registrierte API-Schlüssel. Für den Remotezugriff werden Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel und Cloud-Proxy-Unterstützung angeboten.
 
-![Endpunkt-Dashboard](../screenshots/09-endpoint.png)
+![Endpunkt-Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

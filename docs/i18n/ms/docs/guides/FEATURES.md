@@ -53,7 +53,7 @@ Urus sambungan penyedia AI: penyedia OAuth (Claude Code, Codex), penyedia kunci 
 
 Sambungan OpenRouter boleh menyimpan `preset` bagi setiap sambungan dalam Tetapan Lanjutan. Apabila ditetapkan, OmniRoute menghantarnya sebagai medan permintaan peringkat teratas OpenRouter, contohnya `"preset": "email-copywriter"`, melainkan permintaan klien telah membekalkan `preset` sendiri.
 
-![Papan Pemuka Penyedia](../screenshots/01-providers.png)
+![Papan Pemuka Penyedia](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Penambahbaikan kombo terkini:
 - **Susunan peringkat komposit** — `defaultTier -> fallbackTier` kini mempengaruhi urutan execution/fallback masa jalan untuk langkah kombo peringkat atas
 - **Templat gesaan sistem** — combo `system_message` menyokong ruang letak bahagian pelayan `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` dan `{{FINGERPRINT}}`, dikembangkan daripada sasaran yang dihalakan betul-betul sebelum penghantaran. Disenarai dibenarkan dan bukan rekursif; ruang letak yang tidak diketahui kekal literal; nilai kosong berkembang kepada kosong; gesaan sistem pelanggan tidak pernah ditulis semula. `{{FINGERPRINT}}` menyelesaikan hanya untuk penyedia percuma berasaskan cap jari dengan cap jari yang disematkan atau diputar secara automatik — ia mengembang untuk mengosongkan tempat lain (cth sambungan cap jari tunggal, pembekal bukan fp). Pengembangan meliputi sesi gelung penghantaran standard, round-robin dan sesi cache konteks yang disematkan; gabungan, huru-hara, saluran paip dan strategi laksana bersarang belum mengembangkan ruang letak lagi.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Penambahbaikan kombo terkini:
 
 Analitik penggunaan yang menyeluruh dengan penggunaan token, anggaran kos, peta haba aktiviti, carta taburan mingguan, dan pecahan mengikut penyedia.
 
-![Papan Pemuka Analitik](../screenshots/03-analytics.png)
+![Papan Pemuka Analitik](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Analitik penggunaan yang menyeluruh dengan penggunaan token, anggaran kos, peta 
 
 Pemantauan masa nyata: masa aktif, memori, versi, persentil kependaman (p50/p95/p99), statistik cache, keadaan pemutus litar penyedia, sesi aktif yang dipantau kuotanya, dan kesihatan sasaran kombo.
 
-![Papan Pemuka Kesihatan](../screenshots/04-health.png)
+![Papan Pemuka Kesihatan](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Pemantauan masa nyata: masa aktif, memori, versi, persentil kependaman (p50/p95/
 
 Empat mod untuk menyahpepijat terjemahan API: **Ruang Uji** (penukar format), **Penguji Sembang** (permintaan langsung), **Bangku Ujian** (ujian berkelompok), dan **Pemantau Langsung** (strim masa nyata).
 
-![Ruang Uji Penterjemah](../screenshots/05-translator.png)
+![Ruang Uji Penterjemah](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Panel tetapan menyeluruh dengan **7 tab**:
 - **Ketahanan** — Pengekalan had kadar, penalaan pemutus litar, nyahaktif automatik akaun yang dilarang, pemantauan tamat tempoh penyedia, ambang penyerahan **Penyampai Konteks** dan konfigurasi model ringkasan, pengelasan 429 bagi setiap penyedia serta togol `useUpstream429BreakerHints`, tempoh bertenang model
 - **Lanjutan** — Penggantian konfigurasi, jejak audit konfigurasi, mod penurunan taraf sandaran, penurunan taraf mod latar belakang untuk Responses API
 
-![Papan Pemuka Tetapan](../screenshots/06-settings.png)
+![Papan Pemuka Tetapan](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Panel tetapan menyeluruh dengan **7 tab**:
 
 Konfigurasi satu klik untuk alat pengekodan AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor dan Factory Droid. Menampilkan penggunaan/penetapan semula konfigurasi secara automatik, profil sambungan dan pemetaan model.
 
-![Papan Pemuka Alat CLI](../screenshots/07-cli-tools.png)
+![Papan Pemuka Alat CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Jana imej, video dan muzik daripada papan pemuka. Menyokong OpenAI, xAI, Togethe
 
 Pengelogan permintaan masa nyata dengan penapisan mengikut penyedia, model, akaun dan kunci API. Memaparkan kod status, penggunaan token, kependaman dan butiran respons.
 
-![Log Penggunaan](../screenshots/08-usage.png)
+![Log Penggunaan](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Pengelogan permintaan masa nyata dengan penapisan mengikut penyedia, model, akau
 
 Titik akhir API bersepadu anda dengan pecahan keupayaan: Pelengkapan Sembang, API Respons, Pembenaman, Penjanaan Imej, Penyusunan Semula Kedudukan, Transkripsi Audio, Teks-ke-Pertuturan, Penyederhanaan dan kunci API berdaftar. Sokongan Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel dan proksi awan tersedia untuk akses jauh.
 
-![Papan Pemuka Titik Akhir](../screenshots/09-endpoint.png)
+![Papan Pemuka Titik Akhir](../../../../screenshots/09-endpoint.png)
 
 ---
 

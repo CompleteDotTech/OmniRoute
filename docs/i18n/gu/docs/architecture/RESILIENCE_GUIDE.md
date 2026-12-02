@@ -6,7 +6,7 @@
 
 OmniRoute પાસે ત્રણ અલગ પરંતુ સંબંધિત સ્થિતિસ્થાપકતા પદ્ધતિઓ છે. દરેકનો એક અલગ અવકાશ અને હેતુ છે. રૂટીંગ વર્તનને ડીબગ કરતી વખતે તેમને અલગ રાખો.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > સ્ત્રોત: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -685,7 +685,7 @@ case-insensitive substring છે, ક્યારેય RegExp નહીં, �
 
 OmniRoute પાસે ત્રણ સંબંધિત પણ અલગ અસ્થાયી-નિષ્ફળતા મિકેનિઝમ છે. રાઉટિંગ વર્તન ડીબગ કરતી વખતે
 તેમની અવધિ અલગ રાખો. એક નજરે સમજાય એવો નકશો માટે
-[3-લેયર રેઝિલિયન્સ ડાયાગ્રામ](../diagrams/exported/resilience-3layers.svg)
+[3-લેયર રેઝિલિયન્સ ડાયાગ્રામ](../../../../diagrams/exported/resilience-3layers.svg)
 (સોર્સ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 જુઓ.
 

@@ -87,11 +87,11 @@ Kanonische, versionskontrollierte Mermaid-Quelldateien für die Plattform v3.8.0
 [`docs/diagrams/`](../diagrams/README.md). Zwei davon sind zur Orientierung unten wiedergegeben;
 die übrigen sind in den jeweiligen domänenspezifischen Leitfäden verlinkt.
 
-![Anfrage-Pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Anfrage-Pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Quelle: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Dreischichtiges Resilienzmodell](../diagrams/exported/resilience-3layers.svg)
+![Dreischichtiges Resilienzmodell](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Quelle: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ebenfalls verlinkt in
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) und der Resilienzreferenz in `CLAUDE.md`.

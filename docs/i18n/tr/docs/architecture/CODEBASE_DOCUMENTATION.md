@@ -332,7 +332,7 @@ gruplandırır.
 Singleton SQLite veritabanı (`core.ts` içindeki `getDbInstance()`, WAL günlükleme).
 **Route'larda veya işleyicilerde hiçbir zaman ham SQL yazmayın** — bu modüller üzerinden ilerleyin.
 
-![Veritabanı şeması genel görünümü (seçilmiş temel tablolar)](../diagrams/exported/db-schema-overview.svg)
+![Veritabanı şeması genel görünümü (seçilmiş temel tablolar)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Kaynak: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -716,7 +716,7 @@ Amaca göre 6 alt klasör halinde düzenlenmiştir.
 
 ## 9. İstek Hattı (Özet)
 
-![İstek hattı (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![İstek hattı (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Kaynak: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

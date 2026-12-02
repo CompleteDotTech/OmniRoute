@@ -9,7 +9,7 @@
 
 OmniRoute ir maršrutu apzinoša autorizācijas cauruļvads, kas aizsargā katru API pieprasījumu. Klasifikācija ir **deterministiska** un **slēgta kļūmes gadījumā** — viss, ko nevar klasificēt, nonāk kā `MANAGEMENT` un prasa sesiju vai pārvaldības līmeņa pilnvaru. Šī lapa izskaidro modeli inženieriem, kas uztur maršrutus vai izstrādā jaunus galapunktus.
 
-![Autorizācijas cauruļvads (3 maršrutu klases + politikas novērtēšana)](../diagrams/exported/authz-pipeline.svg)
+![Autorizācijas cauruļvads (3 maršrutu klases + politikas novērtēšana)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Avots: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

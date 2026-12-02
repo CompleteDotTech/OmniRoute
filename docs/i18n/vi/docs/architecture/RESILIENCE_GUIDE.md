@@ -6,7 +6,7 @@
 
 OmniRoute có ba cơ chế phục hồi riêng biệt nhưng có liên quan với nhau. Mỗi cơ chế có phạm vi và mục đích khác nhau. Hãy tách biệt chúng khi gỡ lỗi hành vi định tuyến.
 
-![mô hình phục hồi 3 lớp](../diagrams/exported/resilience-3layers.svg)
+![mô hình phục hồi 3 lớp](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Nguồn: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -858,7 +858,7 @@ cooldown cho nhóm IP. Các giới hạn thực tế:
 
 OmniRoute có ba cơ chế xử lý lỗi tạm thời liên quan nhưng khác biệt nhau. Hãy giữ
 phạm vi của chúng tách biệt khi gỡ lỗi hành vi định tuyến. Xem
-[sơ đồ resilience 3 lớp](../diagrams/exported/resilience-3layers.svg)
+[sơ đồ resilience 3 lớp](../../../../diagrams/exported/resilience-3layers.svg)
 (nguồn: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 để có bản đồ tổng quan nhanh.
 

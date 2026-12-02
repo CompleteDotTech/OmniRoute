@@ -16,7 +16,7 @@ O sarcină Cloud Agent **nu** este o completare obișnuită de chat. Este o unit
 care poate dura de la câteva minute la câteva ore, poate produce un Pull Request drept
 artefact și acceptă mesaje ulterioare și (în cazul unor furnizori) puncte de control pentru aprobarea planului.
 
-![Ciclul de viață al sarcinii Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Ciclul de viață al sarcinii Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Sursă: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

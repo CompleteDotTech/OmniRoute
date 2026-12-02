@@ -15,7 +15,7 @@ Cloud Agent ટાસ્ક નિયમિત ચેટ કમ્પ્લી�
 એકમ છે, જેને પૂર્ણ થવામાં મિનિટોથી લઈને કલાકો લાગી શકે છે, જે તેના
 આર્ટિફેક્ટ તરીકે Pull Request બનાવી શકે છે અને ફોલો-અપ સંદેશાઓ તથા (કેટલાક પ્રદાતાઓમાં) પ્લાન મંજૂરી ગેટ્સને સપોર્ટ કરે છે.
 
-![Cloud Agent ટાસ્ક જીવનચક્ર](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent ટાસ્ક જીવનચક્ર](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > સ્રોત: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -87,11 +87,11 @@ v3.8.0 പ്ലാറ്റ്ഫോമിനായുള്ള കാനോന
 [`docs/diagrams/`](../diagrams/README.md)-ൽ ലഭ്യമാണ്. അവയിൽ രണ്ടെണ്ണം പരിചയത്തിനായി താഴെ പുനഃസൃഷ്ടിച്ചിരിക്കുന്നു;
 ബാക്കിയുള്ളവ അതത് ഡൊമെയ്ൻ-നിർദ്ദിഷ്ട ഗൈഡുകളിൽ നിന്ന് ലിങ്ക് ചെയ്തിരിക്കുന്നു.
 
-![അഭ്യർത്ഥന പൈപ്പ്ലൈൻ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![അഭ്യർത്ഥന പൈപ്പ്ലൈൻ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > സോഴ്സ്: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-ലെയർ പ്രതിരോധശേഷി മോഡൽ](../diagrams/exported/resilience-3layers.svg)
+![3-ലെയർ പ്രതിരോധശേഷി മോഡൽ](../../../../diagrams/exported/resilience-3layers.svg)
 
 > സോഴ്സ്: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — കൂടാതെ
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md)-ൽ നിന്നും `CLAUDE.md` പ്രതിരോധശേഷി റഫറൻസിൽ നിന്നും ലിങ്ക് ചെയ്തിരിക്കുന്നു.

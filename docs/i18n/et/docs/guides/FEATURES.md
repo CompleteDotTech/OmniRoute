@@ -53,7 +53,7 @@ Halda AI-teenusepakkujate ühendusi: OAuth-teenusepakkujad (Claude Code, Codex),
 
 OpenRouteri ühendused saavad hoida iga ühenduse kohta eraldi `preset` väärtust jaotises Advanced Settings. Kui see on määratud, saadab OmniRoute selle OpenRouteri ülataseme päringuväljana, näiteks `"preset": "email-copywriter"`, välja arvatud juhul, kui kliendipäring on juba enda `preset` väärtuse edastanud.
 
-![Teenusepakkujate juhtpaneel](../screenshots/01-providers.png)
+![Teenusepakkujate juhtpaneel](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Viimased kombineeritud täiustused:
 - **Komposiittasandi tellimine** — `defaultTier -> fallbackTier` mõjutab nüüd tipptaseme kombineeritud sammude käitusaja execution/fallback järjekorda
 - **Süsteemiviipade mallid** — combo `system_message` toetab serveripoolseid `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` ja `{{FINGERPRINT}}` kohahoidjaid, mida laiendatakse tegelikult marsruuditud sihtmärgist vahetult enne saatmist. Lubatud ja mitterekursiivne; tundmatud kohatähed jäävad sõnasõnaliseks; tühjad väärtused laienevad tühjaks; kliendisüsteemi viipasid ei kirjutata kunagi ümber. `{{FINGERPRINT}}` lahendab ainult sõrmejäljepõhiste tasuta pakkujate jaoks, kellel on kinnitatud või automaatselt pööratud sõrmejälg — see laieneb mujal tühjaks (nt ühe sõrmejäljega ühendused, mitte-fp pakkujad). Laiendus hõlmab standardset väljasaatmistsüklit, ümbertöötlemist ja kinnitatud konteksti vahemälu seansse; fusioon, kaos, konveier ja pesastatud käivitamise strateegiad ei laienda veel kohahoidjaid.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Viimased kombineeritud täiustused:
 
 Terviklik kasutusanalüütika koos tokenite tarbimise, kuluhinnangute, tegevuse soojuskaartide, nädalaste jaotusgraafikute ja teenusepakkuja-põhiste ülevaadetega.
 
-![Analüütika juhtpaneel](../screenshots/03-analytics.png)
+![Analüütika juhtpaneel](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Terviklik kasutusanalüütika koos tokenite tarbimise, kuluhinnangute, tegevuse 
 
 Reaalajas jälgimine: töövalmisolek, mälu, versioon, latentsuse protsentiilid (p50/p95/p99), puhverstatistika, teenusepakkuja katkestuslüliti olekud, aktiivsed kvoodijälgimisega seansid ja kombo sihtmärkide tervis.
 
-![Terviseandmete juhtpaneel](../screenshots/04-health.png)
+![Terviseandmete juhtpaneel](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Reaalajas jälgimine: töövalmisolek, mälu, versioon, latentsuse protsentiilid
 
 Neli režiimi API tõlgete silumiseks: **Mängu ala** (vormingu teisendaja), **Vestluse testija** (reaalajas päringud), **Testimispink** (partii testid) ja **Reaalajajälgija** (reaalajas voog).
 
-![Tõlkemängu ala](../screenshots/05-translator.png)
+![Tõlkemängu ala](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Põhjalik seadete paneel **7 vahekaardiga**:
 - **Vastupidavus** — Kiirusepiirangu püsivus, katkestusjuhi (circuit breaker) häälestus, keelatud kontode automaatne väljalülitamine, pakkuja aegumise jälgimine, **Context Relay** üleandmise lävi ja kokkuvõtte mudeli konfiguratsioon, pakkuja-põhine 429 klassifitseerimine ja `useUpstream429BreakerHints` lüliti, mudeli jahtumisajad
 - **Täpsem** — Konfiguratsiooni ülekirjutused, konfiguratsiooni auditijälg, varuvalikute alandamise režiim, taustarežiimi alandamine Responses API jaoks
 
-![Seadete töölaud](../screenshots/06-settings.png)
+![Seadete töölaud](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Põhjalik seadete paneel **7 vahekaardiga**:
 
 Ühe klikiga konfiguratsioon AI koodimistööriistadele: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor ja Factory Droid. Sisaldab automatiseeritud konfiguratsiooni rakendamist/lähtestamist, ühendusprofiile ja mudeli kaardistamist.
 
-![CLI tööriistade töölaud](../screenshots/07-cli-tools.png)
+![CLI tööriistade töölaud](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Genereeri pilte, videoid ja muusikat otse töölaualt (dashboard). Toetab OpenAI
 
 Reaalajas päringute logimine filtreerimisega pakkuja, mudeli, konto ja API võtme järgi. Näitab olekukoode, tokenite kasutust, latentsust ja vastuse üksikasju.
 
-![Usage Logs](../screenshots/08-usage.png)
+![Usage Logs](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Reaalajas päringute logimine filtreerimisega pakkuja, mudeli, konto ja API võt
 
 Teie ühtne API lõpp-punkt koos võimaluste jaotusega: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations ja registreeritud API võtmed. Kaugjuurdepääsu jaoks on saadaval Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel ja pilveproksi tugi.
 
-![Endpoint Dashboard](../screenshots/09-endpoint.png)
+![Endpoint Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

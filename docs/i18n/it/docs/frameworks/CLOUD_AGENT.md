@@ -16,7 +16,7 @@ Un'attività di un agente cloud **non** è un normale completamento di chat. È 
 persistente e articolata in più passaggi, che può richiedere da minuti a ore, può produrre una Pull Request come
 artefatto e supporta messaggi di follow-up e, per alcuni provider, passaggi di approvazione del piano.
 
-![Ciclo di vita di un'attività di un agente cloud](../diagrams/exported/cloud-agent-flow.svg)
+![Ciclo di vita di un'attività di un agente cloud](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Fonte: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

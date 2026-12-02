@@ -191,7 +191,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine သည် a ကိုအသုံးပြု၍ တောင်းဆိုမှုတစ်ခုစီအတွက် အကောင်းဆုံး provider/model dynamically ရွေးချယ်သည်။** 16-အချက် အမှတ်ပေး လုပ်ဆောင်ချက်** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` တွင် သတ်မှတ်ထားသည်။ မူရင်းအလေးသည် `1.0` သို့ ပေါင်းလဒ်ဖြစ်သည် ; စိတ်ကြိုက်အလေးချိန်များကို `normalizeScoringWeights()` ဖြင့် ပြန်လည်သတ်မှတ်ထားသည်။ တစ်ဆယ့်ခြောက် — `cacheAffinity` နှင့် `resetWindowAffinity` — နှစ်ခုသည် `0`၏ ပုံသေအလေးချိန်ကို သယ်ဆောင်သည်။ `reliability` `DEFAULT_WEIGHTS` တွင် `0` သယ်ဆောင်သော်လည်း `0.03` generic packs နှင့် `reliability-first` တွင် `0.04` ၊ `quality` `0.02` packs ထဲတွင် သယ်ဆောင်သည် (`0.03` in `quality-first`): ၎င်းတို့ကို ကိုယ်စားလှယ်တိုင်းအတွက် တွက်ချက်နေဆဲဖြစ်ပြီး `cacheAffinity` gates သည် အမှတ်အပြင်ဘက်တွင် prompt-cache deduplication ဖြစ်သောကြောင့် zero-default Factors များသည် ပုံမှန်အားဖြင့် မဲမပေးရပါ။
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > အရင်းအမြစ်- [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` မှတဆင့် ပြန်ထုတ်သည် )။ ဖိုင်အမည်သည် သမိုင်းဝင်ဖြစ်သည်။ အရင်းအမြစ်နှင့် ပြန်ဆိုထားသည့် ပုံကြမ်းသည် `DEFAULT_WEIGHTS` တွင် ကြေညာထားသော အချက် 16 လုံးကို ပြသည်။
 

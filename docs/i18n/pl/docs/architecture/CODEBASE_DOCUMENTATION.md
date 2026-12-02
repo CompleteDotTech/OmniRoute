@@ -324,7 +324,7 @@ Pliki najwyższego poziomu w `src/lib/`:
 
 Baza danych Singleton SQLite (`getDbInstance()` w `core.ts`, dziennikowanie WAL ).** Nigdy nie zapisuj surowego SQL w trasach lub procedurach obsługi** — przejdź przez te moduły.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > źródło: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -607,7 +607,7 @@ Podzielony według przeznaczenia na 6 podfolderów.
 
 ## 9. Potok żądania (podsumowanie)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > źródło: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

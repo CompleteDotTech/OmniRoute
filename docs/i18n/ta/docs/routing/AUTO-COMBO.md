@@ -191,7 +191,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ஆட்டோ-காம்போ எஞ்சின் ஒவ்வொரு கோரிக்கைக்கும் ஒரு சிறந்த provider/model பயன்படுத்தி மாறும் வகையில் தேர்ந்தெடுக்கிறது** 16-காரணி மதிப்பெண் செயல்பாடு** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` இல் வரையறுக்கப்பட்டுள்ளது). இயல்புநிலை எடைகளின் கூட்டுத்தொகை `1.0`; தனிப்பயன் எடைகள் `normalizeScoringWeights()` ஆல் மறுசீரமைக்கப்படுகின்றன. பதினாறு — `cacheAffinity` மற்றும் `resetWindowAffinity` — இல் இரண்டு `0` இன் இயல்பு எடையைக் கொண்டுள்ளன; `reliability` `DEFAULT_WEIGHTS` இல் `0` கொண்டு செல்கிறது, ஆனால் `0.03` பொதுவான தொகுப்புகளில் மற்றும் `reliability-first` இல் `0.04`, மற்றும் `quality` பேக்குகளில் `0.02` கொண்டுள்ளது (`0.03` இல் `quality-first`): அவை இன்னும் ஒவ்வொரு வேட்பாளருக்கும் கணக்கிடப்படுகின்றன, மேலும் `cacheAffinity` கேட்கள் ப்ராம்ப்ட்-கேச் டியூப்லிகேஷன் மூலம் மதிப்பெண்ணுக்கு வெளியே உள்ள காரணிகளைக் குறைக்காது. செய்ய.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ஆதாரம்: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` வழியாக மீண்டும் உருவாக்கவும்). கோப்பு பெயர் வரலாற்று ரீதியானது; `DEFAULT_WEIGHTS` இல் அறிவிக்கப்பட்ட அனைத்து 16 காரணிகளையும் ஆதாரம் மற்றும் காண்பிக்கப்பட்ட வரைபடம் காட்டுகிறது.
 

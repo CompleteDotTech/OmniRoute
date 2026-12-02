@@ -53,7 +53,7 @@
 
 Οι συνδέσεις OpenRouter μπορούν να αποθηκεύουν ένα `preset` ανά σύνδεση στις Ρυθμίσεις για Προχωρημένους. Όταν οριστεί, το OmniRoute το αποστέλλει ως πεδίο κορυφαίου επιπέδου του αιτήματος OpenRouter, για παράδειγμα `"preset": "email-copywriter"`, εκτός αν το αίτημα του πελάτη έχει ήδη παρέχει το δικό του `preset`.
 
-![Providers Dashboard](../screenshots/01-providers.png)
+![Providers Dashboard](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@
 - **Παραγγελία σύνθετης βαθμίδας** — `defaultTier -> fallbackTier` επηρεάζει πλέον τη σειρά execution/fallback χρόνου εκτέλεσης για σύνθετα βήματα ανώτατου επιπέδου
 - **Πρότυπα προτροπών συστήματος** — combo `system_message` υποστηρίζει σύμβολα κράτησης θέσης `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` και `{{FINGERPRINT}}` από την πλευρά του διακομιστή, επεκταμένα από τον πραγματικά δρομολογημένο στόχο ακριβώς πριν από την αποστολή. Επιτρεπόμενη και μη επαναλαμβανόμενη. Τα άγνωστα σύμβολα κράτησης θέσης παραμένουν κυριολεκτικά. κενές τιμές επεκτείνονται σε κενές. Οι προτροπές συστήματος πελάτη δεν ξαναγράφονται ποτέ. `{{FINGERPRINT}}` επιλύεται μόνο για δωρεάν παρόχους που βασίζονται σε δακτυλικά αποτυπώματα με καρφιτσωμένο ή αυτόματα περιστρεφόμενο δακτυλικό αποτύπωμα — το οποίο επεκτείνεται για να αδειάσει αλλού (π.χ. συνδέσεις με ένα δακτυλικό αποτύπωμα, παρόχους χωρίς fp). Η επέκταση καλύπτει τις τυπικές περιόδους σύνδεσης βρόχου αποστολής, κυκλικής ανάλυσης και καρφιτσωμένης κρυφής μνήμης περιβάλλοντος. Οι στρατηγικές σύντηξης, χάους, διοχέτευσης και ένθετης εκτέλεσης δεν επεκτείνουν ακόμη τα σύμβολα κράτησης θέσης.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@
 
 Ολοκληρωμένα analytics χρήσης με κατανάλωση token, εκτιμήσεις κόστους, χάρτες θερμότητας δραστηριότητας, γραφήματα εβδομαδιαίας κατανομής και αναλυτικά στοιχεία ανά πάροχο.
 
-![Analytics Dashboard](../screenshots/03-analytics.png)
+![Analytics Dashboard](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@
 
 Παρακολούθηση σε πραγματικό χρόνο: uptime, μνήμη, έκδοση, εκατοστημόρια καθυστέρησης (p50/p95/p99), στατιστικά cache, καταστάσεις circuit breaker παρόχων, ενεργές συνεδρίες με παρακολούθηση quota και υγεία στόχου combo.
 
-![Health Dashboard](../screenshots/04-health.png)
+![Health Dashboard](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@
 
 Τέσσερις λειτουργίες για αποσφαλμάτωση μεταφράσεων API: **Playground** (μετατροπέας μορφής), **Chat Tester** (ζωντανά αιτήματα), **Test Bench** (μαζικές δοκιμές) και **Live Monitor** (ροή σε πραγματικό χρόνο).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@
 - **Resilience** — Διατήρηση ορίου ρυθμού, ρύθμιση circuit breaker, αυτόματη απενεργοποίηση αποκλεισμένων λογαριασμών, παρακολούθηση λήξης παρόχου, κατώφλι παράδοσης **Context Relay** και διαμόρφωση μοντέλου περίληψης, ταξινόμηση 429 ανά πάροχο & εναλλαγή `useUpstream429BreakerHints`, ψύξη μοντέλων
 - **Advanced** — Παρακάμψεις διαμόρφωσης, ίχνος ελέγχου διαμόρφωσης, λειτουργία υποβάθμισης fallback, υποβάθμιση λειτουργίας παρασκηνίου για Responses API
 
-![Settings Dashboard](../screenshots/06-settings.png)
+![Settings Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@
 
 Διαμόρφωση με ένα κλικ για εργαλεία κωδικοποίησης AI: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor και Factory Droid. Διαθέτει αυτοματοποιημένη εφαρμογή/επαναφορά ρυθμίσεων, προφίλ σύνδεσης και αντιστοίχιση μοντέλων.
 
-![CLI Tools Dashboard](../screenshots/07-cli-tools.png)
+![CLI Tools Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -229,7 +229,7 @@
 
 Καταγραφή αιτημάτων σε πραγματικό χρόνο με φιλτράρισμα ανά πάροχο, μοντέλο, λογαριασμό και κλειδί API. Εμφανίζει κωδικούς κατάστασης, χρήση token, καθυστέρηση και λεπτομέρειες απόκρισης.
 
-![Usage Logs](../screenshots/08-usage.png)
+![Usage Logs](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -237,7 +237,7 @@
 
 Το ενοποιημένο τελικό σημείο API σας με ανάλυση δυνατοτήτων: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations και καταχωρημένα κλειδιά API. Διατίθεται υποστήριξη Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel και cloud proxy για απομακρυσμένη πρόσβαση.
 
-![Endpoint Dashboard](../screenshots/09-endpoint.png)
+![Endpoint Dashboard](../../../../screenshots/09-endpoint.png)
 
 ---
 

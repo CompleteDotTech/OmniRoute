@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ଅଟୋ-କମ୍ବୋ ଇଞ୍ଜିନ୍ ଗତିଶୀଳ ଭାବରେ a ବ୍ୟବହାର କରି ପ୍ରତ୍ୟେକ ଅନୁରୋଧ ପାଇଁ ସର୍ବୋତ୍ତମ provider/model ଚୟନ କରେ।** 16-ଫ୍ୟାକ୍ଟର୍ ସ୍କୋରିଂ ଫଙ୍କସନ୍।** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ରେ ବ୍ୟାଖ୍ୟା କରାଯାଇଛି) ଡିଫଲ୍ଟ ଓଜନ ରାଶି `1.0`; କଷ୍ଟମ୍ ଓଜନ `normalizeScoringWeights()` ଦ୍ୱାରା ପୁନ orn ନିର୍ମାଣ କରାଯାଏ। ଷୋହଳ — `cacheAffinity` ଏବଂ `resetWindowAffinity` — ମଧ୍ୟରୁ ଦୁଇଟି `0` ର ଏକ ଡିଫଲ୍ଟ ଓଜନ ବହନ କରେ; `reliability` `DEFAULT_WEIGHTS` ରେ `0` ବହନ କରେ କିନ୍ତୁ ଜେନେରିକ୍ ପ୍ୟାକ୍ ରେ `0.03` ଏବଂ `reliability-first` ରେ `0.04`, ଏବଂ `quality` ପ୍ୟାକ୍ ରେ `0.02` ବହନ କରେ (`0.03` in `quality-first`): ସେଗୁଡ଼ିକ ଏପର୍ଯ୍ୟନ୍ତ ପ୍ରତ୍ୟେକ ପ୍ରାର୍ଥୀଙ୍କ ପାଇଁ ଗଣନା କରାଯାଇଥାଏ, ଏବଂ `cacheAffinity` ଗେଟ୍ ସ୍କୋର ବାହାରେ ପ୍ରମ୍ପ୍ଟ-କ୍ୟାଚ୍ ଡିପ୍ଲିକେସନ୍, ତେଣୁ ପ୍ୟାକ୍ ଗୁଡିକ ଶୂନ-ଡିଫଲ୍ଟ କାରକଗୁଡିକ ଡିଫଲ୍ଟ ଭାବରେ ଭୋଟ୍ କରନ୍ତି ନାହିଁ।
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ଉତ୍ସ: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` ମାଧ୍ୟମରେ ପୁନ ener ନିର୍ମାଣ)। ଫାଇଲନାମ historical ତିହାସିକ; ଉତ୍ସ ଏବଂ ରେଣ୍ଡେଡ୍ ଚିତ୍ର `DEFAULT_WEIGHTS` ରେ ଘୋଷିତ ସମସ୍ତ 16 ଟି କାରଣ ଦର୍ଶାଏ।
 

@@ -214,7 +214,7 @@ Lihat [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) dan [#7111]
 
 Mesin Kombo Otomatis secara dinamis memilih provider/model terbaik untuk setiap permintaan menggunakan a** Fungsi penilaian 16 faktor** (didefinisikan dalam `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Bobot default berjumlah `1.0`; bobot khusus dinormalisasi ulang oleh `normalizeScoringWeights()`. Dua dari enam belas — `cacheAffinity` dan `resetWindowAffinity` — memiliki bobot default `0`; `reliability` membawa `0` dalam `DEFAULT_WEIGHTS` tetapi `0.03` dalam paket generik dan `0.04` dalam `reliability-first`, dan `quality` membawa `0.02` dalam paket (`0.03` dalam `quality-first`): mereka masih dihitung untuk setiap kandidat, dan `cacheAffinity` membuka deduplikasi cache cepat di luar skor, sehingga faktor default nol tidak memilih secara default sementara paket melakukannya.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Sumber: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (dibuat ulang melalui `npm run docs:render-diagrams`). Nama file bersifat historis; sumber dan diagram yang dirender menunjukkan 16 faktor yang dinyatakan dalam `DEFAULT_WEIGHTS`.
 

@@ -16,7 +16,7 @@ Jukumu la Cloud Agent **si** ukamilishaji wa kawaida wa gumzo. Ni kitengo cha ka
 ambacho kinaweza kuchukua dakika hadi saa, kinaweza kutoa Pull Request kama
 artifact yake, na kinaauni ujumbe wa ufuatiliaji pamoja na (kwa baadhi ya watoa huduma) hatua za kuidhinisha mpango.
 
-![Mzunguko wa maisha wa jukumu la Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Mzunguko wa maisha wa jukumu la Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Chanzo: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

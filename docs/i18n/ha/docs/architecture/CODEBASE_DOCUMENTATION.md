@@ -330,7 +330,7 @@ Fayilolin matakin sama a cikin `src/lib/`:
 Rumbun bayanan SQLite guda ɗaya (`getDbInstance()` a cikin `core.ts`, tare da rubutun WAL).
 **Kada a taɓa rubuta raw SQL a cikin routes ko handlers** — a bi ta waɗannan modules.
 
-![Bayanin tsarin rumbun bayanai (zaɓaɓɓun manyan tebura)](../diagrams/exported/db-schema-overview.svg)
+![Bayanin tsarin rumbun bayanai (zaɓaɓɓun manyan tebura)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Tushe: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -711,7 +711,7 @@ An tsara su zuwa manyan fayiloli 6 bisa ga manufarsu.
 
 ## 9. Bututun Buƙata (Taƙaice)
 
-![Bututun buƙata (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Bututun buƙata (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Madogara: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

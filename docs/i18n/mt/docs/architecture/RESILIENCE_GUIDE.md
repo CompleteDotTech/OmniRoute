@@ -6,7 +6,7 @@
 
 OmniRoute għandha tliet mekkaniżmi ta’ reżiljenza distinti iżda relatati. Kull wieħed għandu skop u skop differenti. Żommhom separati meta tiddibaggja l-imġieba tar-rotot.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sors: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -715,7 +715,7 @@ f'perjodu ta' tkessiħ. Limiti realistiċi:
 
 OmniRoute għandu tliet mekkaniżmi relatati iżda distinti ta' falliment temporanju. Żomm
 l-ambitu tagħhom separat meta tkun qed tagħmel debugging tal-imġiba tar-routing. Ara d-
-[diagramma tar-reżiljenza b'3 saffi](../diagrams/exported/resilience-3layers.svg)
+[diagramma tar-reżiljenza b'3 saffi](../../../../diagrams/exported/resilience-3layers.svg)
 (sors: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 għal mappa ta' ħarsa malajr.
 

@@ -17,7 +17,7 @@ s više koraka koja može potrajati od nekoliko minuta do nekoliko sati, može p
 povlačenje (Pull Request) kao svoj artefakt te podržava naknadne poruke i (kod nekih pružatelja)
 kontrolne točke za odobravanje plana.
 
-![Životni ciklus zadatka Cloud Agenta](../diagrams/exported/cloud-agent-flow.svg)
+![Životni ciklus zadatka Cloud Agenta](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Izvor: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

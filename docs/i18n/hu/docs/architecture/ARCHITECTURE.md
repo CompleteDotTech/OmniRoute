@@ -87,11 +87,11 @@ A v3.8.0 platform kanonikus, verziókövetett Mermaid-forrásai a
 [`docs/diagrams/`](../diagrams/README.md) könyvtárban találhatók. A tájékozódás megkönnyítésére kettőt alább is bemutatunk;
 a többi a saját szakterületéhez tartozó útmutatóból érhető el.
 
-![Kérésfeldolgozási folyamat (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Kérésfeldolgozási folyamat (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Forrás: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Háromrétegű rezilienciamodell](../diagrams/exported/resilience-3layers.svg)
+![Háromrétegű rezilienciamodell](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Forrás: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — hivatkozás található rá továbbá a
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) fájlban és a `CLAUDE.md` rezilienciával kapcsolatos referenciájában.

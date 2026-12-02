@@ -53,7 +53,7 @@ Dhibiti miunganisho ya watoa huduma za AI: watoa huduma wa OAuth (Claude Code, C
 
 Miunganisho ya OpenRouter inaweza kuhifadhi `preset` maalumu kwa kila muunganisho katika Mipangilio ya Kina. Ikiwekwa, OmniRoute huituma kama sehemu ya kiwango cha juu ya ombi la OpenRouter, kwa mfano `"preset": "email-copywriter"`, isipokuwa ombi la mteja tayari limetoa `preset` yake yenyewe.
 
-![Dashibodi ya Watoa Huduma](../screenshots/01-providers.png)
+![Dashibodi ya Watoa Huduma](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Maboresho ya hivi majuzi ya mchanganyiko:
 - **Kuagiza kwa kiwango cha mchanganyiko** — `defaultTier -> fallbackTier` sasa huathiri mpangilio wa execution/fallback wa wakati wa utekelezaji kwa hatua za kiwango cha juu cha mchanganyiko
 - **Violezo vya arifa za mfumo** — combo `system_message` inaauni vishika nafasi vya upande wa seva `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` na `{{FINGERPRINT}}`, iliyopanuliwa kutoka kwa lengo la kulia lililoelekezwa kabla ya kutumwa. Zilizoruhusiwa na zisizo za kujirudia; vishika nafasi visivyojulikana hukaa halisi; maadili tupu hupanuka hadi tupu; Vidokezo vya mfumo wa mteja haziandikwi tena. `{{FINGERPRINT}}` hutatuliwa kwa watoa huduma bila malipo kulingana na alama za vidole na alama ya vidole iliyobandikwa au inayozungushwa kiotomatiki — inapanuka hadi kuwa tupu mahali pengine (km miunganisho ya alama ya kidole kimoja, watoa huduma wasio wa fp). Upanuzi unajumuisha kitanzi cha kawaida cha utumaji, mzunguko-robin, na vipindi vya akiba ya muktadha uliobandikwa; fusion, machafuko, bomba na mikakati ya kutekeleza nested haipanui vishika nafasi bado.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Maboresho ya hivi majuzi ya mchanganyiko:
 
 Takwimu za kina za matumizi zenye matumizi ya tokeni, makadirio ya gharama, ramani za joto za shughuli, chati za mgawanyo wa kila wiki, na uchanganuzi kwa kila mtoa huduma.
 
-![Dashibodi ya Takwimu](../screenshots/03-analytics.png)
+![Dashibodi ya Takwimu](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Takwimu za kina za matumizi zenye matumizi ya tokeni, makadirio ya gharama, rama
 
 Ufuatiliaji wa wakati halisi: muda wa uendeshaji, kumbukumbu, toleo, asilimia za ucheleweshaji (p50/p95/p99), takwimu za akiba, hali za vivunja mzunguko vya watoa huduma, vipindi vinavyotumika vinavyofuatiliwa viwango vya matumizi, na afya ya malengo ya michanganyiko.
 
-![Dashibodi ya Afya](../screenshots/04-health.png)
+![Dashibodi ya Afya](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Ufuatiliaji wa wakati halisi: muda wa uendeshaji, kumbukumbu, toleo, asilimia za
 
 Hali nne za kutatua hitilafu za tafsiri za API: **Mazingira ya Majaribio** (kigeuzi cha umbizo), **Kijaribu Gumzo** (maombi ya moja kwa moja), **Benchi la Majaribio** (majaribio ya kundi), na **Kifuatiliaji cha Moja kwa Moja** (mtiririko wa wakati halisi).
 
-![Mazingira ya Majaribio ya Kitafsiri](../screenshots/05-translator.png)
+![Mazingira ya Majaribio ya Kitafsiri](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Paneli ya mipangilio ya kina yenye **vichupo 7**:
 - **Ustahimilivu** — Udumishaji wa vikomo vya kiwango, urekebishaji wa circuit breaker, uzimaji kiotomatiki wa akaunti zilizopigwa marufuku, ufuatiliaji wa muda wa kuisha kwa watoa huduma, kiwango cha ukabidhishaji cha **Context Relay** na usanidi wa modeli ya muhtasari, uainishaji wa 429 kwa kila mtoa huduma na kibadilishaji cha `useUpstream429BreakerHints`, vipindi vya kupumzisha modeli
 - **Mahiri** — Ubatilishaji wa usanidi, historia ya ukaguzi wa usanidi, hali ya upunguzaji wa fallback, upunguzaji wa hali ya chinichini kwa Responses API
 
-![Dashibodi ya Mipangilio](../screenshots/06-settings.png)
+![Dashibodi ya Mipangilio](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Paneli ya mipangilio ya kina yenye **vichupo 7**:
 
 Usanidi wa kubofya mara moja kwa zana za AI za uandishi wa msimbo: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor, na Factory Droid. Inajumuisha uwekaji/uwekaji upya wa usanidi kiotomatiki, wasifu wa miunganisho, na ulinganishaji wa modeli.
 
-![Dashibodi ya Zana za CLI](../screenshots/07-cli-tools.png)
+![Dashibodi ya Zana za CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Zalisha picha, video na muziki kutoka kwenye dashibodi. Inatumia OpenAI, xAI, To
 
 Uwekaji kumbukumbu wa maombi katika muda halisi wenye uchujaji kwa mtoa huduma, modeli, akaunti na ufunguo wa API. Huonyesha misimbo ya hali, matumizi ya tokeni, muda wa kusubiri na maelezo ya majibu.
 
-![Kumbukumbu za Matumizi](../screenshots/08-usage.png)
+![Kumbukumbu za Matumizi](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Uwekaji kumbukumbu wa maombi katika muda halisi wenye uchujaji kwa mtoa huduma, 
 
 Endpoint yako iliyounganishwa ya API yenye uchanganuzi wa uwezo: Ukamilishaji wa Gumzo, Responses API, Embeddings, Uzalishaji wa Picha, Upangaji Upya, Unukuzi wa Sauti, Ubadilishaji wa Maandishi kuwa Usemi, Ukaguzi wa Maudhui na funguo za API zilizosajiliwa. Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel na proksi ya wingu zinapatikana kwa ufikiaji wa mbali.
 
-![Dashibodi ya Endpoint](../screenshots/09-endpoint.png)
+![Dashibodi ya Endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

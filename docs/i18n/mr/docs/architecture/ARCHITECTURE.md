@@ -87,11 +87,11 @@ v3.8.0 प्लॅटफॉर्मसाठीचे अधिकृत, आ�
 [`docs/diagrams/`](../diagrams/README.md) मध्ये आहेत. संदर्भासाठी त्यांपैकी दोन खाली पुन्हा दिले आहेत;
 उर्वरित आकृत्यांच्या लिंक त्यांच्या डोमेन-विशिष्ट मार्गदर्शिकांमध्ये दिल्या आहेत.
 
-![विनंती पाइपलाइन (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![विनंती पाइपलाइन (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > स्रोत: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-स्तरीय लवचिकता मॉडेल](../diagrams/exported/resilience-3layers.svg)
+![3-स्तरीय लवचिकता मॉडेल](../../../../diagrams/exported/resilience-3layers.svg)
 
 > स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — याची लिंक
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) आणि `CLAUDE.md` मधील लवचिकता संदर्भामध्येही दिली आहे.

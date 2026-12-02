@@ -211,7 +211,7 @@ Lihat [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) dan [#7111]
 
 Enjin Auto-Combo memilih penyedia/model terbaik secara dinamik bagi setiap permintaan menggunakan **fungsi pemarkahan 16 faktor** (ditakrifkan dalam `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Pemberat lalai berjumlah `1.0`; pemberat tersuai dinormalkan semula oleh `normalizeScoringWeights()`. Dua daripada enam belas faktor — `cacheAffinity` dan `resetWindowAffinity` — mempunyai pemberat lalai `0`; `reliability` mempunyai nilai `0` dalam `DEFAULT_WEIGHTS` tetapi `0.03` dalam pek generik dan `0.04` dalam `reliability-first`, manakala `quality` mempunyai nilai `0.02` dalam pek (`0.03` dalam `quality-first`): kesemuanya masih dikira untuk setiap calon, dan `cacheAffinity` mengawal deduplikasi cache gesaan di luar skor, jadi faktor yang lalai kepada sifar tidak mengundi secara lalai, manakala pek menggunakannya.
 
-![Pemarkahan Auto-Combo 16 faktor](../diagrams/exported/auto-combo-scoring.svg)
+![Pemarkahan Auto-Combo 16 faktor](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Sumber: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (jana semula melalui `npm run docs:render-diagrams`). Nama fail ini adalah berdasarkan sejarah; sumber dan rajah yang dirender menunjukkan kesemua 16 faktor yang diisytiharkan dalam `DEFAULT_WEIGHTS`.
 

@@ -53,7 +53,7 @@ Yapay zekâ sağlayıcı bağlantılarını yönetin: OAuth sağlayıcıları (C
 
 OpenRouter bağlantıları, Advanced Settings bölümünde bağlantı başına bir `preset` saklayabilir. Ayarlandığında OmniRoute bunu OpenRouter üst düzey istek alanı olarak gönderir; örneğin `"preset": "email-copywriter"`. Ancak istemci isteği kendi `preset` değerini zaten sağladıysa bu değer gönderilmez.
 
-![Sağlayıcılar Panosu](../screenshots/01-providers.png)
+![Sağlayıcılar Panosu](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Son kombo iyileştirmeleri:
 - **Bileşik katman sıralaması** — `defaultTier -> fallbackTier` artık üst düzey birleşik adımlar için çalışma zamanı execution/fallback sırasını etkiliyor
 - **Sistem istemi şablonları** — açılan `system_message` sevkıyattan hemen önce gerçekte yönlendirilen hedeften genişletilen sunucu tarafı `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` ve `{{FINGERPRINT}}` yer tutucularını destekler. İzin verilenler listesinde yer alan ve yinelenmeyen; bilinmeyen yer tutucular gerçek anlamda kalır; boş değerler boş değerlere genişler; istemci sistemi istemleri hiçbir zaman yeniden yazılmaz. `{{FINGERPRINT}}` yalnızca sabitlenmiş veya otomatik olarak döndürülmüş parmak izine sahip parmak izi tabanlı ücretsiz sağlayıcılar için çözümlenir — başka yerlerde boşalacak şekilde genişler (örn. tek parmak izi bağlantıları, fp olmayan sağlayıcılar). Genişletme, standart gönderme döngüsünü, hepsini bir kez denemeyi ve sabitlenmiş bağlam önbellek oturumlarını kapsar; füzyon, kaos, ardışık düzen ve iç içe yürütme stratejileri henüz yer tutucuları genişletmiyor.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Son kombo iyileştirmeleri:
 
 Token tüketimi, maliyet tahminleri, etkinlik ısı haritaları, haftalık dağılım grafikleri ve sağlayıcı bazında dökümler içeren kapsamlı kullanım analizleri.
 
-![Analiz Panosu](../screenshots/03-analytics.png)
+![Analiz Panosu](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Token tüketimi, maliyet tahminleri, etkinlik ısı haritaları, haftalık dağ�
 
 Gerçek zamanlı izleme: çalışma süresi, bellek, sürüm, gecikme yüzdelikleri (p50/p95/p99), önbellek istatistikleri, sağlayıcı devre kesici durumları, kota izlenen etkin oturumlar ve kombo hedefi sağlığı.
 
-![Sistem Sağlığı Panosu](../screenshots/04-health.png)
+![Sistem Sağlığı Panosu](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Gerçek zamanlı izleme: çalışma süresi, bellek, sürüm, gecikme yüzdelikl
 
 API çevirilerinde hata ayıklamak için dört mod: **Deneme Alanı** (biçim dönüştürücü), **Sohbet Test Aracı** (canlı istekler), **Test Tezgâhı** (toplu testler) ve **Canlı İzleyici** (gerçek zamanlı akış).
 
-![Çevirmen Deneme Alanı](../screenshots/05-translator.png)
+![Çevirmen Deneme Alanı](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Tüm kontrol paneli için özelleştirilebilir renk temaları. 7 hazır renkten 
 - **Dayanıklılık** — Hız sınırı kalıcılığı, devre kesici ayarlama, yasaklanan hesapları otomatik olarak devre dışı bırakma, sağlayıcı süre sonu izleme, **Bağlam Aktarımı** devir eşiği ve özet modeli yapılandırması, sağlayıcı başına 429 sınıflandırması ve `useUpstream429BreakerHints` seçeneği, model bekleme süreleri
 - **Gelişmiş** — Yapılandırma geçersiz kılmaları, yapılandırma denetim izi, geri dönüş indirgeme modu, Responses API için arka plan modu indirgemesi
 
-![Ayarlar Kontrol Paneli](../screenshots/06-settings.png)
+![Ayarlar Kontrol Paneli](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Tüm kontrol paneli için özelleştirilebilir renk temaları. 7 hazır renkten 
 
 Yapay zekâ kodlama araçları için tek tıklamayla yapılandırma: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor ve Factory Droid. Otomatik yapılandırma uygulama/sıfırlama, bağlantı profilleri ve model eşleme özelliklerini içerir.
 
-![CLI Araçları Kontrol Paneli](../screenshots/07-cli-tools.png)
+![CLI Araçları Kontrol Paneli](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Kontrol panelinden görseller, videolar ve müzik oluşturun. OpenAI, xAI, Toget
 
 Sağlayıcıya, modele, hesaba ve API anahtarına göre filtreleme özellikli gerçek zamanlı istek günlükleri. Durum kodlarını, token kullanımını, gecikme süresini ve yanıt ayrıntılarını gösterir.
 
-![Kullanım Günlükleri](../screenshots/08-usage.png)
+![Kullanım Günlükleri](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Sağlayıcıya, modele, hesaba ve API anahtarına göre filtreleme özellikli ge
 
 Yetenek dökümüyle birlikte birleşik API uç noktanız: Sohbet Tamamlamaları, Responses API, Embeddings, Görsel Oluşturma, Yeniden Sıralama, Ses Transkripsiyonu, Metinden Konuşmaya, Moderasyonlar ve kayıtlı API anahtarları. Uzaktan erişim için Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel ve bulut proxy desteği mevcuttur.
 
-![Uç Nokta Kontrol Paneli](../screenshots/09-endpoint.png)
+![Uç Nokta Kontrol Paneli](../../../../screenshots/09-endpoint.png)
 
 ---
 

@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 సింగిల్టన్ SQLite డేటాబేస్ ( `core.ts` లో`getDbInstance()`, WAL జర్నలింగ్).** రూట్లు లేదా హ్యాండ్లర్లలో ఎప్పుడూ ముడి SQL వ్రాయవద్దు** — ఈ మాడ్యూళ్ల ద్వారా వెళుతుంది.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > మూలం: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. అభ్యర్థన పైప్లైన్ (సారాంశం)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > మూలం: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

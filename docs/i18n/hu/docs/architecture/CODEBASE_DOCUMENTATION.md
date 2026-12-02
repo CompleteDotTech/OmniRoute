@@ -317,7 +317,7 @@ Legfelső szintű fájlok a `src/lib/`:
 
 Singleton SQLite adatbázis (`getDbInstance()` in `core.ts`, WAL naplózás).** Soha ne írjon nyers SQL az útvonalakba vagy a kezelőkbe** — átmegy ezeken a modulokon.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Forrás: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -602,7 +602,7 @@ Rendeltetés szerint 6 almappába rendezve.
 
 ## 9. Igénylési folyamat (összefoglaló)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Forrás: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

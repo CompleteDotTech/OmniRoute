@@ -16,7 +16,7 @@ clients ஒரு prompt + repo URL-ஐச் சமர்ப்பித்த�
 எடுத்துக்கொள்ளக்கூடிய, நீடித்த, பல-படி வேலை அலகாகும்; இதன் artifact-ஆக ஒரு Pull Request-ஐ உருவாக்க முடியும்,
 மேலும் இது follow-up messages மற்றும் (சில providers-இல்) plan approval gates ஆகியவற்றை ஆதரிக்கிறது.
 
-![Cloud Agent பணி வாழ்க்கைச் சுழற்சி](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent பணி வாழ்க்கைச் சுழற்சி](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ஆதாரம்: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

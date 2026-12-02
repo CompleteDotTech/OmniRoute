@@ -193,7 +193,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 अटो-कम्बो इन्जिनले गतिशील रूपमा प्रत्येक अनुरोधको लागि उत्तम provider/model चयन गर्दछ** 16-कारक स्कोरिङ प्रकार्य** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` मा परिभाषित)। पूर्वनिर्धारित वजनको योगफल `1.0`; अनुकूलन वजनहरू `normalizeScoringWeights()` द्वारा पुन: सामान्यीकरण गरिएको छ। सोह्र मध्ये दुई — `cacheAffinity` र `resetWindowAffinity` — मा `0` को पूर्वनिर्धारित वजन हुन्छ; `reliability` `DEFAULT_WEIGHTS` मा `0` बोक्छ तर `0.03` जेनेरिक प्याकहरूमा र `reliability-first` मा `0.04`, र `quality` `0.02` प्याकहरूमा बोक्छ (`0.03` मा `quality-first`): तिनीहरू अझै पनि प्रत्येक उम्मेद्वारको लागि गणना गरिन्छ, र `cacheAffinity` गेट्सले प्रोम्प्ट-क्यास डिडुप्लिकेशन गर्दा तथ्याङ्कहरू भन्दा बाहिर नपुग्दा मतहरू डिडप्लिकेशनमा मात्र होइन। प्याक गर्छ।
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > स्रोत: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` मार्फत पुन: उत्पन्न)। फाइलनाम ऐतिहासिक छ; स्रोत र रेन्डर गरिएको रेखाचित्रले `DEFAULT_WEIGHTS` मा घोषित सबै 16 कारकहरू देखाउँछ।
 

@@ -9,7 +9,7 @@
 
 OmniRoute'il on marsruuditundlik autoriseerimistorustik, mis valvab iga API päringut. Klassifikatsioon on **deterministlik** ja **fail-closed** — kõik, mida ei saa klassifitseerida, lõpeb `MANAGEMENT`ina ja nõuab seanssi või haldustaseme tokenit. See leht selgitab mudelit inseneridele, kes hooldavad marsruute või kujundavad uusi lõpp-punkte.
 
-![AuthZ torustik (3 marsruudiklassi + poliitika hindamine)](../diagrams/exported/authz-pipeline.svg)
+![AuthZ torustik (3 marsruudiklassi + poliitika hindamine)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Allikas: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

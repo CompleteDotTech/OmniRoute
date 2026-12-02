@@ -16,7 +16,7 @@ APIanna a bhaineann go sonrach leis an soláthraí.
 a d'fhéadfadh nóiméid nó uaireanta a thógáil, a d'fhéadfadh Iarratas Tarraingthe a tháirgeadh mar a
 dhéantán, agus a thacaíonn le teachtaireachtaí leantacha agus (i gcás roinnt soláthraithe) geataí formheasa pleananna.
 
-![Saolré thasc Gníomhaire Néil](../diagrams/exported/cloud-agent-flow.svg)
+![Saolré thasc Gníomhaire Néil](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Foinse: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

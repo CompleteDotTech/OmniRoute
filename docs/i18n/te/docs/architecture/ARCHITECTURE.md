@@ -87,11 +87,11 @@ v3.8.0 ప్లాట్ఫారమ్కు సంబంధించిన �
 [`docs/diagrams/`](../diagrams/README.md)లో ఉన్నాయి. అవగాహన కోసం వాటిలో రెండింటిని క్రింద పునరుత్పత్తి చేశాము;
 మిగిలినవి వాటి డొమైన్-నిర్దిష్ట మార్గదర్శకాల నుండి లింక్ చేయబడ్డాయి.
 
-![అభ్యర్థన పైప్లైన్ (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![అభ్యర్థన పైప్లైన్ (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > మూలం: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-పొరల స్థితిస్థాపకత నమూనా](../diagrams/exported/resilience-3layers.svg)
+![3-పొరల స్థితిస్థాపకత నమూనా](../../../../diagrams/exported/resilience-3layers.svg)
 
 > మూలం: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — ఇది
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) మరియు `CLAUDE.md` స్థితిస్థాపకత సూచన నుండి కూడా లింక్ చేయబడింది.

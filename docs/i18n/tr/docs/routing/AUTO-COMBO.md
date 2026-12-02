@@ -228,7 +228,7 @@ Burada belgelenen ilk karışıklık için
 
 Auto-Combo Engine, her istek için en iyi provider/model dinamik olarak seçer.** 16 faktörlü puanlama işlevi** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` tanımlıdır). Varsayılan ağırlıkların toplamı `1.0`; özel ağırlıklar `normalizeScoringWeights()` tarafından yeniden normalleştirilir. On altı — `cacheAffinity` ve `resetWindowAffinity` — ikisi varsayılan olarak `0` ağırlığını taşır; `reliability` `DEFAULT_WEIGHTS` `0` taşır, ancak genel paketlerde `0.03` ve `reliability-first` `0.04` ve `quality`, paketlerde `0.02` taşır (`0.03` `quality-first`): bunlar hâlâ her aday için hesaplanır ve `cacheAffinity` kapıları, puanın dışında istem-önbellek tekilleştirmesini gerçekleştirir; dolayısıyla sıfır varsayılan faktörler, paketler oy verirken varsayılan olarak oy vermez.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Kaynak: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` aracılığıyla yeniden oluşturun). Dosya adı tarihseldir; kaynak ve oluşturulan diyagram `DEFAULT_WEIGHTS` bildirilen 16 faktörün tamamını gösterir.
 

@@ -53,7 +53,7 @@ Gerencie conexões com provedores de IA: provedores OAuth (Claude Code, Codex), 
 
 As conexões do OpenRouter podem armazenar um `preset` por conexão nas Configurações Avançadas. Quando definido, o OmniRoute o envia como o campo de nível superior da solicitação do OpenRouter, por exemplo, `"preset": "email-copywriter"`, a menos que a solicitação do cliente já tenha fornecido seu próprio `preset`.
 
-![Painel de Provedores](../screenshots/01-providers.png)
+![Painel de Provedores](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Melhorias recentes no combo:
 - **Ordenação de camadas compostas** — `defaultTier -> fallbackTier` agora influencia a ordem execution/fallback do tempo de execução para etapas combinadas de nível superior
 - **Modelos de prompt do sistema** — combo `system_message` suporta espaços reservados `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` e `{{FINGERPRINT}}` do lado do servidor, expandidos a partir do destino realmente roteado logo antes do envio. Lista de permissões e não recursiva; espaços reservados desconhecidos permanecem literais; valores vazios expandem para vazios; os prompts do sistema cliente nunca são reescritos. `{{FINGERPRINT}}` resolve apenas para provedores gratuitos baseados em impressão digital com uma impressão digital fixada ou girada automaticamente. — ele se expande para vazio em outro lugar (por exemplo, conexões de impressão digital única, provedores não-FP). A expansão cobre o loop de despacho padrão, round-robin e sessões de cache de contexto fixadas; As estratégias de fusão, caos, pipeline e execução aninhada ainda não expandem os espaços reservados.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Melhorias recentes no combo:
 
 Análises abrangentes de uso, com consumo de tokens, estimativas de custo, mapas de calor de atividade, gráficos de distribuição semanal e detalhamentos por provedor.
 
-![Painel de Análises](../screenshots/03-analytics.png)
+![Painel de Análises](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Análises abrangentes de uso, com consumo de tokens, estimativas de custo, mapas
 
 Monitoramento em tempo real: tempo de atividade, memória, versão, percentis de latência (p50/p95/p99), estatísticas de cache, estados do circuit breaker dos provedores, sessões ativas com monitoramento de cota e integridade dos destinos dos combos.
 
-![Painel de Integridade](../screenshots/04-health.png)
+![Painel de Integridade](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Monitoramento em tempo real: tempo de atividade, memória, versão, percentis de
 
 Quatro modos para depurar traduções da API: **Playground** (conversor de formatos), **Testador de Chat** (solicitações ao vivo), **Bancada de Testes** (testes em lote) e **Monitor ao Vivo** (fluxo em tempo real).
 
-![Playground do Tradutor](../screenshots/05-translator.png)
+![Playground do Tradutor](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Painel abrangente de configurações com **7 abas**:
 - **Resiliência** — Persistência de limites de taxa, ajuste do disjuntor, desativação automática de contas banidas, monitoramento da expiração de provedores, limite de transferência do **Context Relay** e configuração do modelo de resumo, classificação de erros 429 por provedor e opção `useUpstream429BreakerHints`, períodos de espera dos modelos
 - **Avançado** — Substituições de configuração, trilha de auditoria de configuração, modo de degradação de fallback, degradação do modo em segundo plano para a Responses API
 
-![Painel de Configurações](../screenshots/06-settings.png)
+![Painel de Configurações](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Painel abrangente de configurações com **7 abas**:
 
 Configuração com um clique para ferramentas de programação com IA: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor e Factory Droid. Inclui aplicação e redefinição automatizadas de configurações, perfis de conexão e mapeamento de modelos.
 
-![Painel de Ferramentas de CLI](../screenshots/07-cli-tools.png)
+![Painel de Ferramentas de CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Gere imagens, vídeos e músicas pelo painel. Compatível com OpenAI, xAI, Toget
 
 Registro de solicitações em tempo real, com filtragem por provedor, modelo, conta e chave de API. Exibe códigos de status, uso de tokens, latência e detalhes da resposta.
 
-![Logs de uso](../screenshots/08-usage.png)
+![Logs de uso](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Registro de solicitações em tempo real, com filtragem por provedor, modelo, co
 
 Seu endpoint de API unificado, com detalhamento dos recursos: Chat Completions, Responses API, Embeddings, geração de imagens, reclassificação, transcrição de áudio, conversão de texto em fala, moderações e chaves de API registradas. Há suporte para Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel e proxy na nuvem para acesso remoto.
 
-![Painel do endpoint](../screenshots/09-endpoint.png)
+![Painel do endpoint](../../../../screenshots/09-endpoint.png)
 
 ---
 

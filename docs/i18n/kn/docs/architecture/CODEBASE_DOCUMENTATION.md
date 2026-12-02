@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 ಸಿಂಗಲ್ಟನ್ SQLite ಡೇಟಾಬೇಸ್ ( `core.ts` ನಲ್ಲಿ`getDbInstance()`, WAL ಜರ್ನಲಿಂಗ್).** ಮಾರ್ಗಗಳು ಅಥವಾ ಹ್ಯಾಂಡ್ಲರ್ಗಳಲ್ಲಿ ಕಚ್ಚಾ SQL ಎಂದಿಗೂ ಬರೆಯಬೇಡಿ** — ಈ ಮಾಡ್ಯೂಲ್ಗಳ ಮೂಲಕ ಹೋಗುತ್ತದೆ.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > ಮೂಲ: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. ವಿನಂತಿ ಪೈಪ್ಲೈನ್ (ಸಾರಾಂಶ)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > ಮೂಲ: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -9,7 +9,7 @@
 
 OmniRoute có một quy trình ủy quyền nhận biết tuyến đường, kiểm soát mọi yêu cầu API. Phân loại là **xác định** và **đóng khi lỗi** — bất cứ thứ gì không thể phân loại sẽ được xếp vào loại `MANAGEMENT` và yêu cầu một phiên hoặc mã thông báo cấp quản lý. Trang này giải thích mô hình cho các kỹ sư duy trì các tuyến đường hoặc thiết kế các điểm cuối mới.
 
-![Quy trình AuthZ (3 lớp tuyến đường + đánh giá chính sách)](../diagrams/exported/authz-pipeline.svg)
+![Quy trình AuthZ (3 lớp tuyến đường + đánh giá chính sách)](../../../../diagrams/exported/authz-pipeline.svg)
 
 > Nguồn: [diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 Singleton SQLite տվյալների բազա (`getDbInstance()` in `core.ts`, WAL journaling):** Երբեք մի գրեք հում SQL երթուղիներում կամ մշակիչներում** — անցեք այս մոդուլների միջով:
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Աղբյուր՝ [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ bin/
 
 ## 9. Հարցման խողովակաշար (ամփոփում)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Աղբյուր՝ [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

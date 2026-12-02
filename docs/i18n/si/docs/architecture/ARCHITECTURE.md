@@ -87,11 +87,11 @@ v3.8.0 වේදිකාව සඳහා සම්මත, අනුවාද �
 [`docs/diagrams/`](../diagrams/README.md) තුළ ඇත. දිශානතිය සඳහා ඒවායින් දෙකක් පහතින් නැවත දක්වා ඇත;
 අනෙක් ඒවා ඒවාට අදාළ වසම්-විශේෂිත මාර්ගෝපදේශවලින් සබැඳි කර ඇත.
 
-![ඉල්ලීම් නල මාර්ගය (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![ඉල්ලීම් නල මාර්ගය (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > මූලාශ්රය: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![ස්තර 3ක ප්රත්යස්ථතා ආකෘතිය](../diagrams/exported/resilience-3layers.svg)
+![ස්තර 3ක ප්රත්යස්ථතා ආකෘතිය](../../../../diagrams/exported/resilience-3layers.svg)
 
 > මූලාශ්රය: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — මෙය
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) සහ `CLAUDE.md` ප්රත්යස්ථතා යොමුවෙන්ද සබැඳි කර ඇත.

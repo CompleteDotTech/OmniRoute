@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 ಆಟೋ-ಕಾಂಬೋ ಎಂಜಿನ್ ಕ್ರಿಯಾತ್ಮಕವಾಗಿ ಪ್ರತಿ ವಿನಂತಿಗೆ ಉತ್ತಮ provider/model ಆಯ್ಕೆ ಮಾಡುತ್ತದೆ a** 16-ಅಂಶ ಸ್ಕೋರಿಂಗ್ ಕಾರ್ಯ** ( `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS` ನಲ್ಲಿ ವ್ಯಾಖ್ಯಾನಿಸಲಾಗಿದೆ). ಡೀಫಾಲ್ಟ್ ತೂಕದ ಮೊತ್ತವು `1.0`; ಕಸ್ಟಮ್ ತೂಕವನ್ನು `normalizeScoringWeights()` ನಿಂದ ಮರುರೂಪಿಸಲಾಗಿದೆ. ಹದಿನಾರು — `cacheAffinity` ಮತ್ತು `resetWindowAffinity` — ಗಳಲ್ಲಿ ಎರಡು `0` ನ ಪೂರ್ವನಿಯೋಜಿತ ತೂಕವನ್ನು ಹೊಂದಿರುತ್ತವೆ; `reliability` `DEFAULT_WEIGHTS` ನಲ್ಲಿ `0` ಒಯ್ಯುತ್ತದೆ ಆದರೆ ಜೆನೆರಿಕ್ ಪ್ಯಾಕ್ಗಳಲ್ಲಿ `0.03` ಮತ್ತು `reliability-first` ನಲ್ಲಿ `0.04`, ಮತ್ತು `quality` ಪ್ಯಾಕ್ಗಳಲ್ಲಿ `0.02` ಒಯ್ಯುತ್ತದೆ (`0.03` ನಲ್ಲಿ `quality-first`): ಅವುಗಳನ್ನು ಇನ್ನೂ ಪ್ರತಿ ಅಭ್ಯರ್ಥಿಗೆ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ ಮತ್ತು `cacheAffinity` ಗೇಟ್ಗಳು ಪ್ರಾಂಪ್ಟ್-ಕ್ಯಾಶ್ ಡಿಡಪ್ಲಿಕೇಶನ್ ಅನ್ನು ಸ್ಕೋರ್ನ ಹೊರಗಿನ ಅಂಶಗಳಿಂದ ಸರಳವಾಗಿ ಮತ ಚಲಾಯಿಸುವುದಿಲ್ಲ ಮಾಡು.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > ಮೂಲ: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) ( `npm run docs:render-diagrams` ಮೂಲಕ ಮರುಸೃಷ್ಟಿ). ಕಡತದ ಹೆಸರು ಐತಿಹಾಸಿಕವಾಗಿದೆ; ಮೂಲ ಮತ್ತು ಪ್ರದರ್ಶಿಸಲಾದ ರೇಖಾಚಿತ್ರವು `DEFAULT_WEIGHTS` ನಲ್ಲಿ ಘೋಷಿಸಲಾದ ಎಲ್ಲಾ 16 ಅಂಶಗಳನ್ನು ತೋರಿಸುತ್ತದೆ.
 

@@ -178,7 +178,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 自动组合引擎使用以下方法动态地为每个请求选择最佳的provider/model ：** 16因素评分功能**（在`open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`中定义）。默认权重总和为`1.0`；自定义权重由`normalizeScoringWeights()`重新规范化。十六个— `cacheAffinity`和`resetWindowAffinity` —中的两个带有默认权重`0`； `reliability`在`DEFAULT_WEIGHTS`中携带`0`但在通用包中`0.03` ，在`reliability-first`中`0.04` ，而`quality`在包中携带`0.02` （ `quality-first`中的`0.03` ）：它们仍然针对每个候选者进行计算，并且`cacheAffinity`会在分数之外进行提示缓存重复数据删除，因此默认情况下，零默认因子不会投票，而包则默认投票。
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > 来源： [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) （通过`npm run docs:render-diagrams`重新生成）。文件名是历史的；源图和渲染图显示了`DEFAULT_WEIGHTS`中声明的所有 16 个因素。
 

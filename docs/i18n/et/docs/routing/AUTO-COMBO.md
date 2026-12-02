@@ -192,7 +192,7 @@ Algse segaduse kohta, mida see dokument selgitab, vaadake [#7992](https://github
 
 Auto-Combo Engine valib iga päringu jaoks dünaamiliselt parima pakkuja/mudeli, kasutades **16 teguriga hindamisfunktsiooni** (määratletud failis `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Vaikekaalude summa on `1.0`; kohandatud kaalud normaliseeritakse funktsiooniga `normalizeScoringWeights()`. Kuueteistkümnest kaks — `cacheAffinity` ja `resetWindowAffinity` — kannavad vaikimisi kaalu `0`; `reliability` kannab kaalu `DEFAULT_WEIGHTS`-is `0`, kuid üldistes pakettides `0.03` ja paketis `reliability-first` `0.04`, ning `quality` kannab pakettides kaalu `0.02` (`quality-first`-is `0.03`): neid arvutatakse endiselt iga kandidaadi jaoks ning `cacheAffinity` juhib skoorist väljaspool viipade vahemälu deduplitseerimist, mistõttu null-vaikekaalu tegurid vaikimisi hääletamisel ei osale, samas kui paketid kasutavad neid.
 
-![Auto-Combo 16 teguriga hindamine](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16 teguriga hindamine](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Allikas: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (genereeri uuesti käsuga `npm run docs:render-diagrams`). Failinimi on ajalooline; lähtefail ja renderdatud diagramm näitavad kõiki 16 tegurit, mis on deklareeritud failis `DEFAULT_WEIGHTS`.
 

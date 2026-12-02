@@ -211,7 +211,7 @@ Tingnan ang [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) at [#
 
 Dinamiko na pinipili ng Auto-Combo Engine ang pinakamahusay na provider/model para sa bawat request gamit ang **16-factor scoring function** (tinukoy sa `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Ang mga default na weight ay may kabuuang `1.0`; nire-renormalize ang mga custom na weight ng `normalizeScoringWeights()`. Dalawa sa labing-anim — `cacheAffinity` at `resetWindowAffinity` — ay may default weight na `0`; ang `reliability` ay may `0` sa `DEFAULT_WEIGHTS` ngunit `0.03` sa mga generic pack at `0.04` sa `reliability-first`, at ang `quality` ay may `0.02` sa mga pack (`0.03` sa `quality-first`): kinakalkula pa rin ang mga ito para sa bawat candidate, at kinokontrol ng `cacheAffinity` ang prompt-cache deduplication sa labas ng score, kaya ang mga factor na may zero-default ay hindi bumoboto bilang default habang bumoboto ang mga pack.
 
-![16-factor scoring ng Auto-Combo](../diagrams/exported/auto-combo-scoring.svg)
+![16-factor scoring ng Auto-Combo](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Pinagmulan: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (muling i-generate gamit ang `npm run docs:render-diagrams`). Historikal ang filename; ipinapakita ng source at ng na-render na diagram ang lahat ng 16 factor na idineklara sa `DEFAULT_WEIGHTS`.
 

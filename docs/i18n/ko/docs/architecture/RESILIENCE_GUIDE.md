@@ -6,7 +6,7 @@
 
 OmniRoute 에는 서로 다르지만 관련된 세 가지 탄력성 메커니즘이 있습니다. 각각은 범위와 목적이 다릅니다. 라우팅 동작을 디버깅할 때 별도로 유지하십시오.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > 출처: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -709,7 +709,7 @@ connectionId)`) — 일반적인 모델 목록 콤보에서는 형제 대상에 
 
 > 에이전트 가이드가 40k 컨텍스트 예산을 넘지 않도록 `AGENTS.md` → "Resilience Runtime State"에서 그대로 이동되었습니다 (PR #12743). 이것은 위 섹션들을 압축한 에이전트용 뷰이며, 번호가 매겨진 섹션들이 전체 참조로 남아 있습니다.
 
-OmniRoute에는 서로 관련되어 있지만 구분되는 세 가지 일시적 장애 메커니즘이 있습니다. 라우팅 동작을 디버깅할 때 이들의 범위를 구분해서 다루세요. 한눈에 파악할 수 있는 맵은 [3계층 복원력 다이어그램](../diagrams/exported/resilience-3layers.svg) (소스: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))을 참조하세요.
+OmniRoute에는 서로 관련되어 있지만 구분되는 세 가지 일시적 장애 메커니즘이 있습니다. 라우팅 동작을 디버깅할 때 이들의 범위를 구분해서 다루세요. 한눈에 파악할 수 있는 맵은 [3계층 복원력 다이어그램](../../../../diagrams/exported/resilience-3layers.svg) (소스: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))을 참조하세요.
 
 ### 프로바이더 서킷 브레이커
 

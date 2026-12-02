@@ -53,7 +53,7 @@ Pārvaldiet AI pakalpojumu sniedzēju savienojumus: OAuth pakalpojumu sniedzēju
 
 OpenRouter savienojumos sadaļā Advanced Settings var saglabāt katram savienojumam atsevišķu `preset`. Ja tas ir iestatīts, OmniRoute to nosūta kā OpenRouter augstākā līmeņa pieprasījuma lauku, piemēram, `"preset": "email-copywriter"`, izņemot gadījumu, kad klienta pieprasījumā jau ir norādīts savs `preset`.
 
-![Pakalpojumu sniedzēju informācijas panelis](../screenshots/01-providers.png)
+![Pakalpojumu sniedzēju informācijas panelis](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Nesenie kombinētie uzlabojumi:
 - **Salikto līmeņu pasūtīšana** — `defaultTier -> fallbackTier` tagad ietekmē izpildlaika execution/fallback secību augstākā līmeņa kombinētajām darbībām
 - **Sistēmas uzvedņu veidnes** — combo `system_message` atbalsta servera puses `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` un `{{FINGERPRINT}}` vietturus, kas izvērsti no faktiski maršrutētā mērķa tieši pirms nosūtīšanas. Atļauts un nerekursīvs; nezināmi vietturi paliek burtiski; tukšas vērtības izvēršas par tukšām; klienta sistēmas uzvednes nekad netiek pārrakstītas. `{{FINGERPRINT}}` atrisina tikai tiem bezmaksas pakalpojumu sniedzējiem, kuru pamatā ir pirkstu nospiedumi un kuriem ir piesprausts vai automātiski pagriezts pirksta nospiedums. — tas tiek izvērsts, lai iztukšotu citur (piemēram, savienojumi ar vienu pirksta nospiedumu, pakalpojumu sniedzēji, kas nav fp nodrošinātāji). Paplašināšana aptver standarta nosūtīšanas cilpas, apļveida un piespraustās konteksta kešatmiņas sesijas; saplūšana, haoss, konveijera un ligzdotas izpildes stratēģijas vēl nepaplašina vietturus.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Nesenie kombinētie uzlabojumi:
 
 Visaptveroša lietojuma analītika ar marķieru patēriņu, izmaksu aplēsēm, aktivitātes siltumkartēm, nedēļas sadalījuma diagrammām un sadalījumu pa pakalpojumu sniedzējiem.
 
-![Analītikas informācijas panelis](../screenshots/03-analytics.png)
+![Analītikas informācijas panelis](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Visaptveroša lietojuma analītika ar marķieru patēriņu, izmaksu aplēsēm, a
 
 Reāllaika uzraudzība: darbspējas laiks, atmiņa, versija, latentuma procentiles (p50/p95/p99), kešatmiņas statistika, pakalpojumu sniedzēju automātiskā ķēdes pārtraucēja stāvokļi, aktīvās sesijas ar uzraudzītām kvotām un kombinācijas mērķu veselība.
 
-![Veselības informācijas panelis](../screenshots/04-health.png)
+![Veselības informācijas panelis](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Reāllaika uzraudzība: darbspējas laiks, atmiņa, versija, latentuma procentil
 
 Četri režīmi API tulkojumu atkļūdošanai: **Playground** (formāta pārveidotājs), **Chat Tester** (tiešie pieprasījumi), **Test Bench** (grupveida testi) un **Live Monitor** (reāllaika straume).
 
-![Translator Playground](../screenshots/05-translator.png)
+![Translator Playground](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Visaptverošs iestatījumu panelis ar **7 cilnēm**:
 - **Noturība** — ātruma ierobežojumu saglabāšana, ķēdes pārtraucēja pielāgošana, automātiska bloķēto kontu atspējošana, nodrošinātāju derīguma termiņa uzraudzība, **Context Relay** nodošanas slieksnis un kopsavilkuma modeļa konfigurācija, katra nodrošinātāja 429 klasifikācija un `useUpstream429BreakerHints` pārslēgšanas iespēja, modeļu atdzišanas periodi
 - **Papildu** — konfigurācijas ignorēšanas iestatījumi, konfigurācijas audita izsekojamība, atkāpšanās degradācijas režīms, fona režīma degradācija Responses API
 
-![Settings Dashboard](../screenshots/06-settings.png)
+![Settings Dashboard](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Visaptverošs iestatījumu panelis ar **7 cilnēm**:
 
 Ar vienu klikšķi veicama konfigurēšana MI programmēšanas rīkiem: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor un Factory Droid. Funkcijas ietver automātisku konfigurācijas lietošanu/atiestatīšanu, savienojumu profilus un modeļu kartēšanu.
 
-![CLI Tools Dashboard](../screenshots/07-cli-tools.png)
+![CLI Tools Dashboard](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Tīras noņemšanas skripti visām instalēšanas metodēm:
 
 Pieprasījumu reāllaika reģistrēšana ar filtrēšanu pēc nodrošinātāja, modeļa, konta un API atslēgas. Tiek rādīti statusa kodi, marķieru lietojums, aizkave un atbildes informācija.
 
-![Lietojuma žurnāli](../screenshots/08-usage.png)
+![Lietojuma žurnāli](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Pieprasījumu reāllaika reģistrēšana ar filtrēšanu pēc nodrošinātāja, 
 
 Jūsu vienotais API galapunkts ar iespēju pārskatu: Chat Completions, Responses API, Embeddings, Image Generation, Reranking, Audio Transcription, Text-to-Speech, Moderations un reģistrētās API atslēgas. Attālinātai piekļuvei ir pieejams Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel un mākoņstarpniekservera atbalsts.
 
-![Galapunkta vadības panelis](../screenshots/09-endpoint.png)
+![Galapunkta vadības panelis](../../../../screenshots/09-endpoint.png)
 
 ---
 

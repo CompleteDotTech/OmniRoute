@@ -87,11 +87,11 @@ As fontes Mermaid canónicas, com controlo de versões, para a plataforma v3.8.0
 [`docs/diagrams/`](../diagrams/README.md). Duas são reproduzidas abaixo para orientação;
 as restantes estão ligadas a partir dos respetivos guias específicos de domínio.
 
-![Pipeline de pedidos (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Pipeline de pedidos (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Fonte: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Modelo de resiliência de 3 camadas](../diagrams/exported/resilience-3layers.svg)
+![Modelo de resiliência de 3 camadas](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Fonte: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — também ligado a partir de
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) e da referência de resiliência em `CLAUDE.md`.

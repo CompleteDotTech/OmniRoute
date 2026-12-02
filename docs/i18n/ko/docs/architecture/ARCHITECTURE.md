@@ -87,11 +87,11 @@ v3.8.0 플랫폼의 표준 버전 관리 Mermaid 소스는
 [`docs/diagrams/`](../diagrams/README.md)에 있습니다. 이해를 돕기 위해 아래에 두 개를 재현했으며,
 나머지는 각 도메인별 가이드에서 링크로 제공됩니다.
 
-![요청 파이프라인 (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![요청 파이프라인 (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > 출처: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3계층 복원력 모델](../diagrams/exported/resilience-3layers.svg)
+![3계층 복원력 모델](../../../../diagrams/exported/resilience-3layers.svg)
 
 > 출처: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) —
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) 및 `CLAUDE.md` 복원력 참조에서도 링크됩니다.

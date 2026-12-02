@@ -53,7 +53,7 @@ AI-szolgáltatói kapcsolatok kezelése: OAuth-szolgáltatók (Claude Code, Code
 
 Az OpenRouter-kapcsolatok kapcsolatonként egy `preset` értéket tárolhatnak a Speciális beállításokban. Ha be van állítva, az OmniRoute az OpenRouter-kérés felső szintű mezőjeként küldi el, például `"preset": "email-copywriter"`, kivéve, ha az ügyfél kérése már megadta a saját `preset` értékét.
 
-![Szolgáltatói irányítópult](../screenshots/01-providers.png)
+![Szolgáltatói irányítópult](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Legutóbbi kombinált fejlesztések:
 - **Összetett rétegrend** — `defaultTier -> fallbackTier` mostantól befolyásolja a futásidejű execution/fallback sorrendet a legfelső szintű kombinált lépéseknél
 - **Rendszerkérdési sablonok** — combo `system_message` támogatja a szerveroldali `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` és `{{FINGERPRINT}}` helyőrzőket, kibővítve a ténylegesen irányított célponttól közvetlenül a feladás előtt. Engedélyezett és nem rekurzív; az ismeretlen helyőrzők szó szerintiek maradnak; üres értékek üresre bővülnek; a kliens rendszer promptjai soha nem íródnak át. `{{FINGERPRINT}}` csak az ujjlenyomat-alapú ingyenes szolgáltatóknál oldja meg a rögzített vagy automatikusan elforgatott ujjlenyomattal rendelkező — és máshol kiürül (pl. egyujjlenyomatos kapcsolatok, nem fp szolgáltatók). A bővítés lefedi a szabványos elküldési hurkot, a körbefutást és a rögzített kontextus-gyorsítótár munkameneteket; a fúzió, a káosz, a pipeline és a beágyazott végrehajtási stratégiák még nem bővítik ki a helyőrzőket.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Legutóbbi kombinált fejlesztések:
 
 Átfogó használati analitika tokenfogyasztással, költségbecslésekkel, aktivitási hőtérképekkel, heti eloszlási diagramokkal és szolgáltatónkénti bontásokkal.
 
-![Analitikai irányítópult](../screenshots/03-analytics.png)
+![Analitikai irányítópult](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Legutóbbi kombinált fejlesztések:
 
 Valós idejű monitorozás: rendelkezésre állási idő, memória, verzió, késleltetési percentilisek (p50/p95/p99), gyorsítótár-statisztikák, a szolgáltatói megszakítók állapotai, aktív kvótafigyelt munkamenetek és a kombinációs célpontok állapota.
 
-![Rendszerállapot-irányítópult](../screenshots/04-health.png)
+![Rendszerállapot-irányítópult](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Valós idejű monitorozás: rendelkezésre állási idő, memória, verzió, ké
 
 Négy mód az API-fordítások hibakereséséhez: **Játszótér** (formátumkonvertáló), **Csevegéstesztelő** (élő kérések), **Tesztpad** (kötegelt tesztek) és **Élő monitor** (valós idejű adatfolyam).
 
-![Fordítói játszótér](../screenshots/05-translator.png)
+![Fordítói játszótér](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Testreszabható színtémák a teljes irányítópulthoz. Válasszon 7 előre be
 - **Hibatűrés** — Sebességkorlátozások állapotának megőrzése, megszakító finomhangolása, kitiltott fiókok automatikus letiltása, szolgáltatói lejáratok figyelése, a **Context Relay** átadási küszöbértékének és összegzőmodelljének konfigurálása, szolgáltatónkénti 429-es besorolás és a `useUpstream429BreakerHints` kapcsoló, modell-várakozási idők
 - **Speciális** — Konfigurációs felülbírálások, konfigurációs auditnapló, tartalék visszaminősítési mód, háttérmódú visszaminősítés a Responses API számára
 
-![Beállítások irányítópultja](../screenshots/06-settings.png)
+![Beállítások irányítópultja](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Testreszabható színtémák a teljes irányítópulthoz. Válasszon 7 előre be
 
 MI-alapú kódolási eszközök egykattintásos konfigurálása: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor és Factory Droid. A funkciók közé tartozik a konfiguráció automatikus alkalmazása és visszaállítása, a kapcsolati profilok és a modellleképezés.
 
-![CLI-eszközök irányítópultja](../screenshots/07-cli-tools.png)
+![CLI-eszközök irányítópultja](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Képeket, videókat és zenéket hozhat létre a vezérlőpultról. Támogatja a
 
 Valós idejű kérelemnaplózás szolgáltató, modell, fiók és API-kulcs szerinti szűréssel. Megjeleníti az állapotkódokat, a tokenhasználatot, a késleltetést és a válasz részleteit.
 
-![Használati naplók](../screenshots/08-usage.png)
+![Használati naplók](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Valós idejű kérelemnaplózás szolgáltató, modell, fiók és API-kulcs szer
 
 Egységes API-végpont képességek szerinti bontással: csevegési kiegészítések, Responses API, beágyazások, képgenerálás, újrarangsorolás, hangátírás, szövegfelolvasás, moderálás és regisztrált API-kulcsok. Távoli hozzáféréshez Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel és felhőproxy-támogatás áll rendelkezésre.
 
-![Végpont vezérlőpultja](../screenshots/09-endpoint.png)
+![Végpont vezérlőpultja](../../../../screenshots/09-endpoint.png)
 
 ---
 

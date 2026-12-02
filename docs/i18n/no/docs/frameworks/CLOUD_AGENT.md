@@ -16,7 +16,7 @@ En Cloud Agent-oppgave er **ikke** en vanlig chatfullføring. Det er en varig en
 flere trinn som kan ta fra minutter til timer, kan produsere en Pull Request som
 artefakt og støtter oppfølgingsmeldinger samt (hos enkelte leverandører) godkjenningsporter for planer.
 
-![Livssyklusen til en Cloud Agent-oppgave](../diagrams/exported/cloud-agent-flow.svg)
+![Livssyklusen til en Cloud Agent-oppgave](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Kilde: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

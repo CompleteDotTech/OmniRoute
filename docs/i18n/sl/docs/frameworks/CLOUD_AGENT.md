@@ -16,7 +16,7 @@ Opravilo agenta v oblaku **ni** običajna dokončitev klepeta. Je trajna, večst
 enota dela, ki lahko traja od nekaj minut do več ur, kot svoj artefakt lahko ustvari zahtevo za združitev (Pull Request)
 ter podpira nadaljnja sporočila in (pri nekaterih ponudnikih) kontrolne točke za odobritev načrta.
 
-![Življenjski cikel opravila agenta v oblaku](../diagrams/exported/cloud-agent-flow.svg)
+![Življenjski cikel opravila agenta v oblaku](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Vir: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

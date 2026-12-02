@@ -87,11 +87,11 @@ Kanonski Mermaid izvori pod kontrolom verzija za platformu v3.8.0 nalaze se u
 [`docs/diagrams/`](../diagrams/README.md). Dva su prikazana u nastavku radi orijentacije;
 ostali su povezani iz vodiča specifičnih za njihove domene.
 
-![Tok obrade zahtjeva (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Tok obrade zahtjeva (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Izvor: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Troslojni model otpornosti](../diagrams/exported/resilience-3layers.svg)
+![Troslojni model otpornosti](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Izvor: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — također je povezan iz
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) i reference za otpornost u `CLAUDE.md`.

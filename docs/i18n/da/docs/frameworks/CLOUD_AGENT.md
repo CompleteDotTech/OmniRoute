@@ -16,7 +16,7 @@ En Cloud Agent-opgave er **ikke** en almindelig chatfuldførelse. Det er en vari
 med flere trin, der kan tage fra minutter til timer, kan producere en pull request som sit
 artefakt og understøtter opfølgende beskeder samt (hos visse udbydere) godkendelsesporte for planer.
 
-![Cloud Agent-opgavens livscyklus](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent-opgavens livscyklus](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Kilde: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

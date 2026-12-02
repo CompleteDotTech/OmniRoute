@@ -16,7 +16,7 @@ Aikin Cloud Agent **ba** kammala tattaunawa na yau da kullum ba ne. Rukuni ne ma
 na aiki wanda zai iya ɗaukar mintuna zuwa awanni, zai iya samar da Pull Request a matsayin
 artifact ɗinsa, kuma yana goyon bayan saƙonnin bibiya da kuma (ga wasu masu samarwa) ƙofofin amincewa da tsari.
 
-![Zagayowar rayuwar aikin Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Zagayowar rayuwar aikin Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Tushe: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

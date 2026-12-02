@@ -87,11 +87,11 @@ OmniRoute је локални AI мрежни пролаз и контролна
 [`docs/diagrams/`](../diagrams/README.md). Два су приказана испод ради оријентације;
 остали су линковани из својих специфичних водича по домену.
 
-![Ланац обраде захтева (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Ланац обраде захтева (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Извор: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Модел отпорности са 3 слоја](../diagrams/exported/resilience-3layers.svg)
+![Модел отпорности са 3 слоја](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Извор: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — такође линкован из
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) и референце отпорности у `CLAUDE.md`.

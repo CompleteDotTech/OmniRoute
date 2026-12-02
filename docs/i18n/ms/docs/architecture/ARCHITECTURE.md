@@ -87,11 +87,11 @@ Sumber Mermaid kanonik dengan kawalan versi untuk platform v3.8.0 terletak di
 [`docs/diagrams/`](../diagrams/README.md). Dua daripadanya diterbitkan semula di bawah sebagai panduan;
 selebihnya dipautkan daripada panduan khusus domain masing-masing.
 
-![Saluran paip permintaan (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Saluran paip permintaan (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sumber: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Model daya tahan 3 lapisan](../diagrams/exported/resilience-3layers.svg)
+![Model daya tahan 3 lapisan](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Sumber: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — turut dipautkan daripada
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) dan rujukan daya tahan `CLAUDE.md`.

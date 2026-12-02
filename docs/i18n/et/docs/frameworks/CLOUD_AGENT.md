@@ -16,7 +16,7 @@ Cloud Agenti ülesanne **ei ole** tavaline vestluse lõpuleviimine. See on püsi
 tööüksus, mille täitmine võib võtta minuteid kuni tunde, mille artefaktiks võib olla Pull Request
 ja mis toetab järelteateid ning (mõne teenusepakkuja puhul) plaani kinnitamise kontrollpunkte.
 
-![Cloud Agenti ülesande elutsükkel](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agenti ülesande elutsükkel](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Allikas: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

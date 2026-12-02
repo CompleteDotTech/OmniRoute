@@ -89,11 +89,11 @@ Kanonski, verzijom kontrolirani Mermaid izvori za platformu v3.8.0 nalaze se u
 [`docs/diagrams/`](../diagrams/README.md). Dva su prikazana ispod za orijentaciju;
 ostali su povezani iz svojih vodiča specifičnih za domenu.
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Izvor: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-slojni model otpornosti](../diagrams/exported/resilience-3layers.svg)
+![3-slojni model otpornosti](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Izvor: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — također povezan iz
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) i referenca na otpornost u `CLAUDE.md`.

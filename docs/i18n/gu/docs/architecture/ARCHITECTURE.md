@@ -87,11 +87,11 @@ v3.8.0 પ્લેટફોર્મ માટેના પ્રમાણભ�
 [`docs/diagrams/`](../diagrams/README.md)માં ઉપલબ્ધ છે. દિશાનિર્દેશ માટે તેમાંથી બે નીચે પુનઃપ્રસ્તુત કરવામાં આવ્યા છે;
 બાકીના તેમના ડોમેન-વિશિષ્ટ માર્ગદર્શિકાઓમાંથી લિંક કરેલા છે.
 
-![વિનંતી પાઇપલાઇન (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![વિનંતી પાઇપલાઇન (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > સ્રોત: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-સ્તરીય સ્થિતિસ્થાપકતા મોડેલ](../diagrams/exported/resilience-3layers.svg)
+![3-સ્તરીય સ્થિતિસ્થાપકતા મોડેલ](../../../../diagrams/exported/resilience-3layers.svg)
 
 > સ્રોત: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — આ
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) અને `CLAUDE.md` સ્થિતિસ્થાપકતા સંદર્ભમાંથી પણ લિંક કરેલું છે.

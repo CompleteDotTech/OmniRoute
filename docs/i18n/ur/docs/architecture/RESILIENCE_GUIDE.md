@@ -6,7 +6,7 @@
 
 OmniRoute میں تین الگ لیکن متعلقہ لچکدار میکانزم ہیں۔ ہر ایک کا الگ دائرہ اور مقصد ہے۔ روٹنگ رویے کو ڈیبگ کرتے وقت انہیں الگ رکھیں۔
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ماخذ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -611,7 +611,7 @@ IP-bucketed upstream سمجھا جاتا ہے (opencode کا مفت درجہ IP-
 
 OmniRoute میں عارضی ناکامی کے تین باہم مربوط مگر الگ الگ میکانزم ہیں۔ روٹنگ رویے کی ڈیبگنگ
 کرتے وقت ان کے دائرہ کار کو الگ رکھیں۔ ایک نظر میں سمجھ آنے والے نقشے کے لیے
-[3-لیئر ریزیلینس ڈایاگرام](../diagrams/exported/resilience-3layers.svg)
+[3-لیئر ریزیلینس ڈایاگرام](../../../../diagrams/exported/resilience-3layers.svg)
 (ماخذ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 دیکھیں۔
 

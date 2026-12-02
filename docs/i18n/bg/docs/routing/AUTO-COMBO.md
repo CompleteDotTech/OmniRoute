@@ -211,7 +211,7 @@ curl -X POST http://localhost:20128/v1/chat/completions \
 
 Auto-Combo Engine динамично избира най-добрия provider/model за всяка заявка, използвайки a** 16-факторна точкова функция** (дефиниран в `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Сумата на теглата по подразбиране е `1.0`; потребителските тегла се пренормират от `normalizeScoringWeights()`. Две от шестнадесетте — `cacheAffinity` и `resetWindowAffinity` — носят тегло по подразбиране `0`; `reliability` пренася `0` в `DEFAULT_WEIGHTS`, но `0.03` в общи пакети и `0.04` в `reliability-first`, а `quality` пренася `0.02` в пакети (`0.03` в `quality-first`): те все още се изчисляват за всеки кандидат и `cacheAffinity` пропуска дедупликацията на промпт-кеша извън резултата, така че факторите с нулева стойност по подразбиране просто не гласуват по подразбиране, докато пакетите го правят.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Източник: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (възстановяване чрез `npm run docs:render-diagrams`). Името на файла е историческо; източникът и изобразената диаграма показват всичките 16 фактора, декларирани в `DEFAULT_WEIGHTS`.
 

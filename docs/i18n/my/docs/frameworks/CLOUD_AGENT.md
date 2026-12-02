@@ -16,7 +16,7 @@ artifact အဖြစ် Pull Request တစ်ခုကို ထုတ်လ�
 (provider အချို့တွင်) plan အတည်ပြုမှု gate များကို ပံ့ပိုးပေးသော တာရှည်ခံ အဆင့်များစွာပါဝင်သည့်
 အလုပ်ယူနစ်တစ်ခုဖြစ်သည်။
 
-![Cloud Agent task ၏ lifecycle](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent task ၏ lifecycle](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > မူရင်းရင်းမြစ်: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

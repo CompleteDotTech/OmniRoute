@@ -211,7 +211,7 @@ Wo [#7992](https://github.com/diegosouzapw/OmniRoute/issues/7992) àti [#7111](h
 
 Enjini Konbo Aifọwọyi n yan provider/model ti o dara julọ fun ibeere kọọkan nipa lilo a** 16-ifosiwewe iṣẹ igbelewọn** (ti a ṣalaye ni `open-sse/services/autoCombo/scoring.ts` → `DEFAULT_WEIGHTS`). Awọn iwọn aiyipada apao si `1.0`; awọn iwuwo aṣa jẹ atunṣe nipasẹ `normalizeScoringWeights()`. Meji ninu mẹrindilogun — `cacheAffinity` ati `resetWindowAffinity` — gbe iwuwo aiyipada ti `0`; `reliability` gbe `0` ni `DEFAULT_WEIGHTS` ṣugbọn `0.03` ni jeneriki awọn akopọ ati `0.04` ni `reliability-first`, ati `quality` gbejade `0.02` ni awọn akopọ (`0.03` in `quality-first`): ti won ti wa ni ṣi iṣiro fun gbogbo oludije, ati `cacheAffinity` ibode tọ-cache deduplication ita awọn Dimegilio, ki awọn odo-aiyipada ifosiwewe nìkan ko dibo nipa aiyipada nigba ti awọn akopọ ṣe.
 
-![Auto-Combo 16-factor scoring](../diagrams/exported/auto-combo-scoring.svg)
+![Auto-Combo 16-factor scoring](../../../../diagrams/exported/auto-combo-scoring.svg)
 
 > Orisun: [diagrams/auto-combo-scoring.mmd](../diagrams/auto-combo-scoring.mmd) (atunse nipasẹ `npm run docs:render-diagrams`). Orukọ faili jẹ itan; orisun ati aworan ti a ṣe afihan gbogbo awọn ifosiwewe 16 ti a sọ ni `DEFAULT_WEIGHTS`.
 

@@ -15,7 +15,7 @@ Cloud Agent ਟਾਸਕ ਇੱਕ ਆਮ ਚੈਟ ਕੰਪਲੀਸ਼ਨ **�
 ਇਕਾਈ ਹੈ, ਜਿਸਨੂੰ ਪੂਰਾ ਹੋਣ ਵਿੱਚ ਮਿੰਟਾਂ ਤੋਂ ਘੰਟਿਆਂ ਤੱਕ ਦਾ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ, ਜੋ ਆਪਣੀ
 ਆਰਟੀਫੈਕਟ ਵਜੋਂ Pull Request ਤਿਆਰ ਕਰ ਸਕਦੀ ਹੈ, ਅਤੇ ਫਾਲੋ-ਅੱਪ ਸੁਨੇਹਿਆਂ ਅਤੇ (ਕੁਝ ਪ੍ਰਦਾਤਾਵਾਂ ਵਿੱਚ) ਯੋਜਨਾ ਮਨਜ਼ੂਰੀ ਗੇਟਾਂ ਦਾ ਸਮਰਥਨ ਕਰਦੀ ਹੈ।
 
-![Cloud Agent ਟਾਸਕ ਜੀਵਨ-ਚੱਕਰ](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent ਟਾਸਕ ਜੀਵਨ-ਚੱਕਰ](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > ਸਰੋਤ: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

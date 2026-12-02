@@ -6,7 +6,7 @@
 
 OmniRoute ima tri različita, ali povezana mehanizma otpornosti. Svaki ima drugačiji opseg i svrhu. Držite ih odvojeno kada otklanjate pogreške u ponašanju usmjeravanja.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Izvor: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -702,7 +702,7 @@ reached") klasificira kao `quota_exhausted` putem zamjenskog pravila za tekst kv
 
 OmniRoute ima tri povezana, ali različita mehanizma za privremene kvarove. Držite njihov
 opseg odvojenim pri otklanjanju pogrešaka u ponašanju usmjeravanja. Pogledajte
-[dijagram otpornosti u 3 razine](../diagrams/exported/resilience-3layers.svg)
+[dijagram otpornosti u 3 razine](../../../../diagrams/exported/resilience-3layers.svg)
 (izvor: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 za preglednu mapu.
 

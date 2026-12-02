@@ -16,7 +16,7 @@ API-јима специфичним за добављача.
 са више корака која може трајати од неколико минута до неколико сати, може произвести Pull Request као
 артефакт и подржава накнадне поруке и (код неких добављача) контролне тачке за одобравање плана.
 
-![Животни циклус задатка Cloud Agent-а](../diagrams/exported/cloud-agent-flow.svg)
+![Животни циклус задатка Cloud Agent-а](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Извор: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

@@ -87,11 +87,11 @@ v3.8.0 प्लेटफ़ॉर्म के लिए कैनोनिक�
 [`docs/diagrams/`](../diagrams/README.md) में उपलब्ध हैं। दिशा-निर्देश के लिए उनमें से दो नीचे पुनः प्रस्तुत किए गए हैं;
 शेष उनके डोमेन-विशिष्ट गाइड से लिंक किए गए हैं।
 
-![अनुरोध पाइपलाइन (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![अनुरोध पाइपलाइन (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > स्रोत: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![3-स्तरीय लचीलापन मॉडल](../diagrams/exported/resilience-3layers.svg)
+![3-स्तरीय लचीलापन मॉडल](../../../../diagrams/exported/resilience-3layers.svg)
 
 > स्रोत: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — इसे
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) और `CLAUDE.md` के लचीलापन संदर्भ से भी लिंक किया गया है।

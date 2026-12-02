@@ -6,7 +6,7 @@
 
 OmniRoute மூன்று வேறுபட்ட ஆனால் தொடர்புடைய பின்னடைவு வழிமுறைகளைக் கொண்டுள்ளது. ஒவ்வொன்றும் வெவ்வேறு நோக்கமும் நோக்கமும் கொண்டது. ரூட்டிங் நடத்தை பிழைத்திருத்தம் செய்யும் போது அவற்றை தனித்தனியாக வைத்திருங்கள்.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ஆதாரம்: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -770,7 +770,7 @@ case-insensitive plain substring; ஒருபோதும் RegExp அல்�
 
 OmniRoute-இல் ஒன்றுடன் ஒன்று தொடர்புடைய, ஆனால் தனித்துவமான மூன்று தற்காலிகத் தோல்வி வழிமுறைகள் உள்ளன. வழித்தட நடத்தையைப் பிழைத்திருத்தும்போது அவற்றின்
 செயற்பரப்புகளைத் தனித்தனியாக வைத்திருக்கவும். ஒரே பார்வையில் புரிந்துகொள்ளக்கூடிய வரைபடத்திற்கு
-[3-அடுக்கு மீட்சித்திறன் வரைபடம்](../diagrams/exported/resilience-3layers.svg)
+[3-அடுக்கு மீட்சித்திறன் வரைபடம்](../../../../diagrams/exported/resilience-3layers.svg)
 (மூலம்: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 என்பதைப் பார்க்கவும்.
 

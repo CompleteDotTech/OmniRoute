@@ -6,7 +6,7 @@
 
 OmniRoute ਦੇ ਤਿੰਨ ਵੱਖ-ਵੱਖ ਪਰ ਸੰਬੰਧਿਤ ਲਚਕੀਲੇ ਢੰਗ ਹਨ। ਹਰੇਕ ਦਾ ਇੱਕ ਵੱਖਰਾ ਸਕੋਪ ਅਤੇ ਉਦੇਸ਼ ਹੈ। ਰੂਟਿੰਗ ਵਿਵਹਾਰ ਨੂੰ ਡੀਬੱਗ ਕਰਨ ਵੇਲੇ ਉਹਨਾਂ ਨੂੰ ਵੱਖਰਾ ਰੱਖੋ।
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > ਸਰੋਤ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -816,7 +816,7 @@ rate limiting) `status_429` rule ਰਾਹੀਂ `rate_limit_exceeded` ਵਜੋ
 > ਨੰਬਰਦਾਰ ਭਾਗ ਪੂਰਾ ਹਵਾਲਾ ਬਣੇ ਰਹਿੰਦੇ ਹਨ।
 
 OmniRoute ਕੋਲ ਤਿੰਨ ਸੰਬੰਧਿਤ ਪਰ ਵੱਖ-ਵੱਖ ਅਸਥਾਈ-ਅਸਫਲਤਾ ਵਿਧੀਆਂ ਹਨ। ਰੂਟਿੰਗ ਵਿਵਹਾਰ ਦੀ ਡੀਬੱਗਿੰਗ ਕਰਦੇ ਸਮੇਂ ਇਹਨਾਂ ਦੇ ਦਾਇਰੇ ਨੂੰ ਵੱਖ ਰੱਖੋ। ਇੱਕ ਨਜ਼ਰ-ਭਰ ਨਕਸ਼ੇ ਲਈ
-[3-ਪੱਧਰੀ ਰੈਜ਼ੀਲੀਅੰਸ ਡਾਇਆਗਰਮ](../diagrams/exported/resilience-3layers.svg)
+[3-ਪੱਧਰੀ ਰੈਜ਼ੀਲੀਅੰਸ ਡਾਇਆਗਰਮ](../../../../diagrams/exported/resilience-3layers.svg)
 (ਸਰੋਤ: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 ਵੇਖੋ।
 

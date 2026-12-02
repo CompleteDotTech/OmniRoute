@@ -53,7 +53,7 @@ Upravljajte povezave s ponudniki umetne inteligence: ponudnike OAuth (Claude Cod
 
 Povezave OpenRouter lahko v naprednih nastavitvah shranijo `preset` za posamezno povezavo. Ko je nastavljen, ga OmniRoute pošlje kot polje najvišje ravni zahteve OpenRouter, na primer `"preset": "email-copywriter"`, razen če je odjemalska zahteva že navedla lasten `preset`.
 
-![Nadzorna plošča ponudnikov](../screenshots/01-providers.png)
+![Nadzorna plošča ponudnikov](../../../../screenshots/01-providers.png)
 
 ---
 
@@ -69,7 +69,7 @@ Nedavne izboljšave kombinacije:
 - **Urejanje sestavljenih stopenj** — `defaultTier -> fallbackTier` zdaj vpliva na vrstni red execution/fallback med izvajanjem za kombinirane korake najvišje ravni
 - **Predloge sistemskih pozivov** — combo `system_message` podpira nadomestne oznake `{{MODEL_ID}}`, `{{PROVIDER_ID}}`, `{{ACCOUNT}}` in `{{FINGERPRINT}}` na strani strežnika, razširjene iz dejansko usmerjenega cilja tik pred pošiljanjem. Na seznamu dovoljenih in nerekurzivnih; neznani nadomestni znaki ostanejo dobesedni; prazne vrednosti se razširijo v prazne; sistemski pozivi odjemalca niso nikoli prepisani. `{{FINGERPRINT}}` se razreši samo za brezplačne ponudnike, ki temeljijo na prstnem odtisu, s pripetim ali samodejno zasukanim prstnim odtisom — se razširi v prazno drugje (npr. povezave z enim prstnim odtisom, ponudniki brez fp). Razširitev pokriva standardno odpremno zanko, krožne seje in seje pripetega kontekstnega predpomnilnika; strategije fuzije, kaosa, cevovoda in ugnezdene izvedbe še ne razširijo ograd.
 
-![Combos Dashboard](../screenshots/02-combos.png)
+![Combos Dashboard](../../../../screenshots/02-combos.png)
 
 ---
 
@@ -77,7 +77,7 @@ Nedavne izboljšave kombinacije:
 
 Celovita analitika uporabe s porabo žetonov, ocenami stroškov, toplotnimi zemljevidi dejavnosti, grafikoni tedenske porazdelitve in razčlenitvami po ponudnikih.
 
-![Nadzorna plošča analitike](../screenshots/03-analytics.png)
+![Nadzorna plošča analitike](../../../../screenshots/03-analytics.png)
 
 ---
 
@@ -85,7 +85,7 @@ Celovita analitika uporabe s porabo žetonov, ocenami stroškov, toplotnimi zeml
 
 Spremljanje v realnem času: čas delovanja, pomnilnik, različica, percentili zakasnitve (p50/p95/p99), statistika predpomnilnika, stanja odklopnikov ponudnikov, aktivne seje s spremljanjem kvot in stanje ciljev kombinacij.
 
-![Nadzorna plošča stanja](../screenshots/04-health.png)
+![Nadzorna plošča stanja](../../../../screenshots/04-health.png)
 
 ---
 
@@ -93,7 +93,7 @@ Spremljanje v realnem času: čas delovanja, pomnilnik, različica, percentili z
 
 Štirje načini za odpravljanje napak pri prevodih API-ja: **Preizkusno okolje** (pretvornik oblik), **Preizkuševalnik klepeta** (zahteve v živo), **Testno okolje** (paketni preizkusi) in **Nadzor v živo** (tok v realnem času).
 
-![Preizkusno okolje prevajalnika](../screenshots/05-translator.png)
+![Preizkusno okolje prevajalnika](../../../../screenshots/05-translator.png)
 
 ---
 
@@ -121,7 +121,7 @@ Obsežna plošča z nastavitvami s **7 zavihki**:
 - **Odpornost** — Ohranjanje omejitev hitrosti, prilagajanje odklopnika, samodejno onemogočanje blokiranih računov, spremljanje poteka veljavnosti ponudnikov, prag za predajo **posredovanja konteksta** in konfiguracija modela za povzemanje, razvrščanje napak 429 za posameznega ponudnika in stikalo `useUpstream429BreakerHints`, obdobja mirovanja modelov
 - **Napredno** — Preglasitve konfiguracije, revizijska sled konfiguracije, način degradacije nadomestnega sistema, degradacija načina v ozadju za Responses API
 
-![Nadzorna plošča z nastavitvami](../screenshots/06-settings.png)
+![Nadzorna plošča z nastavitvami](../../../../screenshots/06-settings.png)
 
 ---
 
@@ -129,7 +129,7 @@ Obsežna plošča z nastavitvami s **7 zavihki**:
 
 Konfiguracija orodij za programiranje z UI z enim klikom: Claude Code, Codex CLI, OpenClaw, Kilo Code, Antigravity, Cline, Continue, Cursor in Factory Droid. Funkcije vključujejo samodejno uporabo/ponastavitev konfiguracije, profile povezav in preslikavo modelov.
 
-![Nadzorna plošča orodij CLI](../screenshots/07-cli-tools.png)
+![Nadzorna plošča orodij CLI](../../../../screenshots/07-cli-tools.png)
 
 ---
 
@@ -231,7 +231,7 @@ Ustvarjajte slike, videoposnetke in glasbo na nadzorni plošči. Podpira OpenAI,
 
 Beleženje zahtev v realnem času s filtriranjem po ponudniku, modelu, računu in ključu API. Prikazuje kode stanja, porabo žetonov, zakasnitev in podrobnosti odziva.
 
-![Dnevniki uporabe](../screenshots/08-usage.png)
+![Dnevniki uporabe](../../../../screenshots/08-usage.png)
 
 ---
 
@@ -239,7 +239,7 @@ Beleženje zahtev v realnem času s filtriranjem po ponudniku, modelu, računu i
 
 Vaša poenotena končna točka API s pregledom zmogljivosti: dokončanja klepeta, Responses API, vdelave, ustvarjanje slik, ponovno razvrščanje, prepis zvoka, pretvorba besedila v govor, moderiranje in registrirani ključi API. Za oddaljeni dostop so na voljo podpora za Cloudflare Quick Tunnel, Tailscale Funnel, ngrok Tunnel in posredniški strežnik v oblaku.
 
-![Nadzorna plošča končne točke](../screenshots/09-endpoint.png)
+![Nadzorna plošča končne točke](../../../../screenshots/09-endpoint.png)
 
 ---
 

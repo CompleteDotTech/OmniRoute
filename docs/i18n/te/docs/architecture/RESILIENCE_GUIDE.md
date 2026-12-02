@@ -6,7 +6,7 @@
 
 OmniRoute మూడు విభిన్నమైన కానీ సంబంధిత స్థితిస్థాపకత విధానాలను కలిగి ఉంది. ప్రతిదానికి భిన్నమైన పరిధి మరియు ప్రయోజనం ఉంటుంది. రూటింగ్ ప్రవర్తనను డీబగ్ చేస్తున్నప్పుడు వాటిని వేరుగా ఉంచండి.
 
-![3-layer resilience model](../diagrams/exported/resilience-3layers.svg)
+![3-layer resilience model](../../../../diagrams/exported/resilience-3layers.svg)
 
 > మూలం: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd)
 
@@ -803,7 +803,7 @@ IP` ఎప్పుడూ పరిశీలించబడకపోతే) ల�
 
 OmniRoute మూడు పరస్పరం సంబంధం ఉన్న కానీ విభిన్నమైన తాత్కాలిక-వైఫల్య విధానాలను కలిగి ఉంది. రూటింగ్ ప్రవర్తనను డీబగ్ చేసేటప్పుడు వాటి
 పరిధిని వేరుగా ఉంచండి. ఒకే చూపులో తెలిసే మ్యాప్ కోసం
-[3-లేయర్ స్థితిస్థాపకత రేఖాచిత్రం](../diagrams/exported/resilience-3layers.svg)
+[3-లేయర్ స్థితిస్థాపకత రేఖాచిత్రం](../../../../diagrams/exported/resilience-3layers.svg)
 (మూలం: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd))
 చూడండి.
 

@@ -16,7 +16,7 @@ API เฉพาะของผู้ให้บริการแต่ละ�
 หน่วยงานแบบหลายขั้นตอนที่คงอยู่ถาวร ซึ่งอาจใช้เวลาตั้งแต่หลายนาทีจนถึงหลายชั่วโมง สามารถสร้าง Pull Request เป็น
 อาร์ติแฟกต์ และรองรับข้อความติดตามผล รวมถึงจุดตรวจสอบการอนุมัติแผน (ในผู้ให้บริการบางราย)
 
-![วงจรชีวิตของงาน Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![วงจรชีวิตของงาน Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > แหล่งที่มา: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

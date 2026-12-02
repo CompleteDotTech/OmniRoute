@@ -317,7 +317,7 @@ Awọn faili ipele giga ni `src/lib/`:
 
 Singleton SQLite database (`getDbInstance()` ni `core.ts`, WAL akọọlẹ).** Maṣe kọ aise SQL ni awọn ipa ọna tabi awọn olutọju** — lọ nipasẹ awọn wọnyi modulu.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Orisun: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ A ṣètò rẹ̀ sínú àwọn fódà kéékèèké mẹ́fà gẹ́gẹ́ bí
 
 ## 9. Beere Pipeline (Lakotan)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Orisun: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

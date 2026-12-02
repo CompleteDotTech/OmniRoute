@@ -9,7 +9,7 @@
 
 OmniRoute 具有一個路由感知授權管道，用於把關每個 API 請求。分類是**確定性**且**故障關閉**的 — 任何無法分類的內容最終都會歸類為 `MANAGEMENT`，並要求會話或管理級別的令牌。本頁解釋了供維護路由或設計新端點的工程師使用的模型。
 
-![授權管道（3 種路由類別 + 策略評估）](../diagrams/exported/authz-pipeline.svg)
+![授權管道（3 種路由類別 + 策略評估）](../../../../diagrams/exported/authz-pipeline.svg)
 
 > 來源：[diagrams/authz-pipeline.mmd](../diagrams/authz-pipeline.mmd)
 

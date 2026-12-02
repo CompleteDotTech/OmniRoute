@@ -16,7 +16,7 @@ Cloud Agent-ի առաջադրանքը սովորական զրույցի ամբո
 աշխատանքի միավոր է, որը կարող է տևել րոպեներից մինչև ժամեր, որպես արդյունք կարող է
 ստեղծել Pull Request և աջակցում է հետագա հաղորդագրություններին ու (որոշ մատակարարների դեպքում) պլանի հաստատման փուլերին։
 
-![Cloud Agent-ի առաջադրանքի կենսացիկլը](../diagrams/exported/cloud-agent-flow.svg)
+![Cloud Agent-ի առաջադրանքի կենսացիկլը](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Աղբյուր՝ [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

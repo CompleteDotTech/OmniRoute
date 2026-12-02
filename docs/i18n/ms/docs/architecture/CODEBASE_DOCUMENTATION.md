@@ -317,7 +317,7 @@ Fail peringkat atas dalam `src/lib/`:
 
 Pangkalan data singleton SQLite (`getDbInstance()` dalam `core.ts`, WAL journaling).** Jangan sekali-kali menulis SQL mentah dalam laluan atau pengendali** — melalui modul ini.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Sumber: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Disusun mengikut tujuan ke dalam 6 subfolder.
 
 ## 9. Saluran Paip Permintaan (Ringkasan)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Sumber: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 

@@ -16,7 +16,7 @@ Devin, Jules) като дългосрочни задачи. Всеки аген�
 работно звено, чието изпълнение може да отнеме от минути до часове, може да създаде Pull Request като
 артефакт и поддържа последващи съобщения и (при някои доставчици) стъпки за одобрение на план.
 
-![Жизнен цикъл на задача на Cloud Agent](../diagrams/exported/cloud-agent-flow.svg)
+![Жизнен цикъл на задача на Cloud Agent](../../../../diagrams/exported/cloud-agent-flow.svg)
 
 > Източник: [diagrams/cloud-agent-flow.mmd](../diagrams/cloud-agent-flow.mmd)
 

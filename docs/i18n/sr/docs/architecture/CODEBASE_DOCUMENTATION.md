@@ -317,7 +317,7 @@ Route → CORS preflight → Zod body validation → optional auth
 
 Једна SQLite база података (`getDbInstance()` у `core.ts`, WAL дневник).** Никада немојте писати необрађени SQL у рутама или руковаоцима** — проћи кроз ове модуле.
 
-![Database schema overview (selected core tables)](../diagrams/exported/db-schema-overview.svg)
+![Database schema overview (selected core tables)](../../../../diagrams/exported/db-schema-overview.svg)
 
 > Извор: [diagrams/db-schema-overview.mmd](../diagrams/db-schema-overview.mmd)
 
@@ -600,7 +600,7 @@ Uobičajene komande:
 
 ## 9. Рекуест Пипелине (сажетак)
 
-![Request pipeline (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Request pipeline (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Извор: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
