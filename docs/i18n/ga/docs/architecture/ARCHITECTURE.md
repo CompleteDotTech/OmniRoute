@@ -87,11 +87,11 @@ Tá foinsí canónacha Mermaid faoi rialú leaganacha don ardán v3.8.0 le fáil
 [`docs/diagrams/`](../diagrams/README.md). Tá dhá cheann díobh atáirgthe thíos mar threoir;
 tá na cinn eile nasctha óna dtreoracha sainiúla fearainn.
 
-![Píblíne iarratais (/v1/chat/completions)](../diagrams/exported/request-pipeline.svg)
+![Píblíne iarratais (/v1/chat/completions)](../../../../diagrams/exported/request-pipeline.svg)
 
 > Foinse: [diagrams/request-pipeline.mmd](../diagrams/request-pipeline.mmd)
 
-![Samhail athléimneachta 3 chiseal](../diagrams/exported/resilience-3layers.svg)
+![Samhail athléimneachta 3 chiseal](../../../../diagrams/exported/resilience-3layers.svg)
 
 > Foinse: [diagrams/resilience-3layers.mmd](../diagrams/resilience-3layers.mmd) — nasctha freisin ó
 > [RESILIENCE_GUIDE.md](./RESILIENCE_GUIDE.md) agus ó thagairt athléimneachta `CLAUDE.md`.
